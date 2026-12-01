@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "floe-py"
-version = "0.0.1"
+version = "0.1.0"
 description = "Zero-dependency Python library for options flow analytics: Black-Scholes, Greeks, IV surfaces, dealer exposures, implied PDFs, hedge flow, and more."
 readme = "README.md"
 license = { text = "Dual License (MIT OR Commercial). See LICENSE.md." }

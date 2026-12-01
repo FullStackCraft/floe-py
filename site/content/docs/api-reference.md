@@ -23,6 +23,8 @@ price = black_scholes(
 )
 ```
 
+`black_scholes` computes the European Black–Scholes–Merton price per unit at full IEEE-754 `float` precision without Greeks or cent rounding. At zero time to expiration it returns the intrinsic value, and at zero volatility the discounted deterministic payoff `max(0, ±(S·e^(−qT) − K·e^(−rT)))`. Zero spot is valid (`K·e^(−rT)` for a put). Negative spot, time, or volatility, a non-positive strike, non-finite numbers, or unknown option types raise `ValueError`. `calculate_greeks().price` continues to round to two decimals.
+
 ### `calculate_greeks`
 
 ```python
@@ -48,6 +50,8 @@ iv_percent = calculate_implied_volatility(
     "call",
 )
 ```
+
+The bisection solver inverts the unrounded full-precision price rather than a cent-rounded price. Non-positive or non-finite inputs continue to return `0.0` instead of raising `ValueError`.
 
 ### `get_time_to_expiration_in_years`
 
@@ -249,3 +253,136 @@ result = compute_vol_response_z_score(series)
 ```python
 from floe import build_occ_symbol, parse_occ_symbol, create_option_chain, ApiClient
 ```
+
+## Profit and Loss (`pnl`)
+
+All P&L functions and dataclasses are synchronous, zero-dependency, and re-exported directly from `floe` (as well as `floe.pnl`). Packed numeric buffers use Python's standard `array('d')`, supporting zero-copy `memoryview` slicing and optional downstream `numpy.frombuffer(batch.pnl, dtype=np.float64)` integration without making NumPy a dependency.
+
+| Entry point | Result |
+|---|---|
+| `calculate_pnl(position, market, scenario=None)` | Single-spot valuation, signed position value, P&L, total entry cost, and scenario metadata |
+| `calculate_pnl_curve(position, market, options=None)` | Curve points, analytic or numerical break-evens, expiration bounds, and sampled extrema |
+| `calculate_pnl_curves(items, defaults=None)` | Packed `array('d')` P&L buffer, interned shared grids, and per-position metadata |
+| `calculate_pnl_surface(position, market, options)` | Two axis vectors, width, height, row-major `array('d')` P&L buffer, and grid min/max |
+| `prepare_pnl_position(position, market)` | Reusable snapshot with `calculate_point`, `calculate_curve`, `calculate_surface`, `calculate_envelope`, and `resolve_smile` |
+
+### Positions and Market Context
+
+Each `PnLPosition` has one underlying, a non-empty `legs` sequence (`PnLOptionLeg` or `PnLStockLeg`), optional `id`, `symbol`, and non-negative `fees`. Positive quantities are long and negative quantities are short.
+
+```python
+import time
+from floe import (
+    PnLCurveOptions,
+    PnLMarketContext,
+    PnLOptionLeg,
+    PnLPointOptions,
+    PnLPosition,
+    PnLStockLeg,
+    calculate_pnl,
+    prepare_pnl_position,
+)
+
+now = int(time.time() * 1000)
+expiration_timestamp = now + 7 * 86_400_000
+market = PnLMarketContext(as_of_timestamp=now, spot=354.0, risk_free_rate=0.04)
+
+position = PnLPosition(
+    symbol="AAPL",
+    fees=1.50,
+    legs=[
+        PnLStockLeg(quantity=100, entry_price=350.0),
+        PnLOptionLeg(
+            option_type="call",
+            strike=360.0,
+            quantity=-1,
+            entry_price=3.0,
+            implied_volatility=0.25,
+            expiration_timestamp=expiration_timestamp,
+        ),
+    ],
+)
+
+point = calculate_pnl(position, market, PnLPointOptions(spot=355.0, include_leg_breakdown=True))
+prepared = prepare_pnl_position(position, market)
+reference = prepared.calculate_curve(PnLCurveOptions(evaluation_timestamp=expiration_timestamp))
+next_day = prepared.calculate_curve(
+    PnLCurveOptions(evaluation_timestamp=now + 86_400_000, volatility_shift=0.05)
+)
+```
+
+### Curves, Break-Evens, and Bounds
+
+`price_range=PnLPriceRange(min, max, points)` defines a uniform base grid (defaulting to 500 points widened by `exp(±2σ√T)` clamped between 5% and 75%, or ±20% when no IV is known). Alternatively pass a strictly increasing `spots` sequence.
+
+- **Analytic expiration payoff**: When all option legs share one expiration and `evaluation_timestamp` equals that expiration (or the position is stock-only), `break_evens` (`method="analytic"`, `complete=True`) and `expiration_statistics` (`max_profit`, `max_loss`, `max_profit_regions`, `max_loss_regions`) are exact across `[0, +∞)`.
+- **Numerical break-evens**: Pre-expiration and front-expiration calendar curves refine sign crossings via bisection and local extrema via ternary search (`method="numerical"`, `complete=False`). Customize via `root_search=PnLRootSearch(...)`.
+
+### Volatility Scenarios
+
+All P&L implied volatilities and shifts are annualized decimals (`0.05` adds five percentage points). Legacy `IVSurface` values in percent are converted once during preparation.
+
+| `PnLVolatilityModel.kind` | Assumption |
+|---|---|
+| `"constant"` (default) | Hold each leg's baseline IV constant (or interpolate the reference surface if leg IV is `None`). |
+| `"stickyStrike"` | Read the reference smile at the fixed contract strike and original tenor. |
+| `"stickyMoneyness"` | Read the original tenor at `strike * reference_spot / scenario_spot`. |
+| `"coupled"` | Apply directional (`beta_return`) and absolute (`beta_abs_return`) log-return stresses to baseline IV. |
+| `"dynamic"` | Roll the smile along spot moneyness and remaining tenor, plus `skew`, `curvature`, and `annual_drift` stresses. |
+
+Pass any Python callable `(PnLVolatilityContext) -> float` as `volatility_resolver` for custom volatility models:
+
+```python
+from floe import PnLPointOptions, PnLScenario, PnLVolatilityModel
+
+custom = prepared.calculate_point(
+    PnLPointOptions(
+        volatility_resolver=lambda ctx: (ctx.base_iv or 0.25)
+        + (0.04 if ctx.scenario_spot < ctx.reference_spot else 0.0),
+        volatility_shift=0.01,
+    )
+)
+smile = prepared.resolve_smile(
+    1,
+    [340, 350, 360, 370],
+    PnLScenario(spot=345, volatility_model=PnLVolatilityModel(kind="dynamic", beta_return=-0.25, curvature=0.2)),
+)
+```
+
+### Batch Curves and Zero-Copy Buffers
+
+`calculate_pnl_curves(items, defaults=None)` packs every row's P&L into a contiguous `array('d')` buffer and interns identical grids:
+
+```python
+from floe import PnLBatchFailure, PnLBatchItem, PnLBatchOptions, PnLPriceRange, calculate_pnl_curves
+
+batch = calculate_pnl_curves(
+    [PnLBatchItem(prepared=prepared), PnLBatchItem(position=position, market=market)],
+    PnLBatchOptions(
+        on_error="collect",
+        price_range=PnLPriceRange(min=300, max=400, points=50),
+        include_statistics=False,
+    ),
+)
+
+view = memoryview(batch.pnl)  # zero-copy PEP 3118 buffer view
+for row in batch.rows:
+    if isinstance(row, PnLBatchFailure):
+        continue
+    prices = batch.grids[row.grid_index]
+    row_pnl = view[row.offset : row.offset + row.length]
+```
+
+### Benchmarks
+
+Run `PYTHONPATH=src python benchmarks/pnl.py` for standard-library `perf_counter`, `timeit`, and `tracemalloc` measurements. Medians on an Apple M3 Max (CPython 3.14, pure Python, zero dependencies):
+
+| Workload | Median | Peak Alloc |
+|---|---:|---:|
+| 100 expiration curves × 50 points (1 leg) | 1.6 ms | 135 KB |
+| 100 expiration curves × 500 points (1 leg) | 10.3 ms | 496 KB |
+| 1 theoretical curve × 501 points, roots + stats | 0.99 ms | 122 KB |
+| 100 theoretical curves × 500 points (1 leg / 4 legs) | 46 ms / 171 ms | 497 KB / 502 KB |
+| 100 four-leg curves × 500 points, coupled IV | 244 ms | 509 KB |
+| 1 spot/time surface, 200 × 100 | 18.0 ms | 164 KB |
+| 10,000 prices: `black_scholes` / `calculate_greeks` | 16.6 ms / 28.7 ms | — |

@@ -1,6 +1,6 @@
 # `floe-py`
 
-![PyPI](https://img.shields.io/pypi/v/floe-py?style=flat-square) ![License](https://img.shields.io/pypi/l/floe-py?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.10+-blue?style=flat-square&logo=python)
+![License](https://img.shields.io/badge/license-MIT%20OR%20Commercial-blue?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.10+-blue?style=flat-square&logo=python)
 
 Zero-dependency Python library for options flow analytics: Black-Scholes, Greeks, IV surfaces, dealer exposures, implied PDFs, hedge flow, and more, with a clean, fully-typed API. Broker agnostic. Built for use in trading platforms, analytics pipelines, and fintech applications.
 
@@ -23,7 +23,8 @@ The same library that is used in [Full Stack Craft's](https://fullstackcraft.com
 
 ## Features
 
-- **Black-Scholes Pricing** - Fast, accurate options pricing
+- **Black-Scholes Pricing** - Fast, full-precision options pricing
+- **Profit and Loss** - Price stock and multi-leg option strategies across spot, time, and volatility. Calculate exact expiration bounds, break-evens, zero-copy `array('d')` screener batches, and 2D scenario surfaces. [Examples and strategy diagrams](https://fullstackcraft.github.io/floe-py/examples/profit-and-loss) · [API reference](https://fullstackcraft.github.io/floe-py/documentation/api-reference#profit-and-loss-pnl)
 - **Greeks Calculations** - Delta, gamma, theta, vega, rho, charm, vanna, volga, speed, zomma, color, ultima
 - **Dealer Exposure Metrics** - GEX, VEX, and CEX exposures in three modes
 - **Implied Volatility & Surfaces** - Calculate IV from market prices and build volatility surfaces
@@ -39,8 +40,10 @@ The same library that is used in [Full Stack Craft's](https://fullstackcraft.com
 ## Installation
 
 ```bash
-pip install floe-py
+pip install git+https://github.com/FullStackCraft/floe-py.git
 ```
+
+The shorter `pip install floe-py` command will be documented after the 0.1.0 PyPI release is verified.
 
 ## Quick Start
 

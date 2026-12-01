@@ -6,10 +6,10 @@ order: 1
 
 ## Installation
 
-Install from PyPI:
+Install from GitHub until the 0.1.0 PyPI release is verified:
 
 ```bash
-pip install floe-py
+pip install git+https://github.com/FullStackCraft/floe-py.git
 ```
 
 ## Quick Start
@@ -46,6 +46,7 @@ print(greeks.delta, greeks.gamma, greeks.theta)
 6. `iv` and `rv` for model-free IV vs realized volatility workflows.
 7. `volresponse` for IV response z-score classification.
 8. `occ`, `adapters`, and `apiclient` for symbol utilities, broker normalization, and dataset APIs.
+9. `pnl` for stock and multi-leg option profit and loss curves, exact expiration bounds, break-evens, zero-copy batches, and 2D surfaces.
 
 ## Notes
 
@@ -58,3 +59,43 @@ print(greeks.delta, greeks.gamma, greeks.theta)
 - Read the [API Reference](/documentation/api-reference)
 - Explore [Recipes](/documentation/recipes)
 - Run end-to-end patterns in [Examples](/examples)
+
+## Calculate an Expiration Payoff
+
+Supply entry premiums per unit, contract counts, and one reference timestamp. This illustrative AAPL trade uses a \$3 entry premium and the default 100-share multiplier:
+
+```python
+import time
+from floe import (
+    PnLCurveOptions,
+    PnLMarketContext,
+    PnLOptionLeg,
+    PnLPosition,
+    calculate_pnl_curve,
+)
+
+now = int(time.time() * 1000)
+expiration_timestamp = now + 7 * 86_400_000
+
+curve = calculate_pnl_curve(
+    PnLPosition(
+        symbol="AAPL",
+        legs=[
+            PnLOptionLeg(
+                option_type="call",
+                strike=355.0,
+                expiration_timestamp=expiration_timestamp,
+                quantity=1,
+                entry_price=3.0,
+            )
+        ],
+    ),
+    PnLMarketContext(spot=354.0, as_of_timestamp=now, risk_free_rate=0.04),
+    PnLCurveOptions(evaluation_timestamp=expiration_timestamp),
+)
+
+print(curve.break_evens.prices)           # [358.0]
+print(curve.expiration_statistics.max_loss)  # PnLBound(kind='finite', amount=300.0)
+```
+
+Explore all 18 AAPL strategies, volatility models, and static diagrams in [Profit & Loss Analysis](/examples/profit-and-loss).

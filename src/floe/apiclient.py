@@ -67,6 +67,10 @@ class HindsightEvent:
 @dataclass
 class SurfacePoint:
     strike: float = 0.0
+    call: float = 0.0
+    put: float = 0.0
+    net: float = 0.0
+    # Legacy surface payload fields retained for compatibility.
     value: float = 0.0
     x: float = 0.0
     y: float = 0.0
@@ -540,6 +544,9 @@ def _parse_hindsight_event(d: dict) -> HindsightEvent:
 def _parse_surface_point(d: dict) -> SurfacePoint:
     return SurfacePoint(
         strike=d.get("strike", 0.0),
+        call=d.get("call", 0.0),
+        put=d.get("put", 0.0),
+        net=d.get("net", 0.0),
         value=d.get("value", 0.0),
         x=d.get("x", 0.0),
         y=d.get("y", 0.0),
@@ -556,6 +563,14 @@ def _parse_minute_surface(d: dict) -> MinuteSurface:
 
 
 def _parse_dealer_minute_surface(d: dict) -> DealerMinuteSurface:
+    raw_surfaces = d.get("surfaces")
+    if raw_surfaces is None:
+        raw_surfaces = d.get("surfaces_jsonb")
+    if not isinstance(raw_surfaces, dict) or not any(
+        name in raw_surfaces for name in ("gamma", "vanna", "charm", "iv")
+    ):
+        raise ValueError("dealer minute surface is missing surfaces/surfaces_jsonb data")
+
     return DealerMinuteSurface(
         id=d.get("id", ""),
         run_at=d.get("run_at"),
@@ -565,8 +580,8 @@ def _parse_dealer_minute_surface(d: dict) -> DealerMinuteSurface:
         session_minute=d.get("session_minute", 0),
         spot=d.get("spot", 0.0),
         vix=d.get("vix", 0.0),
-        surfaces=_parse_minute_surface(d.get("surfaces", {})),
-        metadata=d.get("metadata", {}),
+        surfaces=_parse_minute_surface(raw_surfaces),
+        metadata=d.get("metadata") or d.get("metadata_jsonb") or {},
     )
 
 

@@ -32,9 +32,9 @@ def test_put_price_atm():
     assert 5 < price < 6
 
 
-def test_zero_time_returns_zero():
+def test_zero_time_returns_intrinsic():
     price = black_scholes(_params(spot=110, time_to_expiry=0))
-    assert price == 0.0
+    assert price == 10.0
 
 
 def test_deep_itm_call():

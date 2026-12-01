@@ -29,6 +29,7 @@ minute_rows = client.get_dealer_minute_surfaces(
     DealerMinuteSurfacesRequest(symbol="SPY", trade_date="2026-03-10")
 )
 print(len(minute_rows))
+print(minute_rows[0].surfaces.gamma[0].net)
 
 # AMT Session Stats — supports futures (ES, NQ, YM, RTY, GC, SI, CL, NG, BTC, ZN
 # and micros MES, MNQ, MYM, M2K, MGC, MCL, MBT, SIL) and stocks (SPY, QQQ, IWM,

@@ -1,5 +1,7 @@
 """Black-Scholes-Merton option pricing, complete Greeks, and IV inversion."""
 
+from __future__ import annotations
+
 import math
 
 from floe.statistics import cumulative_normal_distribution, normal_pdf
@@ -8,6 +10,7 @@ from floe.types import (
     MILLISECONDS_PER_YEAR,
     BlackScholesParams,
     Greeks,
+    OptionType,
 )
 
 
@@ -20,9 +23,100 @@ def _zero_greeks() -> Greeks:
     return Greeks()
 
 
+def _is_real_number(x: object) -> bool:
+    return isinstance(x, (int, float)) and not isinstance(x, bool)
+
+
+def _nonnegative_finite(x: object) -> bool:
+    return _is_real_number(x) and math.isfinite(x) and x >= 0.0  # type: ignore[arg-type]
+
+
+def intrinsic_value(spot: float, strike: float, option_type: OptionType) -> float:
+    """Payoff of one option at expiration, per unit of the underlying."""
+    return max(0.0, spot - strike if option_type == "call" else strike - spot)
+
+
+def _normal_cdf(x: float) -> float:
+    """West's rational normal-tail approximation at full double precision."""
+    z = abs(x)
+    if z > 38.0:
+        return 1.0 if x > 0.0 else 0.0
+    if z < 7.0710678118654755:
+        numerator = (
+            (((((0.0352624965998911 * z + 0.700383064443688) * z + 6.37396220353165) * z + 33.912866078383) * z +
+              112.079291497871) * z +
+             221.213596169931) * z +
+            220.206867912376
+        )
+        denominator = (
+            ((((((0.0883883476483184 * z + 1.75566716318264) * z + 16.064177579207) * z + 86.7807322029461) * z +
+               296.564248779674) * z +
+              637.333633378831) * z +
+             793.826512519948) * z +
+            440.413735824752
+        )
+        tail = (math.exp((-z * z) / 2.0) * numerator) / denominator
+    else:
+        tail = (
+            math.exp((-z * z) / 2.0)
+            / math.sqrt(2.0 * math.pi)
+            / (z + 1.0 / (z + 2.0 / (z + 3.0 / (z + 4.0 / (z + 0.65)))))
+        )
+    return 1.0 - tail if x > 0.0 else tail
+
+
+def discounted_price(s: float, k: float, deviation: float, option_type: OptionType) -> float:
+    """Internal fast path for dividend-discounted spot `s`, rate-discounted strike `k`, and `sigma * sqrt(T)`."""
+    if not math.isfinite(s) or not math.isfinite(k):
+        raise ValueError("Discounted price overflow")
+    if deviation == 0.0 or s == 0.0 or k == 0.0:
+        return intrinsic_value(s, k, option_type)
+    half = deviation / 2.0
+    center = math.log(s / k) / deviation
+    sign = 1.0 if option_type == "call" else -1.0
+    return max(
+        intrinsic_value(s, k, option_type),
+        sign * (s * _normal_cdf(sign * (center + half)) - k * _normal_cdf(sign * (center - half))),
+    )
+
+
 def black_scholes(params: BlackScholesParams) -> float:
-    """Calculate the option price using the Black-Scholes model."""
-    return calculate_greeks(params).price
+    """European Black-Scholes-Merton premium per unit of the underlying at full double precision.
+
+    Computes the price only, without Greeks or rounding. At zero time to expiration it returns
+    the intrinsic value. At zero volatility it returns the discounted deterministic payoff
+    ``max(0, ±(S·exp(-qT) - K·exp(-rT)))``. Raises ``ValueError`` on invalid or non-finite inputs.
+    """
+    spot = params.spot
+    strike = params.strike
+    t = params.time_to_expiry
+    vol = params.volatility
+    r = params.risk_free_rate
+    q = params.dividend_yield
+    opt_type = params.option_type
+
+    if (
+        not _nonnegative_finite(spot)
+        or not (_is_real_number(strike) and math.isfinite(strike) and strike > 0.0)
+        or not _nonnegative_finite(t)
+        or not _nonnegative_finite(vol)
+        or not (_is_real_number(r) and math.isfinite(r))
+        or not (_is_real_number(q) and math.isfinite(q))
+        or opt_type not in ("call", "put")
+    ):
+        raise ValueError("Invalid Black-Scholes parameters")
+
+    spot_f = float(spot)
+    strike_f = float(strike)
+    t_f = float(t)
+    if t_f == 0.0:
+        return intrinsic_value(spot_f, strike_f, opt_type)
+    try:
+        s_disc = spot_f * math.exp(-float(q) * t_f)
+        k_disc = strike_f * math.exp(-float(r) * t_f)
+    except OverflowError as exc:
+        raise ValueError("Discounted price overflow") from exc
+    return discounted_price(s_disc, k_disc, float(vol) * math.sqrt(t_f), opt_type)
 
 
 def calculate_greeks(params: BlackScholesParams) -> Greeks:
@@ -157,6 +251,16 @@ def calculate_implied_volatility(
 
     Returns IV as a percentage (e.g. 20.0 for 20%).
     """
+    if (
+        not math.isfinite(price)
+        or not math.isfinite(spot)
+        or not math.isfinite(strike)
+        or not math.isfinite(risk_free_rate)
+        or not math.isfinite(dividend_yield)
+        or not math.isfinite(time_to_expiry)
+        or option_type not in ("call", "put")
+    ):
+        return 0.0
     if price <= 0 or spot <= 0 or strike <= 0 or time_to_expiry <= 0:
         return 0.0
 
@@ -186,7 +290,7 @@ def calculate_implied_volatility(
             volatility=mid,
             risk_free_rate=risk_free_rate,
             dividend_yield=dividend_yield,
-            option_type=option_type,
+            option_type=option_type,  # type: ignore[arg-type]
         ))
 
         diff = model_price - price

@@ -1,0 +1,5123 @@
+{
+  "version": 1,
+  "generator": "@fullstackcraftllc/floe@0.0.22",
+  "tolerances": {
+    "pnl": 1e-9,
+    "price": 1e-11,
+    "breakEven": 0.000001,
+    "greeks": 0.00001,
+    "sensitivities": 0.00001
+  },
+  "market": {
+    "spot": 354,
+    "asOfTimestamp": 1796072400000,
+    "riskFreeRate": 0.04,
+    "dividendYield": 0.004,
+    "ivSurfaces": [
+      {
+        "putCall": "call",
+        "expirationDate": 1796677200000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          30.7,
+          29.7,
+          28.8,
+          28,
+          27.2,
+          26.6,
+          26,
+          25.5,
+          25,
+          24.6,
+          24.3,
+          24,
+          23.8,
+          23.7,
+          23.6,
+          23.5,
+          23.5
+        ],
+        "smoothedIVs": [
+          30.7,
+          29.7,
+          28.8,
+          28,
+          27.2,
+          26.6,
+          26,
+          25.5,
+          25,
+          24.6,
+          24.3,
+          24,
+          23.8,
+          23.7,
+          23.6,
+          23.5,
+          23.5
+        ]
+      },
+      {
+        "putCall": "put",
+        "expirationDate": 1796677200000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          30.7,
+          29.7,
+          28.8,
+          28,
+          27.2,
+          26.6,
+          26,
+          25.5,
+          25,
+          24.6,
+          24.3,
+          24,
+          23.8,
+          23.7,
+          23.6,
+          23.5,
+          23.5
+        ],
+        "smoothedIVs": [
+          30.7,
+          29.7,
+          28.8,
+          28,
+          27.2,
+          26.6,
+          26,
+          25.5,
+          25,
+          24.6,
+          24.3,
+          24,
+          23.8,
+          23.7,
+          23.6,
+          23.5,
+          23.5
+        ]
+      },
+      {
+        "putCall": "call",
+        "expirationDate": 1798664400000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          30.9,
+          30.3,
+          29.6,
+          29.1,
+          28.6,
+          28.1,
+          27.7,
+          27.3,
+          27,
+          26.7,
+          26.5,
+          26.2,
+          26.1,
+          25.9,
+          25.8,
+          25.7,
+          25.7
+        ],
+        "smoothedIVs": [
+          30.9,
+          30.3,
+          29.6,
+          29.1,
+          28.6,
+          28.1,
+          27.7,
+          27.3,
+          27,
+          26.7,
+          26.5,
+          26.2,
+          26.1,
+          25.9,
+          25.8,
+          25.7,
+          25.7
+        ]
+      },
+      {
+        "putCall": "put",
+        "expirationDate": 1798664400000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          30.9,
+          30.3,
+          29.6,
+          29.1,
+          28.6,
+          28.1,
+          27.7,
+          27.3,
+          27,
+          26.7,
+          26.5,
+          26.2,
+          26.1,
+          25.9,
+          25.8,
+          25.7,
+          25.7
+        ],
+        "smoothedIVs": [
+          30.9,
+          30.3,
+          29.6,
+          29.1,
+          28.6,
+          28.1,
+          27.7,
+          27.3,
+          27,
+          26.7,
+          26.5,
+          26.2,
+          26.1,
+          25.9,
+          25.8,
+          25.7,
+          25.7
+        ]
+      },
+      {
+        "putCall": "call",
+        "expirationDate": 1842728400000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          29.8,
+          29.5,
+          29.3,
+          29,
+          28.8,
+          28.6,
+          28.4,
+          28.2,
+          28,
+          27.8,
+          27.7,
+          27.5,
+          27.4,
+          27.3,
+          27.2,
+          27.1,
+          27
+        ],
+        "smoothedIVs": [
+          29.8,
+          29.5,
+          29.3,
+          29,
+          28.8,
+          28.6,
+          28.4,
+          28.2,
+          28,
+          27.8,
+          27.7,
+          27.5,
+          27.4,
+          27.3,
+          27.2,
+          27.1,
+          27
+        ]
+      },
+      {
+        "putCall": "put",
+        "expirationDate": 1842728400000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          29.8,
+          29.5,
+          29.3,
+          29,
+          28.8,
+          28.6,
+          28.4,
+          28.2,
+          28,
+          27.8,
+          27.7,
+          27.5,
+          27.4,
+          27.3,
+          27.2,
+          27.1,
+          27
+        ],
+        "smoothedIVs": [
+          29.8,
+          29.5,
+          29.3,
+          29,
+          28.8,
+          28.6,
+          28.4,
+          28.2,
+          28,
+          27.8,
+          27.7,
+          27.5,
+          27.4,
+          27.3,
+          27.2,
+          27.1,
+          27
+        ]
+      }
+    ]
+  },
+  "strategyFixtures": [
+    {
+      "name": "Covered call",
+      "position": {
+        "id": "CC",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "stock",
+            "quantity": 100,
+            "entryPrice": 354
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 2.5068347847817165
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 35149.316521521825,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 250.68347847817165,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 31000,
+            "pnl": -4149.316521521829
+          },
+          {
+            "spot": 330,
+            "positionValue": 33000,
+            "pnl": -2149.3165215218282
+          },
+          {
+            "spot": 345,
+            "positionValue": 34500,
+            "pnl": -649.3165215218283
+          },
+          {
+            "spot": 351.49316521521826,
+            "positionValue": 35149.316521521825,
+            "pnl": -2.8421709430404007e-12
+          },
+          {
+            "spot": 354,
+            "positionValue": 35400,
+            "pnl": 250.68347847817165
+          },
+          {
+            "spot": 355,
+            "positionValue": 35500,
+            "pnl": 350.68347847817165
+          },
+          {
+            "spot": 360,
+            "positionValue": 36000,
+            "pnl": 850.6834784781717
+          },
+          {
+            "spot": 365,
+            "positionValue": 36000,
+            "pnl": 850.6834784781717
+          },
+          {
+            "spot": 380,
+            "positionValue": 36000,
+            "pnl": 850.6834784781718
+          },
+          {
+            "spot": 400,
+            "positionValue": 36000,
+            "pnl": 850.6834784781718
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            351.49316521521826
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 850.6834784781717
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 35149.316521521825
+          },
+          "maxProfitRegions": [
+            {
+              "min": 360,
+              "max": null
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 0,
+              "max": 0
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -4149.316521521829,
+          "maxPnL": 850.6834784781718,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 380
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 67.54616401196643,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 30999.999978589643,
+            "pnl": -4149.316542932185
+          },
+          {
+            "spot": 330,
+            "positionValue": 32999.61665092721,
+            "pnl": -2149.699870594624
+          },
+          {
+            "spot": 345,
+            "positionValue": 34467.29253376621,
+            "pnl": -682.0239877556226
+          },
+          {
+            "spot": 353.06885502825025,
+            "positionValue": 35149.3165214784,
+            "pnl": -4.3429793095128844e-8
+          },
+          {
+            "spot": 354,
+            "positionValue": 35216.86268553379,
+            "pnl": 67.54616401196643
+          },
+          {
+            "spot": 355,
+            "positionValue": 35286.17069770686,
+            "pnl": 136.85417618503521
+          },
+          {
+            "spot": 360,
+            "positionValue": 35578.01710411541,
+            "pnl": 428.7005825935779
+          },
+          {
+            "spot": 365,
+            "positionValue": 35775.81517440279,
+            "pnl": 626.4986528809658
+          },
+          {
+            "spot": 380,
+            "positionValue": 35973.60906512655,
+            "pnl": 824.2925436047158
+          },
+          {
+            "spot": 400,
+            "positionValue": 35985.94252594134,
+            "pnl": 836.6260044195114
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            353.06885502825025
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -4149.316542932185,
+          "maxPnL": 836.6260044195114,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 400
+        }
+      }
+    },
+    {
+      "name": "Cash-secured put",
+      "position": {
+        "id": "CSP",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 3.1220217390916076
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": -312.20217390916076,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 312.20217390916076,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -4000,
+            "pnl": -3687.7978260908394
+          },
+          {
+            "spot": 330,
+            "positionValue": -2000,
+            "pnl": -1687.7978260908392
+          },
+          {
+            "spot": 345,
+            "positionValue": -500,
+            "pnl": -187.79782609083924
+          },
+          {
+            "spot": 346.8779782609084,
+            "positionValue": -312.2021739091622,
+            "pnl": -1.4210854715202004e-12
+          },
+          {
+            "spot": 350,
+            "positionValue": 0,
+            "pnl": 312.20217390916076
+          },
+          {
+            "spot": 354,
+            "positionValue": 0,
+            "pnl": 312.20217390916076
+          },
+          {
+            "spot": 355,
+            "positionValue": 0,
+            "pnl": 312.20217390916076
+          },
+          {
+            "spot": 365,
+            "positionValue": 0,
+            "pnl": 312.20217390916076
+          },
+          {
+            "spot": 380,
+            "positionValue": 0,
+            "pnl": 312.20217390916076
+          },
+          {
+            "spot": 400,
+            "positionValue": 0,
+            "pnl": 312.20217390916076
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            346.8779782609084
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 312.20217390916076
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 34687.797826090835
+          },
+          "maxProfitRegions": [
+            {
+              "min": 350,
+              "max": null
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 0,
+              "max": 0
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -3687.7978260908394,
+          "maxPnL": 312.20217390916076,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 350
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 68.13273019770776,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -3986.025276732579,
+            "pnl": -3673.823102823418
+          },
+          {
+            "spot": 330,
+            "positionValue": -1995.70750020452,
+            "pnl": -1683.5053262953593
+          },
+          {
+            "spot": 345,
+            "positionValue": -701.2494209920874,
+            "pnl": -389.0472470829266
+          },
+          {
+            "spot": 350,
+            "positionValue": -409.6058858778605,
+            "pnl": -97.40371196869972
+          },
+          {
+            "spot": 352.17657460831106,
+            "positionValue": -312.2021739666735,
+            "pnl": -5.751275011789403e-8
+          },
+          {
+            "spot": 354,
+            "positionValue": -244.069443711453,
+            "pnl": 68.13273019770776
+          },
+          {
+            "spot": 355,
+            "positionValue": -211.6568429148046,
+            "pnl": 100.54533099435616
+          },
+          {
+            "spot": 365,
+            "positionValue": -37.419275019308884,
+            "pnl": 274.7828988898519
+          },
+          {
+            "spot": 380,
+            "positionValue": -0.9162962774218242,
+            "pnl": 311.2858776317389
+          },
+          {
+            "spot": 400,
+            "positionValue": -0.0008180616178732813,
+            "pnl": 312.2013558475429
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            352.17657460831106
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -3673.823102823418,
+          "maxPnL": 312.2013558475429,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 400
+        }
+      }
+    },
+    {
+      "name": "Long call",
+      "position": {
+        "id": "LC",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 452.5794897291519,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -452.5794897291519,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 0,
+            "pnl": -452.5794897291519
+          },
+          {
+            "spot": 330,
+            "positionValue": 0,
+            "pnl": -452.5794897291519
+          },
+          {
+            "spot": 345,
+            "positionValue": 0,
+            "pnl": -452.5794897291519
+          },
+          {
+            "spot": 354,
+            "positionValue": 0,
+            "pnl": -452.5794897291519
+          },
+          {
+            "spot": 355,
+            "positionValue": 0,
+            "pnl": -452.5794897291519
+          },
+          {
+            "spot": 359.5257948972915,
+            "positionValue": 452.5794897291519,
+            "pnl": 0
+          },
+          {
+            "spot": 365,
+            "positionValue": 1000,
+            "pnl": 547.4205102708481
+          },
+          {
+            "spot": 380,
+            "positionValue": 2500,
+            "pnl": 2047.4205102708481
+          },
+          {
+            "spot": 400,
+            "positionValue": 4500,
+            "pnl": 4047.4205102708484
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            359.5257948972915
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "unlimited"
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 452.5794897291519
+          },
+          "maxProfitRegions": [],
+          "maxLossRegions": [
+            {
+              "min": 0,
+              "max": 355
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -452.5794897291519,
+          "maxPnL": 4047.4205102708484,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 400
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -79.73079101946041,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 0.000390083839259855,
+            "pnl": -452.5790996453126
+          },
+          {
+            "spot": 330,
+            "positionValue": 2.1522252434685196,
+            "pnl": -450.4272644856833
+          },
+          {
+            "spot": 345,
+            "positionValue": 91.91516420788801,
+            "pnl": -360.6643255212639
+          },
+          {
+            "spot": 354,
+            "positionValue": 372.84869870969146,
+            "pnl": -79.73079101946041
+          },
+          {
+            "spot": 355,
+            "positionValue": 422.049792817927,
+            "pnl": -30.529696911224846
+          },
+          {
+            "spot": 355.5844390951097,
+            "positionValue": 452.5794898218294,
+            "pnl": 9.267751011066139e-8
+          },
+          {
+            "spot": 365,
+            "positionValue": 1108.5289657166413,
+            "pnl": 655.9494759874894
+          },
+          {
+            "spot": 380,
+            "positionValue": 2517.445625052426,
+            "pnl": 2064.8661353232737
+          },
+          {
+            "spot": 400,
+            "positionValue": 4513.810239991454,
+            "pnl": 4061.2307502623025
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            355.5844390951097
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -452.5790996453126,
+          "maxPnL": 4061.2307502623025,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 400
+        }
+      }
+    },
+    {
+      "name": "Long put",
+      "position": {
+        "id": "LP",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 528.0725681136914,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -428.07256811369143,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 4500,
+            "pnl": 3971.9274318863086
+          },
+          {
+            "spot": 330,
+            "positionValue": 2500,
+            "pnl": 1971.9274318863086
+          },
+          {
+            "spot": 345,
+            "positionValue": 1000,
+            "pnl": 471.92743188630857
+          },
+          {
+            "spot": 349.7192743188631,
+            "positionValue": 528.0725681136914,
+            "pnl": 0
+          },
+          {
+            "spot": 354,
+            "positionValue": 100,
+            "pnl": -428.07256811369143
+          },
+          {
+            "spot": 355,
+            "positionValue": 0,
+            "pnl": -528.0725681136914
+          },
+          {
+            "spot": 365,
+            "positionValue": 0,
+            "pnl": -528.0725681136914
+          },
+          {
+            "spot": 380,
+            "positionValue": 0,
+            "pnl": -528.0725681136914
+          },
+          {
+            "spot": 400,
+            "positionValue": 0,
+            "pnl": -528.0725681136914
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            349.7192743188631
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 34971.92743188631
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 528.0725681136914
+          },
+          "maxProfitRegions": [
+            {
+              "min": 0,
+              "max": 0
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 355,
+              "max": null
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -528.0725681136914,
+          "maxPnL": 3971.9274318863086,
+          "minPnLSpot": 355,
+          "maxPnLSpot": 310
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -69.2303561559072,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 4485.8010308469775,
+            "pnl": 3957.7284627332856
+          },
+          {
+            "spot": 330,
+            "positionValue": 2488.0405353179526,
+            "pnl": 1959.9679672042612
+          },
+          {
+            "spot": 345,
+            "positionValue": 1077.869226265875,
+            "pnl": 549.7966581521837
+          },
+          {
+            "spot": 352.74390439502895,
+            "positionValue": 528.0725682127127,
+            "pnl": 9.902123565552756e-8
+          },
+          {
+            "spot": 354,
+            "positionValue": 458.84221195778423,
+            "pnl": -69.2303561559072
+          },
+          {
+            "spot": 355,
+            "positionValue": 408.0476895315826,
+            "pnl": -120.02487858210884
+          },
+          {
+            "spot": 365,
+            "positionValue": 94.57069708596819,
+            "pnl": -433.50187102772327
+          },
+          {
+            "spot": 380,
+            "positionValue": 3.553108405261529,
+            "pnl": -524.5194597084298
+          },
+          {
+            "spot": 400,
+            "positionValue": 0.0053926556404571,
+            "pnl": -528.067175458051
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            352.74390439502895
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -528.067175458051,
+          "maxPnL": 3957.7284627332856,
+          "minPnLSpot": 400,
+          "maxPnLSpot": 310
+        }
+      }
+    },
+    {
+      "name": "Call debit spread",
+      "position": {
+        "id": "CDS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 7.3632568096270745
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 2.5068347847817165
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 485.6422024845358,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -85.6422024845358,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 0,
+            "pnl": -485.6422024845358
+          },
+          {
+            "spot": 330,
+            "positionValue": 0,
+            "pnl": -485.6422024845358
+          },
+          {
+            "spot": 345,
+            "positionValue": 0,
+            "pnl": -485.6422024845358
+          },
+          {
+            "spot": 350,
+            "positionValue": 0,
+            "pnl": -485.6422024845358
+          },
+          {
+            "spot": 354,
+            "positionValue": 400,
+            "pnl": -85.6422024845358
+          },
+          {
+            "spot": 354.85642202484536,
+            "positionValue": 485.6422024845358,
+            "pnl": 0
+          },
+          {
+            "spot": 355,
+            "positionValue": 500,
+            "pnl": 14.357797515464199
+          },
+          {
+            "spot": 360,
+            "positionValue": 1000,
+            "pnl": 514.3577975154642
+          },
+          {
+            "spot": 365,
+            "positionValue": 1000,
+            "pnl": 514.3577975154642
+          },
+          {
+            "spot": 380,
+            "positionValue": 1000,
+            "pnl": 514.3577975154644
+          },
+          {
+            "spot": 400,
+            "positionValue": 1000,
+            "pnl": 514.3577975154644
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            354.85642202484536
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 514.3577975154642
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 485.6422024845358
+          },
+          "maxProfitRegions": [
+            {
+              "min": 360,
+              "max": null
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 0,
+              "max": 350
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -485.6422024845358,
+          "maxPnL": 514.3577975154644,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 380
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -10.922716537558586,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 0.005484508906905037,
+            "pnl": -485.6367179756289
+          },
+          {
+            "spot": 330,
+            "positionValue": 9.216711007061512,
+            "pnl": -476.4254914774742
+          },
+          {
+            "spot": 345,
+            "positionValue": 182.3687626501247,
+            "pnl": -303.2734398344111
+          },
+          {
+            "spot": 350,
+            "positionValue": 331.51428808087576,
+            "pnl": -154.12791440366007
+          },
+          {
+            "spot": 354,
+            "positionValue": 474.7194859469772,
+            "pnl": -10.922716537558586
+          },
+          {
+            "spot": 354.2960562729277,
+            "positionValue": 485.64220247356076,
+            "pnl": -1.0975043096550507e-8
+          },
+          {
+            "spot": 355,
+            "positionValue": 511.6105138578277,
+            "pnl": 25.968311373291897
+          },
+          {
+            "spot": 360,
+            "positionValue": 687.369456598384,
+            "pnl": 201.72725411384818
+          },
+          {
+            "spot": 365,
+            "positionValue": 826.9735880025905,
+            "pnl": 341.33138551805473
+          },
+          {
+            "spot": 380,
+            "positionValue": 988.1987480009459,
+            "pnl": 502.55654551640964
+          },
+          {
+            "spot": 400,
+            "positionValue": 999.5290612885929,
+            "pnl": 513.8868588040568
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            354.2960562729277
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -485.6367179756289,
+          "maxPnL": 513.8868588040568,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 400
+        }
+      }
+    },
+    {
+      "name": "Call credit spread",
+      "position": {
+        "id": "CCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 7.3632568096270745
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 2.5068347847817165
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": -485.6422024845358,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 85.6422024845358,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 0,
+            "pnl": 485.6422024845358
+          },
+          {
+            "spot": 330,
+            "positionValue": 0,
+            "pnl": 485.6422024845358
+          },
+          {
+            "spot": 345,
+            "positionValue": 0,
+            "pnl": 485.6422024845358
+          },
+          {
+            "spot": 350,
+            "positionValue": 0,
+            "pnl": 485.6422024845358
+          },
+          {
+            "spot": 354,
+            "positionValue": -400,
+            "pnl": 85.6422024845358
+          },
+          {
+            "spot": 354.85642202484536,
+            "positionValue": -485.6422024845358,
+            "pnl": 0
+          },
+          {
+            "spot": 355,
+            "positionValue": -500,
+            "pnl": -14.357797515464199
+          },
+          {
+            "spot": 360,
+            "positionValue": -1000,
+            "pnl": -514.3577975154642
+          },
+          {
+            "spot": 365,
+            "positionValue": -1000,
+            "pnl": -514.3577975154642
+          },
+          {
+            "spot": 380,
+            "positionValue": -1000,
+            "pnl": -514.3577975154644
+          },
+          {
+            "spot": 400,
+            "positionValue": -1000,
+            "pnl": -514.3577975154644
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            354.85642202484536
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 485.6422024845358
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 514.3577975154642
+          },
+          "maxProfitRegions": [
+            {
+              "min": 0,
+              "max": 350
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 360,
+              "max": null
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -514.3577975154644,
+          "maxPnL": 485.6422024845358,
+          "minPnLSpot": 380,
+          "maxPnLSpot": 310
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 10.922716537558586,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -0.005484508906905037,
+            "pnl": 485.6367179756289
+          },
+          {
+            "spot": 330,
+            "positionValue": -9.216711007061512,
+            "pnl": 476.4254914774742
+          },
+          {
+            "spot": 345,
+            "positionValue": -182.3687626501247,
+            "pnl": 303.2734398344111
+          },
+          {
+            "spot": 350,
+            "positionValue": -331.51428808087576,
+            "pnl": 154.12791440366007
+          },
+          {
+            "spot": 354,
+            "positionValue": -474.7194859469772,
+            "pnl": 10.922716537558586
+          },
+          {
+            "spot": 354.2960562729277,
+            "positionValue": -485.64220247356076,
+            "pnl": 1.0975043096550507e-8
+          },
+          {
+            "spot": 355,
+            "positionValue": -511.6105138578277,
+            "pnl": -25.968311373291897
+          },
+          {
+            "spot": 360,
+            "positionValue": -687.369456598384,
+            "pnl": -201.72725411384818
+          },
+          {
+            "spot": 365,
+            "positionValue": -826.9735880025905,
+            "pnl": -341.33138551805473
+          },
+          {
+            "spot": 380,
+            "positionValue": -988.1987480009459,
+            "pnl": -502.55654551640964
+          },
+          {
+            "spot": 400,
+            "positionValue": -999.5290612885929,
+            "pnl": -513.8868588040568
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            354.2960562729277
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -513.8868588040568,
+          "maxPnL": 485.6367179756289,
+          "minPnLSpot": 400,
+          "maxPnLSpot": 310
+        }
+      }
+    },
+    {
+      "name": "Put debit spread",
+      "position": {
+        "id": "PDS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 8.25793142300796
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 3.1220217390916076
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 513.5909683916352,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 86.40903160836473,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 1000,
+            "pnl": 486.4090316083648
+          },
+          {
+            "spot": 330,
+            "positionValue": 1000,
+            "pnl": 486.409031608365
+          },
+          {
+            "spot": 345,
+            "positionValue": 1000,
+            "pnl": 486.4090316083647
+          },
+          {
+            "spot": 350,
+            "positionValue": 1000,
+            "pnl": 486.4090316083647
+          },
+          {
+            "spot": 354,
+            "positionValue": 600,
+            "pnl": 86.40903160836473
+          },
+          {
+            "spot": 354.86409031608366,
+            "positionValue": 513.5909683916339,
+            "pnl": -1.4210854715202004e-12
+          },
+          {
+            "spot": 355,
+            "positionValue": 500,
+            "pnl": -13.590968391635272
+          },
+          {
+            "spot": 360,
+            "positionValue": 0,
+            "pnl": -513.5909683916352
+          },
+          {
+            "spot": 365,
+            "positionValue": 0,
+            "pnl": -513.5909683916352
+          },
+          {
+            "spot": 380,
+            "positionValue": 0,
+            "pnl": -513.5909683916352
+          },
+          {
+            "spot": 400,
+            "positionValue": 0,
+            "pnl": -513.5909683916352
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            354.86409031608366
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 486.4090316083675
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 513.5909683916352
+          },
+          "maxProfitRegions": [
+            {
+              "min": 0,
+              "max": 350
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 360,
+              "max": null
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -513.5909683916352,
+          "maxPnL": 486.409031608365,
+          "minPnLSpot": 360,
+          "maxPnLSpot": 330
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 11.251285561029079,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 999.5562553907348,
+            "pnl": 485.96528699909913
+          },
+          {
+            "spot": 330,
+            "positionValue": 990.3450288925799,
+            "pnl": 476.75406050094443
+          },
+          {
+            "spot": 345,
+            "positionValue": 817.1929772495162,
+            "pnl": 303.6020088578809
+          },
+          {
+            "spot": 350,
+            "positionValue": 668.0474518187651,
+            "pnl": 154.45648342712985
+          },
+          {
+            "spot": 354,
+            "positionValue": 524.8422539526644,
+            "pnl": 11.251285561029079
+          },
+          {
+            "spot": 354.30495964421425,
+            "positionValue": 513.5909683395155,
+            "pnl": -5.211973075347487e-8
+          },
+          {
+            "spot": 355,
+            "positionValue": 487.951226041811,
+            "pnl": -25.639742349824246
+          },
+          {
+            "spot": 360,
+            "positionValue": 312.19228330125975,
+            "pnl": -201.39868509037555
+          },
+          {
+            "spot": 365,
+            "positionValue": 172.58815189705103,
+            "pnl": -341.00281649458424
+          },
+          {
+            "spot": 380,
+            "positionValue": 11.36299189868961,
+            "pnl": -502.2279764929457
+          },
+          {
+            "spot": 400,
+            "positionValue": 0.032678611050855295,
+            "pnl": -513.5582897805845
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            354.30495964421425
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -513.5582897805845,
+          "maxPnL": 485.96528699909913,
+          "minPnLSpot": 400,
+          "maxPnLSpot": 310
+        }
+      }
+    },
+    {
+      "name": "Put credit spread",
+      "position": {
+        "id": "PCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 8.25793142300796
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 3.1220217390916076
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": -513.5909683916352,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -86.40903160836473,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -1000,
+            "pnl": -486.4090316083648
+          },
+          {
+            "spot": 330,
+            "positionValue": -1000,
+            "pnl": -486.409031608365
+          },
+          {
+            "spot": 345,
+            "positionValue": -1000,
+            "pnl": -486.4090316083647
+          },
+          {
+            "spot": 350,
+            "positionValue": -1000,
+            "pnl": -486.4090316083647
+          },
+          {
+            "spot": 354,
+            "positionValue": -600,
+            "pnl": -86.40903160836473
+          },
+          {
+            "spot": 354.86409031608366,
+            "positionValue": -513.5909683916339,
+            "pnl": 1.4210854715202004e-12
+          },
+          {
+            "spot": 355,
+            "positionValue": -500,
+            "pnl": 13.590968391635272
+          },
+          {
+            "spot": 360,
+            "positionValue": 0,
+            "pnl": 513.5909683916352
+          },
+          {
+            "spot": 365,
+            "positionValue": 0,
+            "pnl": 513.5909683916352
+          },
+          {
+            "spot": 380,
+            "positionValue": 0,
+            "pnl": 513.5909683916352
+          },
+          {
+            "spot": 400,
+            "positionValue": 0,
+            "pnl": 513.5909683916352
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            354.86409031608366
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 513.5909683916352
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 486.4090316083675
+          },
+          "maxProfitRegions": [
+            {
+              "min": 360,
+              "max": null
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 0,
+              "max": 350
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -486.409031608365,
+          "maxPnL": 513.5909683916352,
+          "minPnLSpot": 330,
+          "maxPnLSpot": 360
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -11.251285561029079,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -999.5562553907348,
+            "pnl": -485.96528699909913
+          },
+          {
+            "spot": 330,
+            "positionValue": -990.3450288925799,
+            "pnl": -476.75406050094443
+          },
+          {
+            "spot": 345,
+            "positionValue": -817.1929772495162,
+            "pnl": -303.6020088578809
+          },
+          {
+            "spot": 350,
+            "positionValue": -668.0474518187651,
+            "pnl": -154.45648342712985
+          },
+          {
+            "spot": 354,
+            "positionValue": -524.8422539526644,
+            "pnl": -11.251285561029079
+          },
+          {
+            "spot": 354.30495964421425,
+            "positionValue": -513.5909683395155,
+            "pnl": 5.211973075347487e-8
+          },
+          {
+            "spot": 355,
+            "positionValue": -487.951226041811,
+            "pnl": 25.639742349824246
+          },
+          {
+            "spot": 360,
+            "positionValue": -312.19228330125975,
+            "pnl": 201.39868509037555
+          },
+          {
+            "spot": 365,
+            "positionValue": -172.58815189705103,
+            "pnl": 341.00281649458424
+          },
+          {
+            "spot": 380,
+            "positionValue": -11.36299189868961,
+            "pnl": 502.2279764929457
+          },
+          {
+            "spot": 400,
+            "positionValue": -0.032678611050855295,
+            "pnl": 513.5582897805845
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            354.30495964421425
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -485.96528699909913,
+          "maxPnL": 513.5582897805845,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 400
+        }
+      }
+    },
+    {
+      "name": "Long straddle",
+      "position": {
+        "id": "LSTRAD",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 980.6520578428433,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -880.6520578428433,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 4500,
+            "pnl": 3519.3479421571565
+          },
+          {
+            "spot": 330,
+            "positionValue": 2500,
+            "pnl": 1519.3479421571567
+          },
+          {
+            "spot": 345,
+            "positionValue": 1000,
+            "pnl": 19.347942157156695
+          },
+          {
+            "spot": 345.19347942157157,
+            "positionValue": 980.6520578428433,
+            "pnl": 0
+          },
+          {
+            "spot": 354,
+            "positionValue": 100,
+            "pnl": -880.6520578428433
+          },
+          {
+            "spot": 355,
+            "positionValue": 0,
+            "pnl": -980.6520578428433
+          },
+          {
+            "spot": 364.80652057842843,
+            "positionValue": 980.6520578428433,
+            "pnl": 0
+          },
+          {
+            "spot": 365,
+            "positionValue": 1000,
+            "pnl": 19.347942157156695
+          },
+          {
+            "spot": 380,
+            "positionValue": 2500,
+            "pnl": 1519.3479421571567
+          },
+          {
+            "spot": 400,
+            "positionValue": 4500,
+            "pnl": 3519.347942157157
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            345.19347942157157,
+            364.80652057842843
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "unlimited"
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 980.6520578428433
+          },
+          "maxProfitRegions": [],
+          "maxLossRegions": [
+            {
+              "min": 355,
+              "max": 355
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -980.6520578428433,
+          "maxPnL": 3519.347942157157,
+          "minPnLSpot": 355,
+          "maxPnLSpot": 400
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -148.9611471753676,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 4485.801420930817,
+            "pnl": 3505.149363087973
+          },
+          {
+            "spot": 330,
+            "positionValue": 2490.192760561421,
+            "pnl": 1509.540702718578
+          },
+          {
+            "spot": 345,
+            "positionValue": 1169.784390473763,
+            "pnl": 189.1323326309198
+          },
+          {
+            "spot": 348.3581646560924,
+            "positionValue": 980.652057844138,
+            "pnl": 1.2946088645549025e-9
+          },
+          {
+            "spot": 354,
+            "positionValue": 831.6909106674757,
+            "pnl": -148.9611471753676
+          },
+          {
+            "spot": 355,
+            "positionValue": 830.0974823495096,
+            "pnl": -150.5545754933337
+          },
+          {
+            "spot": 361.0931904538302,
+            "positionValue": 980.6520579295267,
+            "pnl": 8.668337159178918e-8
+          },
+          {
+            "spot": 365,
+            "positionValue": 1203.0996628026096,
+            "pnl": 222.44760495976618
+          },
+          {
+            "spot": 380,
+            "positionValue": 2520.998733457687,
+            "pnl": 1540.346675614844
+          },
+          {
+            "spot": 400,
+            "positionValue": 4513.815632647094,
+            "pnl": 3533.1635748042518
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            348.3581646560924,
+            361.0931904538302
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -150.5545754933337,
+          "maxPnL": 3533.1635748042518,
+          "minPnLSpot": 355,
+          "maxPnLSpot": 400
+        }
+      }
+    },
+    {
+      "name": "Long strangle",
+      "position": {
+        "id": "LSTRANGLE",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 293.3905646427988,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -293.3905646427988,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 3500,
+            "pnl": 3206.609435357201
+          },
+          {
+            "spot": 330,
+            "positionValue": 1500,
+            "pnl": 1206.6094353572012
+          },
+          {
+            "spot": 342.06609435357205,
+            "positionValue": 293.3905646427945,
+            "pnl": -4.263256414560601e-12
+          },
+          {
+            "spot": 345,
+            "positionValue": 0,
+            "pnl": -293.3905646427988
+          },
+          {
+            "spot": 354,
+            "positionValue": 0,
+            "pnl": -293.3905646427988
+          },
+          {
+            "spot": 355,
+            "positionValue": 0,
+            "pnl": -293.3905646427988
+          },
+          {
+            "spot": 365,
+            "positionValue": 0,
+            "pnl": -293.3905646427988
+          },
+          {
+            "spot": 367.933905646428,
+            "positionValue": 293.3905646428002,
+            "pnl": 1.4210854715202004e-12
+          },
+          {
+            "spot": 380,
+            "positionValue": 1500,
+            "pnl": 1206.6094353572012
+          },
+          {
+            "spot": 400,
+            "positionValue": 3500,
+            "pnl": 3206.609435357201
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            342.06609435357205,
+            367.933905646428
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "unlimited"
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 293.3905646427988
+          },
+          "maxProfitRegions": [],
+          "maxLossRegions": [
+            {
+              "min": 345,
+              "max": 365
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -293.3905646427988,
+          "maxPnL": 3206.609435357201,
+          "minPnLSpot": 345,
+          "maxPnLSpot": 310
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -102.41504644223767,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 3486.294538385927,
+            "pnl": 3192.903973743128
+          },
+          {
+            "spot": 330,
+            "positionValue": 1519.890398812498,
+            "pnl": 1226.4998341696994
+          },
+          {
+            "spot": 345,
+            "positionValue": 420.58105389212113,
+            "pnl": 127.19048924932235
+          },
+          {
+            "spot": 348.26926225679927,
+            "positionValue": 293.3905646370981,
+            "pnl": -5.700684369003284e-9
+          },
+          {
+            "spot": 354,
+            "positionValue": 190.9755182005611,
+            "pnl": -102.41504644223767
+          },
+          {
+            "spot": 355,
+            "positionValue": 189.20372168533817,
+            "pnl": -104.18684295746061
+          },
+          {
+            "spot": 361.43122674140614,
+            "positionValue": 293.390564614873,
+            "pnl": -2.7925750600843458e-8
+          },
+          {
+            "spot": 365,
+            "positionValue": 436.16306362782996,
+            "pnl": 142.77249898503115
+          },
+          {
+            "spot": 380,
+            "positionValue": 1551.6166986020637,
+            "pnl": 1258.226133959265
+          },
+          {
+            "spot": 400,
+            "positionValue": 3514.432484051998,
+            "pnl": 3221.041919409199
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            348.26926225679927,
+            361.43122674140614
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -104.18684295746061,
+          "maxPnL": 3221.041919409199,
+          "minPnLSpot": 355,
+          "maxPnLSpot": 400
+        }
+      }
+    },
+    {
+      "name": "Long call calendar",
+      "position": {
+        "id": "LCCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.949153657436682
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 642.3358760145163,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 304.94055651480494,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 20.84057473000218,
+            "pnl": -621.4953012845142
+          },
+          {
+            "spot": 330,
+            "positionValue": 177.31762636519122,
+            "pnl": -465.01824964932507
+          },
+          {
+            "spot": 345,
+            "positionValue": 555.4458617498881,
+            "pnl": -86.89001426462823
+          },
+          {
+            "spot": 347.28676569997333,
+            "positionValue": 642.3358759278472,
+            "pnl": -8.666916073707398e-8
+          },
+          {
+            "spot": 354,
+            "positionValue": 947.2764325293213,
+            "pnl": 304.94055651480494
+          },
+          {
+            "spot": 355,
+            "positionValue": 999.1199623333443,
+            "pnl": 356.78408631882803
+          },
+          {
+            "spot": 363.87867554847617,
+            "positionValue": 642.335876082268,
+            "pnl": 6.775167094019707e-8
+          },
+          {
+            "spot": 365,
+            "positionValue": 605.903553404886,
+            "pnl": -36.43232260963032
+          },
+          {
+            "spot": 380,
+            "positionValue": 272.44182752138477,
+            "pnl": -369.8940484931313
+          },
+          {
+            "spot": 400,
+            "positionValue": 116.20052811452388,
+            "pnl": -526.1353478999927
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            347.28676569997333,
+            363.87867554847617
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "unavailable"
+          },
+          "maxLoss": {
+            "kind": "unavailable"
+          },
+          "maxProfitRegions": [],
+          "maxLossRegions": []
+        },
+        "sampledStatistics": {
+          "minPnL": -621.4953012845142,
+          "maxPnL": 356.78408631882803,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 355
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 133.7664057816056,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 58.65903211761651,
+            "pnl": -583.6768438968998
+          },
+          {
+            "spot": 330,
+            "positionValue": 297.5721218309865,
+            "pnl": -344.76375418352995
+          },
+          {
+            "spot": 344.68241361668333,
+            "positionValue": 642.3358759786332,
+            "pnl": -3.588309027691139e-8
+          },
+          {
+            "spot": 345,
+            "positionValue": 649.3474779019728,
+            "pnl": 7.011601887456493
+          },
+          {
+            "spot": 354,
+            "positionValue": 776.1022817961218,
+            "pnl": 133.7664057816056
+          },
+          {
+            "spot": 355,
+            "positionValue": 779.1247591478793,
+            "pnl": 136.78888313336302
+          },
+          {
+            "spot": 365,
+            "positionValue": 688.5747947423824,
+            "pnl": 46.23891872786601
+          },
+          {
+            "spot": 367.4787937523797,
+            "positionValue": 642.335876053525,
+            "pnl": 3.90087961932295e-8
+          },
+          {
+            "spot": 380,
+            "positionValue": 395.3129874345336,
+            "pnl": -247.02288857998246
+          },
+          {
+            "spot": 400,
+            "positionValue": 170.11122220399102,
+            "pnl": -472.2246538105255
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            344.68241361668333,
+            367.4787937523797
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -583.6768438968998,
+          "maxPnL": 136.78888313336302,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 355
+        }
+      }
+    },
+    {
+      "name": "Long put calendar",
+      "position": {
+        "id": "LPCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.900311259987092
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 561.9585578850179,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 304.87271183829137,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -60.71348941408178,
+            "pnl": -622.6720472990992
+          },
+          {
+            "spot": 330,
+            "positionValue": 96.26760828386978,
+            "pnl": -465.6909496011481
+          },
+          {
+            "spot": 345,
+            "positionValue": 474.77387821563184,
+            "pnl": -87.1846796693859
+          },
+          {
+            "spot": 347.29270808165893,
+            "positionValue": 561.9585578890792,
+            "pnl": 4.061462277604733e-9
+          },
+          {
+            "spot": 354,
+            "positionValue": 866.8312697233091,
+            "pnl": 304.87271183829137
+          },
+          {
+            "spot": 355,
+            "positionValue": 918.7000018304673,
+            "pnl": 356.74144394544953
+          },
+          {
+            "spot": 363.88411774009,
+            "positionValue": 561.9585578570849,
+            "pnl": -2.793285602820106e-8
+          },
+          {
+            "spot": 365,
+            "positionValue": 525.7356159333909,
+            "pnl": -36.22294195162681
+          },
+          {
+            "spot": 380,
+            "positionValue": 192.65192459696365,
+            "pnl": -369.30663328805406
+          },
+          {
+            "spot": 400,
+            "positionValue": 36.91467125285861,
+            "pnl": -525.0438866321592
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            347.29270808165893,
+            363.88411774009
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "unavailable"
+          },
+          "maxLoss": {
+            "kind": "unavailable"
+          },
+          "maxProfitRegions": [],
+          "maxLossRegions": []
+        },
+        "sampledStatistics": {
+          "minPnL": -622.6720472990992,
+          "maxPnL": 356.74144394544953,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 355
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 133.73733592229655,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -22.85620860095605,
+            "pnl": -584.8147664859735
+          },
+          {
+            "spot": 330,
+            "positionValue": 216.56090508048464,
+            "pnl": -345.3976528045332
+          },
+          {
+            "spot": 344.6942614368163,
+            "positionValue": 561.958557871759,
+            "pnl": -1.325872744928347e-8
+          },
+          {
+            "spot": 345,
+            "positionValue": 568.7142791275364,
+            "pnl": 6.755721242518575
+          },
+          {
+            "spot": 354,
+            "positionValue": 695.6958938073142,
+            "pnl": 133.73733592229655
+          },
+          {
+            "spot": 355,
+            "positionValue": 698.7435723574777,
+            "pnl": 136.78501447245992
+          },
+          {
+            "spot": 365,
+            "positionValue": 608.4456199360254,
+            "pnl": 46.48706205100768
+          },
+          {
+            "spot": 367.49465375905856,
+            "positionValue": 561.9585579097588,
+            "pnl": 2.474109805916669e-8
+          },
+          {
+            "spot": 380,
+            "positionValue": 315.5618306042249,
+            "pnl": -246.3967272807929
+          },
+          {
+            "spot": 400,
+            "positionValue": 90.86408934175016,
+            "pnl": -471.09446854326757
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            344.6942614368163,
+            367.49465375905856
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -584.8147664859735,
+          "maxPnL": 136.78501447245992,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 355
+        }
+      }
+    },
+    {
+      "name": "Short call calendar",
+      "position": {
+        "id": "SCCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.949153657436682
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": -642.3358760145163,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -304.94055651480494,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -20.84057473000218,
+            "pnl": 621.4953012845142
+          },
+          {
+            "spot": 330,
+            "positionValue": -177.31762636519122,
+            "pnl": 465.01824964932507
+          },
+          {
+            "spot": 345,
+            "positionValue": -555.4458617498881,
+            "pnl": 86.89001426462823
+          },
+          {
+            "spot": 347.28676569997333,
+            "positionValue": -642.3358759278472,
+            "pnl": 8.666916073707398e-8
+          },
+          {
+            "spot": 354,
+            "positionValue": -947.2764325293213,
+            "pnl": -304.94055651480494
+          },
+          {
+            "spot": 355,
+            "positionValue": -999.1199623333443,
+            "pnl": -356.78408631882803
+          },
+          {
+            "spot": 363.87867554847617,
+            "positionValue": -642.335876082268,
+            "pnl": -6.775167094019707e-8
+          },
+          {
+            "spot": 365,
+            "positionValue": -605.903553404886,
+            "pnl": 36.43232260963032
+          },
+          {
+            "spot": 380,
+            "positionValue": -272.44182752138477,
+            "pnl": 369.8940484931313
+          },
+          {
+            "spot": 400,
+            "positionValue": -116.20052811452388,
+            "pnl": 526.1353478999927
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            347.28676569997333,
+            363.87867554847617
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "unavailable"
+          },
+          "maxLoss": {
+            "kind": "unavailable"
+          },
+          "maxProfitRegions": [],
+          "maxLossRegions": []
+        },
+        "sampledStatistics": {
+          "minPnL": -356.78408631882803,
+          "maxPnL": 621.4953012845142,
+          "minPnLSpot": 355,
+          "maxPnLSpot": 310
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -133.7664057816056,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -58.65903211761651,
+            "pnl": 583.6768438968998
+          },
+          {
+            "spot": 330,
+            "positionValue": -297.5721218309865,
+            "pnl": 344.76375418352995
+          },
+          {
+            "spot": 344.68241361668333,
+            "positionValue": -642.3358759786332,
+            "pnl": 3.588309027691139e-8
+          },
+          {
+            "spot": 345,
+            "positionValue": -649.3474779019728,
+            "pnl": -7.011601887456493
+          },
+          {
+            "spot": 354,
+            "positionValue": -776.1022817961218,
+            "pnl": -133.7664057816056
+          },
+          {
+            "spot": 355,
+            "positionValue": -779.1247591478793,
+            "pnl": -136.78888313336302
+          },
+          {
+            "spot": 365,
+            "positionValue": -688.5747947423824,
+            "pnl": -46.23891872786601
+          },
+          {
+            "spot": 367.4787937523797,
+            "positionValue": -642.335876053525,
+            "pnl": -3.90087961932295e-8
+          },
+          {
+            "spot": 380,
+            "positionValue": -395.3129874345336,
+            "pnl": 247.02288857998246
+          },
+          {
+            "spot": 400,
+            "positionValue": -170.11122220399102,
+            "pnl": 472.2246538105255
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            344.68241361668333,
+            367.4787937523797
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -136.78888313336302,
+          "maxPnL": 583.6768438968998,
+          "minPnLSpot": 355,
+          "maxPnLSpot": 310
+        }
+      }
+    },
+    {
+      "name": "Short put calendar",
+      "position": {
+        "id": "SPCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.900311259987092
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": -561.9585578850179,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -304.87271183829137,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 60.71348941408178,
+            "pnl": 622.6720472990992
+          },
+          {
+            "spot": 330,
+            "positionValue": -96.26760828386978,
+            "pnl": 465.6909496011481
+          },
+          {
+            "spot": 345,
+            "positionValue": -474.77387821563184,
+            "pnl": 87.1846796693859
+          },
+          {
+            "spot": 347.29270808165893,
+            "positionValue": -561.9585578890792,
+            "pnl": -4.061462277604733e-9
+          },
+          {
+            "spot": 354,
+            "positionValue": -866.8312697233091,
+            "pnl": -304.87271183829137
+          },
+          {
+            "spot": 355,
+            "positionValue": -918.7000018304673,
+            "pnl": -356.74144394544953
+          },
+          {
+            "spot": 363.88411774009,
+            "positionValue": -561.9585578570849,
+            "pnl": 2.793285602820106e-8
+          },
+          {
+            "spot": 365,
+            "positionValue": -525.7356159333909,
+            "pnl": 36.22294195162681
+          },
+          {
+            "spot": 380,
+            "positionValue": -192.65192459696365,
+            "pnl": 369.30663328805406
+          },
+          {
+            "spot": 400,
+            "positionValue": -36.91467125285861,
+            "pnl": 525.0438866321592
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            347.29270808165893,
+            363.88411774009
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "unavailable"
+          },
+          "maxLoss": {
+            "kind": "unavailable"
+          },
+          "maxProfitRegions": [],
+          "maxLossRegions": []
+        },
+        "sampledStatistics": {
+          "minPnL": -356.74144394544953,
+          "maxPnL": 622.6720472990992,
+          "minPnLSpot": 355,
+          "maxPnLSpot": 310
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -133.73733592229655,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 22.85620860095605,
+            "pnl": 584.8147664859735
+          },
+          {
+            "spot": 330,
+            "positionValue": -216.56090508048464,
+            "pnl": 345.3976528045332
+          },
+          {
+            "spot": 344.6942614368163,
+            "positionValue": -561.958557871759,
+            "pnl": 1.325872744928347e-8
+          },
+          {
+            "spot": 345,
+            "positionValue": -568.7142791275364,
+            "pnl": -6.755721242518575
+          },
+          {
+            "spot": 354,
+            "positionValue": -695.6958938073142,
+            "pnl": -133.73733592229655
+          },
+          {
+            "spot": 355,
+            "positionValue": -698.7435723574777,
+            "pnl": -136.78501447245992
+          },
+          {
+            "spot": 365,
+            "positionValue": -608.4456199360254,
+            "pnl": -46.48706205100768
+          },
+          {
+            "spot": 367.49465375905856,
+            "positionValue": -561.9585579097588,
+            "pnl": -2.474109805916669e-8
+          },
+          {
+            "spot": 380,
+            "positionValue": -315.5618306042249,
+            "pnl": 246.3967272807929
+          },
+          {
+            "spot": 400,
+            "positionValue": -90.86408934175016,
+            "pnl": 471.09446854326757
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            344.6942614368163,
+            367.49465375905856
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -136.78501447245992,
+          "maxPnL": 584.8147664859735,
+          "minPnLSpot": 355,
+          "maxPnLSpot": 310
+        }
+      }
+    },
+    {
+      "name": "Call LEAPS",
+      "position": {
+        "id": "LEAPS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1842728400000,
+            "impliedVolatility": 0.28800000000000003,
+            "entryPrice": 66.67662485598657
+          }
+        ]
+      },
+      "earliestExpiration": 1842728400000,
+      "totalEntryCost": 6667.662485598657,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1842728400000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -4767.662485598657,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 0,
+            "pnl": -6667.662485598657
+          },
+          {
+            "spot": 330,
+            "positionValue": 0,
+            "pnl": -6667.662485598657
+          },
+          {
+            "spot": 335,
+            "positionValue": 0,
+            "pnl": -6667.662485598657
+          },
+          {
+            "spot": 345,
+            "positionValue": 1000,
+            "pnl": -5667.662485598657
+          },
+          {
+            "spot": 354,
+            "positionValue": 1900,
+            "pnl": -4767.662485598657
+          },
+          {
+            "spot": 355,
+            "positionValue": 2000,
+            "pnl": -4667.662485598657
+          },
+          {
+            "spot": 365,
+            "positionValue": 3000,
+            "pnl": -3667.6624855986574
+          },
+          {
+            "spot": 380,
+            "positionValue": 4500,
+            "pnl": -2167.6624855986574
+          },
+          {
+            "spot": 400,
+            "positionValue": 6500,
+            "pnl": -167.66248559865744
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            401.6766248559866
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "unlimited"
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 6667.662485598657
+          },
+          "maxProfitRegions": [],
+          "maxLossRegions": [
+            {
+              "min": 0,
+              "max": 335
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -6667.662485598657,
+          "maxPnL": -167.66248559865744,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 400
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 438.55872148447475,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 4397.592642839876,
+            "pnl": -2270.069842758781
+          },
+          {
+            "spot": 330,
+            "positionValue": 5557.667226961766,
+            "pnl": -1109.9952586368913
+          },
+          {
+            "spot": 335,
+            "positionValue": 5866.836807246068,
+            "pnl": -800.8256783525894
+          },
+          {
+            "spot": 345,
+            "positionValue": 6506.77188749113,
+            "pnl": -160.89059810752815
+          },
+          {
+            "spot": 347.4478639065637,
+            "positionValue": 6667.662485586439,
+            "pnl": -1.2218492884130683e-8
+          },
+          {
+            "spot": 354,
+            "positionValue": 7106.221207083132,
+            "pnl": 438.55872148447475
+          },
+          {
+            "spot": 355,
+            "positionValue": 7174.146952547812,
+            "pnl": 506.4844669491549
+          },
+          {
+            "spot": 365,
+            "positionValue": 7867.329004178017,
+            "pnl": 1199.6665185793604
+          },
+          {
+            "spot": 380,
+            "positionValue": 8951.949438946865,
+            "pnl": 2284.286953348209
+          },
+          {
+            "spot": 400,
+            "positionValue": 10473.576933000151,
+            "pnl": 3805.9144474014943
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            347.4478639065637
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -2270.069842758781,
+          "maxPnL": 3805.9144474014943,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 400
+        }
+      }
+    },
+    {
+      "name": "Put LEAPS",
+      "position": {
+        "id": "PLEAPS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1842728400000,
+            "impliedVolatility": 0.27399999999999997,
+            "entryPrice": 47.44975002598568
+          }
+        ]
+      },
+      "earliestExpiration": 1842728400000,
+      "totalEntryCost": 4744.975002598568,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1842728400000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": -2644.9750025985677,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 6500,
+            "pnl": 1755.024997401432
+          },
+          {
+            "spot": 327.5502499740143,
+            "positionValue": 4744.975002598568,
+            "pnl": 0
+          },
+          {
+            "spot": 330,
+            "positionValue": 4500,
+            "pnl": -244.97500259856793
+          },
+          {
+            "spot": 345,
+            "positionValue": 3000,
+            "pnl": -1744.975002598568
+          },
+          {
+            "spot": 354,
+            "positionValue": 2100,
+            "pnl": -2644.9750025985677
+          },
+          {
+            "spot": 355,
+            "positionValue": 2000,
+            "pnl": -2744.9750025985677
+          },
+          {
+            "spot": 365,
+            "positionValue": 1000,
+            "pnl": -3744.9750025985677
+          },
+          {
+            "spot": 375,
+            "positionValue": 0,
+            "pnl": -4744.975002598568
+          },
+          {
+            "spot": 380,
+            "positionValue": 0,
+            "pnl": -4744.975002598568
+          },
+          {
+            "spot": 400,
+            "positionValue": 0,
+            "pnl": -4744.975002598568
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            327.5502499740143
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 32755.024997401433
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 4744.975002598568
+          },
+          "maxProfitRegions": [
+            {
+              "min": 0,
+              "max": 0
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 375,
+              "max": null
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -4744.975002598568,
+          "maxPnL": 1755.024997401432,
+          "minPnLSpot": 375,
+          "maxPnLSpot": 310
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 497.4856135990848,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 7436.958858943137,
+            "pnl": 2691.983856344569
+          },
+          {
+            "spot": 330,
+            "positionValue": 6361.708166608204,
+            "pnl": 1616.7331640096363
+          },
+          {
+            "spot": 345,
+            "positionValue": 5641.1004575848265,
+            "pnl": 896.1254549862588
+          },
+          {
+            "spot": 354,
+            "positionValue": 5242.460616197653,
+            "pnl": 497.4856135990848
+          },
+          {
+            "spot": 355,
+            "positionValue": 5199.680478498939,
+            "pnl": 454.7054759003714
+          },
+          {
+            "spot": 365,
+            "positionValue": 4788.067635346087,
+            "pnl": 43.09263274751913
+          },
+          {
+            "spot": 366.0893517837394,
+            "positionValue": 4744.975002678822,
+            "pnl": 8.02543809186318e-8
+          },
+          {
+            "spot": 375,
+            "positionValue": 4404.977022176635,
+            "pnl": -339.99798042193277
+          },
+          {
+            "spot": 380,
+            "positionValue": 4223.708792270312,
+            "pnl": -521.2662103282554
+          },
+          {
+            "spot": 400,
+            "positionValue": 3563.119205479552,
+            "pnl": -1181.855797119016
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            366.0893517837394
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -1181.855797119016,
+          "maxPnL": 2691.983856344569,
+          "minPnLSpot": 400,
+          "maxPnLSpot": 310
+        }
+      }
+    },
+    {
+      "name": "Iron condor",
+      "position": {
+        "id": "IC",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.272,
+            "entryPrice": 0.3950296550761365
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.23800000000000002,
+            "entryPrice": 0.2051885416535626
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": -233.36874496982887,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 233.36874496982887,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -1000,
+            "pnl": -766.6312550301711
+          },
+          {
+            "spot": 330,
+            "positionValue": -1000,
+            "pnl": -766.6312550301711
+          },
+          {
+            "spot": 335,
+            "positionValue": -1000,
+            "pnl": -766.6312550301711
+          },
+          {
+            "spot": 342.6663125503017,
+            "positionValue": -233.36874496982887,
+            "pnl": 0
+          },
+          {
+            "spot": 345,
+            "positionValue": 0,
+            "pnl": 233.36874496982887
+          },
+          {
+            "spot": 354,
+            "positionValue": 0,
+            "pnl": 233.36874496982887
+          },
+          {
+            "spot": 355,
+            "positionValue": 0,
+            "pnl": 233.36874496982887
+          },
+          {
+            "spot": 365,
+            "positionValue": 0,
+            "pnl": 233.36874496982887
+          },
+          {
+            "spot": 367.3336874496983,
+            "positionValue": -233.36874496982887,
+            "pnl": 0
+          },
+          {
+            "spot": 375,
+            "positionValue": -1000,
+            "pnl": -766.6312550301712
+          },
+          {
+            "spot": 380,
+            "positionValue": -1000,
+            "pnl": -766.6312550301711
+          },
+          {
+            "spot": 400,
+            "positionValue": -1000,
+            "pnl": -766.6312550301709
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            342.6663125503017,
+            367.3336874496983
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 233.36874496982887
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 766.6312550301712
+          },
+          "maxProfitRegions": [
+            {
+              "min": 345,
+              "max": 365
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 0,
+              "max": 335
+            },
+            {
+              "min": 375,
+              "max": null
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -766.6312550301712,
+          "maxPnL": 233.36874496982887,
+          "minPnLSpot": 375,
+          "maxPnLSpot": 345
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 67.4629883572532,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": -997.1685684280176,
+            "pnl": -763.7998234581881
+          },
+          {
+            "spot": 330,
+            "positionValue": -813.0816258031132,
+            "pnl": -579.7128808332843
+          },
+          {
+            "spot": 335,
+            "positionValue": -664.3448678085892,
+            "pnl": -430.97612283876043
+          },
+          {
+            "spot": 345,
+            "positionValue": -320.44379354626886,
+            "pnl": -87.07504857644001
+          },
+          {
+            "spot": 348.41138801770285,
+            "positionValue": -233.36874492433077,
+            "pnl": 4.549807286480245e-8
+          },
+          {
+            "spot": 354,
+            "positionValue": -165.90575661257566,
+            "pnl": 67.4629883572532
+          },
+          {
+            "spot": 355,
+            "positionValue": -165.17866392111725,
+            "pnl": 68.19008104871162
+          },
+          {
+            "spot": 360.96854445000645,
+            "positionValue": -233.36874494730813,
+            "pnl": 2.2520751485899382e-8
+          },
+          {
+            "spot": 365,
+            "positionValue": -339.9649192877029,
+            "pnl": -106.59617431787407
+          },
+          {
+            "spot": 375,
+            "positionValue": -683.2725769452945,
+            "pnl": -449.9038319754659
+          },
+          {
+            "spot": 380,
+            "positionValue": -822.8659301503194,
+            "pnl": -589.4971851804905
+          },
+          {
+            "spot": 400,
+            "positionValue": -995.9388929494671,
+            "pnl": -762.570147979638
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            348.41138801770285,
+            360.96854445000645
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -763.7998234581881,
+          "maxPnL": 68.19008104871162,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 355
+        }
+      }
+    },
+    {
+      "name": "Call butterfly",
+      "position": {
+        "id": "BF",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 10.931958569316123
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -2,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          }
+        ]
+      },
+      "earliestExpiration": 1796677200000,
+      "totalEntryCost": 311.9716776761223,
+      "horizonCurve": {
+        "options": {
+          "evaluationTimestamp": 1796677200000,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 588.0283223238778,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 0,
+            "pnl": -311.9716776761223
+          },
+          {
+            "spot": 330,
+            "positionValue": 0,
+            "pnl": -311.9716776761223
+          },
+          {
+            "spot": 345,
+            "positionValue": 0,
+            "pnl": -311.9716776761223
+          },
+          {
+            "spot": 348.1197167767612,
+            "positionValue": 311.97167767612086,
+            "pnl": -1.4210854715202004e-12
+          },
+          {
+            "spot": 354,
+            "positionValue": 900,
+            "pnl": 588.0283223238778
+          },
+          {
+            "spot": 355,
+            "positionValue": 1000,
+            "pnl": 688.0283223238778
+          },
+          {
+            "spot": 361.8802832232388,
+            "positionValue": 311.97167767612086,
+            "pnl": -1.4210854715202004e-12
+          },
+          {
+            "spot": 365,
+            "positionValue": 0,
+            "pnl": -311.9716776761223
+          },
+          {
+            "spot": 380,
+            "positionValue": 0,
+            "pnl": -311.971677676122
+          },
+          {
+            "spot": 400,
+            "positionValue": 0,
+            "pnl": -311.97167767612245
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            348.1197167767612,
+            361.8802832232388
+          ],
+          "ranges": [],
+          "method": "analytic",
+          "complete": true,
+          "converged": true,
+          "domain": {
+            "min": 0,
+            "max": null
+          }
+        },
+        "expirationStatistics": {
+          "maxProfit": {
+            "kind": "finite",
+            "amount": 688.0283223238778
+          },
+          "maxLoss": {
+            "kind": "finite",
+            "amount": 311.9716776761223
+          },
+          "maxProfitRegions": [
+            {
+              "min": 355,
+              "max": 355
+            }
+          ],
+          "maxLossRegions": [
+            {
+              "min": 0,
+              "max": 345
+            },
+            {
+              "min": 365,
+              "max": null
+            }
+          ]
+        },
+        "sampledStatistics": {
+          "minPnL": -311.97167767612245,
+          "maxPnL": 688.0283223238778,
+          "minPnLSpot": 400,
+          "maxPnLSpot": 355
+        }
+      },
+      "theoreticalCurve": {
+        "options": {
+          "evaluationTimestamp": 1796331600000,
+          "volatilityShift": 0.03,
+          "spots": [
+            310,
+            330,
+            345,
+            354,
+            355,
+            365,
+            380,
+            400
+          ]
+        },
+        "pnlAtCurrentSpot": 46.874669756607545,
+        "points": [
+          {
+            "spot": 310,
+            "positionValue": 0.05485735475289778,
+            "pnl": -311.91682032136947
+          },
+          {
+            "spot": 330,
+            "positionValue": 29.259378150727073,
+            "pnl": -282.71229952539534
+          },
+          {
+            "spot": 345,
+            "positionValue": 250.3584033180074,
+            "pnl": -61.613274358114836
+          },
+          {
+            "spot": 348.5202657809714,
+            "positionValue": 311.97167771521066,
+            "pnl": 3.908837697963463e-8
+          },
+          {
+            "spot": 354,
+            "positionValue": 358.84634743272983,
+            "pnl": 46.874669756607545
+          },
+          {
+            "spot": 355,
+            "positionValue": 358.66797923546517,
+            "pnl": 46.69630155934286
+          },
+          {
+            "spot": 360.4250505694654,
+            "positionValue": 311.97167769262535,
+            "pnl": 1.6503065580764087e-8
+          },
+          {
+            "spot": 365,
+            "positionValue": 232.62514072485203,
+            "pnl": -79.34653695127025
+          },
+          {
+            "spot": 380,
+            "positionValue": 30.17970504402001,
+            "pnl": -281.791972632102
+          },
+          {
+            "spot": 400,
+            "positionValue": 0.17859130454689875,
+            "pnl": -311.79308637157555
+          }
+        ],
+        "breakEvens": {
+          "prices": [
+            348.5202657809714,
+            360.4250505694654
+          ],
+          "ranges": [],
+          "domain": {
+            "min": 310,
+            "max": 400
+          },
+          "method": "numerical",
+          "complete": false,
+          "converged": true
+        },
+        "sampledStatistics": {
+          "minPnL": -311.91682032136947,
+          "maxPnL": 46.874669756607545,
+          "minPnLSpot": 310,
+          "maxPnLSpot": 354
+        }
+      }
+    }
+  ],
+  "pointScenarioFixtures": [
+    {
+      "position": {
+        "id": "IC-FEES",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.272,
+            "entryPrice": 0.3950296550761365
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.23800000000000002,
+            "entryPrice": 0.2051885416535626
+          }
+        ],
+        "fees": 2.6
+      },
+      "scenario": {
+        "spot": 342.5,
+        "evaluationTimestamp": 1796245200000,
+        "volatilityShift": 0.015,
+        "volatilityModel": {
+          "kind": "constant"
+        },
+        "includeLegBreakdown": true,
+        "includeGreeks": true,
+        "includeExpirationCurve": true
+      },
+      "expected": {
+        "spot": 342.5,
+        "positionValue": -404.3806330594642,
+        "pnl": -173.6118880896353,
+        "totalEntryCost": -233.36874496982887,
+        "expirationPnL": -19.231255030171127,
+        "legs": [
+          {
+            "legIndex": 0,
+            "theoreticalPrice": 1.6983542844145774,
+            "positionValue": 169.83542844145774,
+            "pnl": 130.33246293384408,
+            "impliedVolatility": 0.28700000000000003,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 1,
+            "theoreticalPrice": 5.6747946564954646,
+            "positionValue": -567.4794656495465,
+            "pnl": -398.0237012095614,
+            "impliedVolatility": 0.275,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 2,
+            "theoreticalPrice": 0.07082328426611717,
+            "positionValue": -7.082328426611717,
+            "pnl": 116.85247177620201,
+            "impliedVolatility": 0.258,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 3,
+            "theoreticalPrice": 0.0034573257523626832,
+            "positionValue": 0.3457325752362683,
+            "pnl": -20.17312159011999,
+            "impliedVolatility": 0.253,
+            "timeToExpiry": 0.0136986301369863
+          }
+        ],
+        "greeks": {
+          "delta": 31.445999999999998,
+          "gamma": -1.226,
+          "theta": 10.263000000000005,
+          "vega": -4.787,
+          "rho": 1.5310000000000001
+        },
+        "scenarioSensitivities": {
+          "delta": 31.446243675132077,
+          "gamma": -1.2267072069070828,
+          "bump": 0.03425
+        }
+      }
+    },
+    {
+      "position": {
+        "id": "IC-FEES",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.272,
+            "entryPrice": 0.3950296550761365
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.23800000000000002,
+            "entryPrice": 0.2051885416535626
+          }
+        ],
+        "fees": 2.6
+      },
+      "scenario": {
+        "spot": 342.5,
+        "evaluationTimestamp": 1796245200000,
+        "volatilityShift": 0.015,
+        "volatilityModel": {
+          "kind": "stickyStrike"
+        },
+        "includeLegBreakdown": true,
+        "includeGreeks": true,
+        "includeExpirationCurve": true
+      },
+      "expected": {
+        "spot": 342.5,
+        "positionValue": -404.3806330594642,
+        "pnl": -173.6118880896353,
+        "totalEntryCost": -233.36874496982887,
+        "expirationPnL": -19.231255030171127,
+        "legs": [
+          {
+            "legIndex": 0,
+            "theoreticalPrice": 1.6983542844145774,
+            "positionValue": 169.83542844145774,
+            "pnl": 130.33246293384408,
+            "impliedVolatility": 0.28700000000000003,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 1,
+            "theoreticalPrice": 5.6747946564954646,
+            "positionValue": -567.4794656495465,
+            "pnl": -398.0237012095614,
+            "impliedVolatility": 0.275,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 2,
+            "theoreticalPrice": 0.07082328426611717,
+            "positionValue": -7.082328426611717,
+            "pnl": 116.85247177620201,
+            "impliedVolatility": 0.258,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 3,
+            "theoreticalPrice": 0.0034573257523626832,
+            "positionValue": 0.3457325752362683,
+            "pnl": -20.17312159011999,
+            "impliedVolatility": 0.253,
+            "timeToExpiry": 0.0136986301369863
+          }
+        ],
+        "greeks": {
+          "delta": 31.445999999999998,
+          "gamma": -1.226,
+          "theta": 10.263000000000005,
+          "vega": -4.787,
+          "rho": 1.5310000000000001
+        },
+        "scenarioSensitivities": {
+          "delta": 31.446243675132077,
+          "gamma": -1.2267072069070828,
+          "bump": 0.03425
+        }
+      }
+    },
+    {
+      "position": {
+        "id": "IC-FEES",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.272,
+            "entryPrice": 0.3950296550761365
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.23800000000000002,
+            "entryPrice": 0.2051885416535626
+          }
+        ],
+        "fees": 2.6
+      },
+      "scenario": {
+        "spot": 342.5,
+        "evaluationTimestamp": 1796245200000,
+        "volatilityShift": 0.015,
+        "volatilityModel": {
+          "kind": "stickyMoneyness"
+        },
+        "includeLegBreakdown": true,
+        "includeGreeks": true,
+        "includeExpirationCurve": true
+      },
+      "expected": {
+        "spot": 342.5,
+        "positionValue": -402.30001975359016,
+        "pnl": -171.5312747837613,
+        "totalEntryCost": -233.36874496982887,
+        "expirationPnL": -19.231255030171127,
+        "legs": [
+          {
+            "legIndex": 0,
+            "theoreticalPrice": 1.5332673646809667,
+            "positionValue": 153.32673646809667,
+            "pnl": 113.82377096048302,
+            "impliedVolatility": 0.27375182481751825,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 1,
+            "theoreticalPrice": 5.498161603163794,
+            "positionValue": -549.8161603163794,
+            "pnl": -380.36039587639436,
+            "impliedVolatility": 0.2637328467153285,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 2,
+            "theoreticalPrice": 0.06117308543762512,
+            "positionValue": -6.117308543762512,
+            "pnl": 117.81749165905123,
+            "impliedVolatility": 0.2525489051094891,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 3,
+            "theoreticalPrice": 0.0030671263845509222,
+            "positionValue": 0.3067126384550922,
+            "pnl": -20.212141526901167,
+            "impliedVolatility": 0.2504817518248175,
+            "timeToExpiry": 0.0136986301369863
+          }
+        ],
+        "greeks": {
+          "delta": 33.00200000000001,
+          "gamma": -1.2739999999999996,
+          "theta": 10.313,
+          "vega": -4.881,
+          "rho": 1.603
+        },
+        "scenarioSensitivities": {
+          "delta": 32.90915286406262,
+          "gamma": -1.4999728080228856,
+          "bump": 0.03425
+        }
+      }
+    },
+    {
+      "position": {
+        "id": "IC-FEES",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.272,
+            "entryPrice": 0.3950296550761365
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.23800000000000002,
+            "entryPrice": 0.2051885416535626
+          }
+        ],
+        "fees": 2.6
+      },
+      "scenario": {
+        "spot": 342.5,
+        "evaluationTimestamp": 1796245200000,
+        "volatilityShift": 0.015,
+        "volatilityModel": {
+          "kind": "coupled",
+          "betaReturn": -0.35,
+          "betaAbsReturn": 0.15
+        },
+        "includeLegBreakdown": true,
+        "includeGreeks": true,
+        "includeExpirationCurve": true
+      },
+      "expected": {
+        "spot": 342.5,
+        "positionValue": -412.40443980050475,
+        "pnl": -181.63569483067587,
+        "totalEntryCost": -233.36874496982887,
+        "expirationPnL": -19.231255030171127,
+        "legs": [
+          {
+            "legIndex": 0,
+            "theoreticalPrice": 1.908975956913082,
+            "positionValue": 190.8975956913082,
+            "pnl": 151.39463018369455,
+            "impliedVolatility": 0.3035126277157472,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 1,
+            "theoreticalPrice": 5.934227893096221,
+            "positionValue": -593.4227893096221,
+            "pnl": -423.96702486963704,
+            "impliedVolatility": 0.2915126277157472,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 2,
+            "theoreticalPrice": 0.10585450686704156,
+            "positionValue": -10.585450686704156,
+            "pnl": 113.34934951610958,
+            "impliedVolatility": 0.2745126277157472,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 3,
+            "theoreticalPrice": 0.00706204504513297,
+            "positionValue": 0.706204504513297,
+            "pnl": -19.81264966084296,
+            "impliedVolatility": 0.26951262771574724,
+            "timeToExpiry": 0.0136986301369863
+          }
+        ],
+        "greeks": {
+          "delta": 29.238999999999997,
+          "gamma": -1.19,
+          "theta": 11.467,
+          "vega": -4.9380000000000015,
+          "rho": 1.4280000000000002
+        },
+        "scenarioSensitivities": {
+          "delta": 29.95872509952243,
+          "gamma": -0.8133719887832742,
+          "bump": 0.03425
+        }
+      }
+    },
+    {
+      "position": {
+        "id": "IC-FEES",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.272,
+            "entryPrice": 0.3950296550761365
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.23800000000000002,
+            "entryPrice": 0.2051885416535626
+          }
+        ],
+        "fees": 2.6
+      },
+      "scenario": {
+        "spot": 342.5,
+        "evaluationTimestamp": 1796245200000,
+        "volatilityShift": 0.015,
+        "volatilityModel": {
+          "kind": "dynamic",
+          "betaReturn": -0.4,
+          "skew": -0.2,
+          "curvature": 0.6,
+          "annualDrift": 0.02
+        },
+        "includeLegBreakdown": true,
+        "includeGreeks": true,
+        "includeExpirationCurve": true
+      },
+      "expected": {
+        "spot": 342.5,
+        "positionValue": -398.90283459551296,
+        "pnl": -168.1340896256841,
+        "totalEntryCost": -233.36874496982887,
+        "expirationPnL": -19.231255030171127,
+        "legs": [
+          {
+            "legIndex": 0,
+            "theoreticalPrice": 1.758975252942605,
+            "positionValue": 175.8975252942605,
+            "pnl": 136.39455978664685,
+            "impliedVolatility": 0.29179387887972097,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 1,
+            "theoreticalPrice": 5.684676493715898,
+            "positionValue": -568.4676493715898,
+            "pnl": -399.01188493160475,
+            "impliedVolatility": 0.2756297218801614,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 2,
+            "theoreticalPrice": 0.06641196653895332,
+            "positionValue": -6.6411966538953315,
+            "pnl": 117.2936035489184,
+            "impliedVolatility": 0.2555723946528851,
+            "timeToExpiry": 0.0136986301369863
+          },
+          {
+            "legIndex": 3,
+            "theoreticalPrice": 0.003084861357116664,
+            "positionValue": 0.3084861357116664,
+            "pnl": -20.21036802964459,
+            "impliedVolatility": 0.25060149807654136,
+            "timeToExpiry": 0.0136986301369863
+          }
+        ],
+        "greeks": {
+          "delta": 31.165,
+          "gamma": -1.2320000000000002,
+          "theta": 9.299999999999999,
+          "vega": -4.631999999999998,
+          "rho": 1.517
+        },
+        "scenarioSensitivities": {
+          "delta": 31.548974540495553,
+          "gamma": -1.2866868966676375,
+          "bump": 0.03425
+        }
+      }
+    }
+  ],
+  "surfaceFixtures": [
+    {
+      "name": "LCCS spot x time",
+      "position": {
+        "id": "LCCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.949153657436682
+          }
+        ]
+      },
+      "options": {
+        "x": {
+          "dimension": "spot",
+          "values": [
+            335,
+            345,
+            354,
+            365,
+            375
+          ]
+        },
+        "y": {
+          "dimension": "time",
+          "values": [
+            1796072400000,
+            1796331600000,
+            1796677200000
+          ]
+        },
+        "volatilityShift": 0.01
+      },
+      "expected": {
+        "width": 5,
+        "height": 3,
+        "pnl": [
+          -267.3656533864755,
+          -73.1513109195518,
+          20.902206619732056,
+          -38.98949311787305,
+          -193.65693727248754,
+          -290.1818673174316,
+          -46.99744422168732,
+          86.51312384940297,
+          -7.808789663107518,
+          -209.48563763198536,
+          -347.7319785135037,
+          -54.36253822739019,
+          340.3703532080442,
+          -3.707862858033195,
+          -261.16889475791254
+        ],
+        "minPnL": -347.7319785135037,
+        "maxPnL": 340.3703532080442,
+        "fixedSpot": 354
+      }
+    },
+    {
+      "name": "LCCS volatilityShift x spot (transposed inner loop)",
+      "position": {
+        "id": "LCCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.949153657436682
+          }
+        ]
+      },
+      "options": {
+        "x": {
+          "dimension": "volatilityShift",
+          "values": [
+            -0.05,
+            0,
+            0.05
+          ]
+        },
+        "y": {
+          "dimension": "spot",
+          "values": [
+            335,
+            345,
+            354,
+            365,
+            375
+          ]
+        },
+        "evaluationTimestamp": 1796245200000,
+        "volatilityModel": {
+          "kind": "coupled",
+          "betaReturn": -0.25
+        }
+      },
+      "expected": {
+        "width": 3,
+        "height": 5,
+        "pnl": [
+          -401.6934540936222,
+          -270.5371351211103,
+          -135.38410718462615,
+          -197.42261779131172,
+          -64.97278228091403,
+          62.15703577794898,
+          -74.55201341332724,
+          38.453013811403025,
+          151.30230113713878,
+          -197.1716487574099,
+          -64.32406316135939,
+          64.17066412805639,
+          -394.67315100559404,
+          -268.19457693635513,
+          -132.11283259121274
+        ],
+        "minPnL": -401.6934540936222,
+        "maxPnL": 151.30230113713878,
+        "fixedSpot": 354
+      }
+    }
+  ]
+}

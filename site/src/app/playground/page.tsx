@@ -199,6 +199,142 @@ z = compute_vol_response_z_score(obs, None)
 print(iv_result.implied_volatility, rv_result.realized_volatility)
 print(z.signal, z.z_score)`,
   },
+  "pnl-basic": {
+    title: "Basic P&L",
+    description: "Value a long call today (with Greeks) and at expiration (with exact break-even and bounds).",
+    code: `import time
+from floe import (
+    PnLCurveOptions,
+    PnLMarketContext,
+    PnLOptionLeg,
+    PnLPointOptions,
+    PnLPosition,
+    prepare_pnl_position,
+)
+
+now = int(time.time() * 1000)
+expiry = now + 7 * 86_400_000
+
+market = PnLMarketContext(spot=354.0, as_of_timestamp=now, risk_free_rate=0.04, dividend_yield=0.004)
+long_call = PnLPosition(
+    id="LC",
+    symbol="AAPL",
+    legs=[
+        PnLOptionLeg(
+            option_type="call",
+            strike=355.0,
+            expiration_timestamp=expiry,
+            quantity=1,
+            implied_volatility=0.25,
+            entry_price=4.53,
+        )
+    ],
+)
+
+prepared = prepare_pnl_position(long_call, market)
+today = prepared.calculate_point(PnLPointOptions(spot=365.0, include_greeks=True))
+curve = prepared.calculate_curve(PnLCurveOptions(evaluation_timestamp=expiry))
+
+print(f"Today at $365: P&L \${today.pnl:.2f} | Delta {today.greeks.delta:.2f}")
+print(f"Break-evens: {curve.break_evens.prices} | Max loss: \${curve.expiration_statistics.max_loss.amount:.2f}")`,
+  },
+  "pnl-multi": {
+    title: "Multi-Leg P&L",
+    description: "Analyze an AAPL iron condor's exact bounds and a calendar spread at its front expiration.",
+    code: `import time
+from floe import (
+    PnLCurveOptions,
+    PnLMarketContext,
+    PnLOptionLeg,
+    PnLPosition,
+    calculate_pnl_curve,
+)
+
+DAY_MS = 86_400_000
+now = int(time.time() * 1000)
+exp7 = now + 7 * DAY_MS
+exp30 = now + 30 * DAY_MS
+market = PnLMarketContext(spot=354.0, as_of_timestamp=now, risk_free_rate=0.04, dividend_yield=0.004)
+
+condor = PnLPosition(
+    id="IC",
+    symbol="AAPL",
+    legs=[
+        PnLOptionLeg(option_type="put", strike=335.0, expiration_timestamp=exp7, quantity=1, entry_price=0.90, implied_volatility=0.272),
+        PnLOptionLeg(option_type="put", strike=345.0, expiration_timestamp=exp7, quantity=-1, entry_price=2.13, implied_volatility=0.260),
+        PnLOptionLeg(option_type="call", strike=365.0, expiration_timestamp=exp7, quantity=-1, entry_price=1.54, implied_volatility=0.243),
+        PnLOptionLeg(option_type="call", strike=375.0, expiration_timestamp=exp7, quantity=1, entry_price=0.44, implied_volatility=0.238),
+    ],
+)
+ic_curve = calculate_pnl_curve(condor, market, PnLCurveOptions(evaluation_timestamp=exp7))
+print("Condor break-evens:", [round(x, 2) for x in ic_curve.break_evens.prices])
+print("Max profit / loss:", ic_curve.expiration_statistics.max_profit.amount, ic_curve.expiration_statistics.max_loss.amount)
+
+calendar = PnLPosition(
+    id="LCCS",
+    symbol="AAPL",
+    legs=[
+        PnLOptionLeg(option_type="call", strike=355.0, expiration_timestamp=exp7, quantity=-1, entry_price=4.53, implied_volatility=0.25),
+        PnLOptionLeg(option_type="call", strike=355.0, expiration_timestamp=exp30, quantity=1, entry_price=10.95, implied_volatility=0.27),
+    ],
+)
+cal_curve = calculate_pnl_curve(calendar, market, PnLCurveOptions(evaluation_timestamp=exp7))
+print("Calendar front break-evens:", [round(x, 2) for x in cal_curve.break_evens.prices], cal_curve.break_evens.method)`,
+  },
+  "pnl-batch": {
+    title: "Batch P&L",
+    description: "Evaluate 100 option screener curves into a single packed array('d') buffer.",
+    code: `import time
+from floe import (
+    PnLBatchItem,
+    PnLBatchOptions,
+    PnLMarketContext,
+    PnLOptionLeg,
+    PnLPosition,
+    PnLPriceRange,
+    calculate_pnl_curves,
+    prepare_pnl_position,
+)
+
+now = int(time.time() * 1000)
+expiry = now + 7 * 86_400_000
+market = PnLMarketContext(spot=354.0, as_of_timestamp=now, risk_free_rate=0.04)
+
+items = [
+    PnLBatchItem(
+        prepared=prepare_pnl_position(
+            PnLPosition(
+                id=f"CALL-{i}",
+                legs=[
+                    PnLOptionLeg(
+                        option_type="call",
+                        strike=330.0 + (i % 10) * 5.0,
+                        expiration_timestamp=expiry,
+                        quantity=1,
+                        entry_price=4.50,
+                        implied_volatility=0.25,
+                    )
+                ],
+            ),
+            market,
+        )
+    )
+    for i in range(100)
+]
+
+t0 = time.perf_counter()
+batch = calculate_pnl_curves(
+    items,
+    PnLBatchOptions(
+        price_range=PnLPriceRange(min=300.0, max=410.0, points=50),
+        include_break_evens=False,
+        include_statistics=False,
+    ),
+)
+elapsed_ms = (time.perf_counter() - t0) * 1000.0
+view = memoryview(batch.pnl)[0 : batch.points_per_curve]
+print(f"{len(batch.rows)} curves ({len(batch.pnl)} doubles) in {elapsed_ms:.2f} ms | row 0 len={len(view)}")`,
+  },
 } as const;
 
 type ExampleKey = keyof typeof EXAMPLES;
@@ -277,7 +413,7 @@ export default function PlaygroundPage() {
           <ul className="text-gray-600 space-y-2 text-sm">
             <li>• These snippets are designed for server-side Python workflows</li>
             <li>
-              • Install with <code className="bg-gray-100 px-1 rounded">pip install floe-py</code> and import from
+              • Install from GitHub until the 0.1.0 PyPI release is verified, then import from
               <code className="bg-gray-100 px-1 rounded ml-1">floe</code>
             </li>
             <li>

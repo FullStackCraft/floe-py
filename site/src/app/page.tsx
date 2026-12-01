@@ -5,7 +5,7 @@ import { useState } from "react";
 
 export default function Home() {
   const [copied, setCopied] = useState(false);
-  const installCommand = "pip install floe-py";
+  const installCommand = "pip install git+https://github.com/FullStackCraft/floe-py.git";
 
   const handleCopy = async () => {
     await navigator.clipboard.writeText(installCommand);
@@ -22,8 +22,8 @@ export default function Home() {
           </h1>
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
             Zero-dependency Python package for options flow: Black-Scholes pricing, Greeks, IV surfaces, dealer
-            exposures, implied PDFs, hedge-flow analysis, and IV vs RV monitoring. Built for analytics pipelines,
-            APIs, and production quant infrastructure.
+            exposures, implied PDFs, hedge-flow analysis, IV vs RV monitoring, and multi-leg P&amp;L scenarios. Built for
+            analytics pipelines, APIs, and production quant infrastructure.
           </p>
           <div className="mt-6">
             <a
@@ -54,8 +54,8 @@ export default function Home() {
           >
             <h2 className="font-mono text-2xl font-semibold mb-3 group-hover:underline">Examples</h2>
             <p className="text-gray-600">
-              Practical Python examples for pricing, Greeks, IV analytics, dealer exposure mapping, and implied
-              distributions.
+              Practical Python examples for pricing, Greeks, IV analytics, dealer exposure mapping, implied
+              distributions, and options strategy P&amp;L.
             </p>
           </Link>
 
@@ -90,15 +90,6 @@ export default function Home() {
             className="hover:text-black transition-colors"
           >
             GitHub
-          </a>
-          <span className="mx-3">·</span>
-          <a
-            href="https://pypi.org/project/floe-py/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-black transition-colors"
-          >
-            PyPI
           </a>
           <span className="mx-3">·</span>
           <a
