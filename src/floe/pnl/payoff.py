@@ -6,6 +6,9 @@ import math
 import sys
 from collections.abc import Sequence
 
+from dataclasses import dataclass
+from typing import Literal
+
 from floe.pnl.types import (
     PnLBound,
     PnLBreakEvens,
@@ -18,6 +21,25 @@ from floe.pnl.types import (
 _RELATIVE_TOLERANCE = 1024.0 * sys.float_info.epsilon
 
 
+@dataclass
+class PayoffPiece:
+    """P&L = intercept + slope * spot on [min, max], with constant sign (-1, 0, or 1)."""
+
+    min: float
+    max: float | None
+    intercept: float
+    slope: float
+    sign: Literal[-1, 0, 1]
+
+
+def _sign_int(x: float) -> Literal[-1, 0, 1]:
+    if x > 0.0:
+        return 1
+    if x < 0.0:
+        return -1
+    return 0
+
+
 def _append_region(regions: list[PnLRegion], min_val: float, max_val: float | None) -> None:
     if regions and regions[-1].max == min_val:
         regions[-1].max = max_val
@@ -26,15 +48,17 @@ def _append_region(regions: list[PnLRegion], min_val: float, max_val: float | No
 
 
 class ExactPayoff:
-    """Lazily cached exact expiration roots and statistics."""
+    """Lazily cached exact expiration roots, statistics, and linear pieces."""
 
-    __slots__ = ("_build_roots", "_build_stats", "_roots", "_stats")
+    __slots__ = ("_build_pieces", "_build_roots", "_build_stats", "_pieces", "_roots", "_stats")
 
-    def __init__(self, build_roots, build_stats) -> None:
+    def __init__(self, build_roots, build_stats, build_pieces) -> None:
         self._build_roots = build_roots
         self._build_stats = build_stats
+        self._build_pieces = build_pieces
         self._roots: PnLBreakEvens | None = None
         self._stats: PnLExpirationStatistics | None = None
+        self._pieces: list[PayoffPiece] | None = None
 
     @property
     def roots(self) -> PnLBreakEvens:
@@ -47,6 +71,12 @@ class ExactPayoff:
         if self._stats is None:
             self._stats = self._build_stats()
         return self._stats
+
+    @property
+    def pieces(self) -> list[PayoffPiece]:
+        if self._pieces is None:
+            self._pieces = self._build_pieces()
+        return self._pieces
 
 
 def expiration_payoff(legs: Sequence[PnLLeg], fees: float) -> ExactPayoff:
@@ -154,4 +184,37 @@ def expiration_payoff(legs: Sequence[PnLLeg], fees: float) -> ExactPayoff:
             max_loss_regions=l_regions,
         )
 
-    return ExactPayoff(break_evens, bounds)
+    def linear_pieces() -> list[PayoffPiece]:
+        pieces: list[PayoffPiece] = []
+
+        def push(min_val: float, max_val: float | None, x: float, y: float, slope: float, sgn: float) -> None:
+            pieces.append(
+                PayoffPiece(
+                    min=min_val,
+                    max=max_val,
+                    intercept=y - slope * x,
+                    slope=slope,
+                    sign=_sign_int(sgn),
+                )
+            )
+
+        for i in range(last):
+            x, y, nxt = xs[i], ys[i], ys[i + 1]
+            slope = (nxt - y) / (xs[i + 1] - x)
+            if y != 0.0 and nxt != 0.0 and (y < 0.0) != (nxt < 0.0):
+                root = x + ((xs[i + 1] - x) * y) / (y - nxt)
+                push(x, root, x, y, slope, y)
+                push(root, xs[i + 1], x, y, slope, nxt)
+            else:
+                push(x, xs[i + 1], x, y, slope, y if y != 0.0 else nxt)
+
+        x, y = xs[last], ys[last]
+        if y != 0.0 and final_slope != 0.0 and (y < 0.0) != (final_slope < 0.0):
+            root = x - y / final_slope
+            push(x, root, x, y, final_slope, y)
+            push(root, None, x, y, final_slope, final_slope)
+        else:
+            push(x, None, x, y, final_slope, y if y != 0.0 else final_slope)
+        return pieces
+
+    return ExactPayoff(break_evens, bounds, linear_pieces)

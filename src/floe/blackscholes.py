@@ -36,7 +36,7 @@ def intrinsic_value(spot: float, strike: float, option_type: OptionType) -> floa
     return max(0.0, spot - strike if option_type == "call" else strike - spot)
 
 
-def _normal_cdf(x: float) -> float:
+def normal_cdf(x: float) -> float:
     """West's rational normal-tail approximation at full double precision."""
     z = abs(x)
     if z > 38.0:
@@ -76,7 +76,7 @@ def discounted_price(s: float, k: float, deviation: float, option_type: OptionTy
     sign = 1.0 if option_type == "call" else -1.0
     return max(
         intrinsic_value(s, k, option_type),
-        sign * (s * _normal_cdf(sign * (center + half)) - k * _normal_cdf(sign * (center - half))),
+        sign * (s * normal_cdf(sign * (center + half)) - k * normal_cdf(sign * (center - half))),
     )
 
 

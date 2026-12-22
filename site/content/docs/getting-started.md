@@ -47,6 +47,7 @@ print(greeks.delta, greeks.gamma, greeks.theta)
 7. `volresponse` for IV response z-score classification.
 8. `occ`, `adapters`, and `apiclient` for symbol utilities, broker normalization, and dataset APIs.
 9. `pnl` for stock and multi-leg option profit and loss curves, exact expiration bounds, break-evens, zero-copy batches, and 2D surfaces.
+10. `metrics` for lognormal finishing probabilities, POP, EV, Kelly sizing, annualized returns, and Reg T / Cboe Rule 10.3 margin requirements.
 
 ## Notes
 
@@ -98,4 +99,4 @@ print(curve.break_evens.prices)           # [358.0]
 print(curve.expiration_statistics.max_loss)  # PnLBound(kind='finite', amount=300.0)
 ```
 
-Explore all 18 AAPL strategies, volatility models, and static diagrams in [Profit & Loss Analysis](/examples/profit-and-loss).
+Explore all 18 AAPL strategies, volatility models, and static diagrams in [Profit & Loss Analysis](/examples/profit-and-loss), or inspect probabilities, Kelly sizing, and Reg T / cash margin across those same strategies in [Trade Metrics & Margin](/examples/trade-metrics-and-margin).

@@ -1,0 +1,4010 @@
+{
+  "version": 1,
+  "generator": "@fullstackcraftllc/floe@0.0.23",
+  "tolerances": {
+    "probability": 0.000001,
+    "ratio": 0.000001,
+    "money": 0.05,
+    "pnlBound": 0.05,
+    "breakEven": 0.01,
+    "greeks": 0.0001,
+    "margin": 0.000001
+  },
+  "market": {
+    "spot": 354,
+    "asOfTimestamp": 1796072400000,
+    "riskFreeRate": 0.04,
+    "dividendYield": 0.004,
+    "ivSurfaces": [
+      {
+        "putCall": "call",
+        "expirationDate": 1796677200000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          30.7,
+          29.7,
+          28.8,
+          28,
+          27.2,
+          26.6,
+          26,
+          25.5,
+          25,
+          24.6,
+          24.3,
+          24,
+          23.8,
+          23.7,
+          23.6,
+          23.5,
+          23.5
+        ],
+        "smoothedIVs": [
+          30.7,
+          29.7,
+          28.8,
+          28,
+          27.2,
+          26.6,
+          26,
+          25.5,
+          25,
+          24.6,
+          24.3,
+          24,
+          23.8,
+          23.7,
+          23.6,
+          23.5,
+          23.5
+        ]
+      },
+      {
+        "putCall": "put",
+        "expirationDate": 1796677200000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          30.7,
+          29.7,
+          28.8,
+          28,
+          27.2,
+          26.6,
+          26,
+          25.5,
+          25,
+          24.6,
+          24.3,
+          24,
+          23.8,
+          23.7,
+          23.6,
+          23.5,
+          23.5
+        ],
+        "smoothedIVs": [
+          30.7,
+          29.7,
+          28.8,
+          28,
+          27.2,
+          26.6,
+          26,
+          25.5,
+          25,
+          24.6,
+          24.3,
+          24,
+          23.8,
+          23.7,
+          23.6,
+          23.5,
+          23.5
+        ]
+      },
+      {
+        "putCall": "call",
+        "expirationDate": 1798664400000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          30.9,
+          30.3,
+          29.6,
+          29.1,
+          28.6,
+          28.1,
+          27.7,
+          27.3,
+          27,
+          26.7,
+          26.5,
+          26.2,
+          26.1,
+          25.9,
+          25.8,
+          25.7,
+          25.7
+        ],
+        "smoothedIVs": [
+          30.9,
+          30.3,
+          29.6,
+          29.1,
+          28.6,
+          28.1,
+          27.7,
+          27.3,
+          27,
+          26.7,
+          26.5,
+          26.2,
+          26.1,
+          25.9,
+          25.8,
+          25.7,
+          25.7
+        ]
+      },
+      {
+        "putCall": "put",
+        "expirationDate": 1798664400000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          30.9,
+          30.3,
+          29.6,
+          29.1,
+          28.6,
+          28.1,
+          27.7,
+          27.3,
+          27,
+          26.7,
+          26.5,
+          26.2,
+          26.1,
+          25.9,
+          25.8,
+          25.7,
+          25.7
+        ],
+        "smoothedIVs": [
+          30.9,
+          30.3,
+          29.6,
+          29.1,
+          28.6,
+          28.1,
+          27.7,
+          27.3,
+          27,
+          26.7,
+          26.5,
+          26.2,
+          26.1,
+          25.9,
+          25.8,
+          25.7,
+          25.7
+        ]
+      },
+      {
+        "putCall": "call",
+        "expirationDate": 1842728400000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          29.8,
+          29.5,
+          29.3,
+          29,
+          28.8,
+          28.6,
+          28.4,
+          28.2,
+          28,
+          27.8,
+          27.7,
+          27.5,
+          27.4,
+          27.3,
+          27.2,
+          27.1,
+          27
+        ],
+        "smoothedIVs": [
+          29.8,
+          29.5,
+          29.3,
+          29,
+          28.8,
+          28.6,
+          28.4,
+          28.2,
+          28,
+          27.8,
+          27.7,
+          27.5,
+          27.4,
+          27.3,
+          27.2,
+          27.1,
+          27
+        ]
+      },
+      {
+        "putCall": "put",
+        "expirationDate": 1842728400000,
+        "strikes": [
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355,
+          360,
+          365,
+          370,
+          375,
+          380,
+          385,
+          390,
+          395
+        ],
+        "rawIVs": [
+          29.8,
+          29.5,
+          29.3,
+          29,
+          28.8,
+          28.6,
+          28.4,
+          28.2,
+          28,
+          27.8,
+          27.7,
+          27.5,
+          27.4,
+          27.3,
+          27.2,
+          27.1,
+          27
+        ],
+        "smoothedIVs": [
+          29.8,
+          29.5,
+          29.3,
+          29,
+          28.8,
+          28.6,
+          28.4,
+          28.2,
+          28,
+          27.8,
+          27.7,
+          27.5,
+          27.4,
+          27.3,
+          27.2,
+          27.1,
+          27
+        ]
+      }
+    ]
+  },
+  "probabilityFixtures": [
+    {
+      "name": "above_basic",
+      "kind": "above",
+      "target": 360,
+      "params": {
+        "spot": 354,
+        "volatility": 0.25,
+        "timeToExpiry": 0.0821917808219178,
+        "riskFreeRate": 0.04,
+        "dividendYield": 0.004
+      },
+      "expected": 0.40941470823806014
+    },
+    {
+      "name": "below_basic",
+      "kind": "below",
+      "target": 340,
+      "params": {
+        "spot": 354,
+        "volatility": 0.25,
+        "timeToExpiry": 0.0821917808219178,
+        "riskFreeRate": 0.04,
+        "dividendYield": 0.004
+      },
+      "expected": 0.2848679487448379
+    },
+    {
+      "name": "between_band_with_drift",
+      "kind": "between",
+      "lower": 343.38,
+      "upper": 364.62,
+      "params": {
+        "spot": 354,
+        "volatility": 0.25,
+        "timeToExpiry": 0.019178082191780823,
+        "riskFreeRate": 0.04,
+        "dividendYield": 0.004,
+        "drift": 0.12
+      },
+      "expected": 0.6130203654340061
+    },
+    {
+      "name": "between_to_infinity",
+      "kind": "between",
+      "lower": 360,
+      "upperInf": true,
+      "params": {
+        "spot": 354,
+        "volatility": 0.25,
+        "timeToExpiry": 0.0821917808219178,
+        "riskFreeRate": 0.04
+      },
+      "expected": 0.41119823001620126
+    },
+    {
+      "name": "zero_vol_above_itm",
+      "kind": "above",
+      "target": 350,
+      "params": {
+        "spot": 354,
+        "volatility": 0,
+        "timeToExpiry": 0.0821917808219178,
+        "riskFreeRate": 0.04,
+        "dividendYield": 0.004
+      },
+      "expected": 1
+    },
+    {
+      "name": "zero_time_below",
+      "kind": "below",
+      "target": 354,
+      "params": {
+        "spot": 354,
+        "volatility": 0.25,
+        "timeToExpiry": 0,
+        "riskFreeRate": 0.04
+      },
+      "expected": 0
+    }
+  ],
+  "rewardToRiskFixtures": [
+    {
+      "maxProfit": 350,
+      "maxLoss": 650,
+      "expected": 0.5384615384615384
+    },
+    {
+      "maxProfit": 514.36,
+      "maxLoss": 485.64,
+      "expected": 1.0591384564698132
+    },
+    {
+      "maxProfit": 1000,
+      "maxLoss": 250,
+      "expected": 4
+    }
+  ],
+  "kellyFixtures": [
+    {
+      "probabilityOfWin": 0.6,
+      "winLossRatio": 1.5,
+      "expected": 0.3333333333333333
+    },
+    {
+      "probabilityOfWin": 0.55,
+      "winLossRatio": 1,
+      "expected": 0.10000000000000009
+    },
+    {
+      "probabilityOfWin": 0.35,
+      "winLossRatio": 1.2,
+      "expected": -0.19166666666666676
+    },
+    {
+      "probabilityOfWin": 0.42,
+      "winLossRatioInf": true,
+      "expected": 0.42
+    },
+    {
+      "probabilityOfWin": 0,
+      "winLossRatio": 2,
+      "expected": -0.5
+    },
+    {
+      "probabilityOfWin": 1,
+      "winLossRatio": 0.5,
+      "expected": 1
+    }
+  ],
+  "annualizedReturnFixtures": [
+    {
+      "totalReturn": 0.05,
+      "days": 30,
+      "compounding": "simple",
+      "expected": 0.6083333333333333
+    },
+    {
+      "totalReturn": 0.05,
+      "days": 30,
+      "compounding": "compound",
+      "expected": 0.8105192164554333
+    },
+    {
+      "totalReturn": -0.1,
+      "days": 45,
+      "compounding": "simple",
+      "expected": -0.8111111111111111
+    },
+    {
+      "totalReturn": -0.1,
+      "days": 45,
+      "compounding": "compound",
+      "expected": -0.5745427683683412
+    },
+    {
+      "totalReturn": -1,
+      "days": 30,
+      "compounding": "compound",
+      "expected": -1
+    },
+    {
+      "totalReturn": 0.25,
+      "days": 365,
+      "compounding": "compound",
+      "expected": 0.25
+    }
+  ],
+  "positionMetricsFixtures": [
+    {
+      "id": "CC",
+      "name": "Covered call",
+      "position": {
+        "id": "CC",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "stock",
+            "quantity": 100,
+            "entryPrice": 354
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 2.5068347847817165
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 35149.316521521825,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 67.58500000000001,
+          "gamma": -2.981,
+          "theta": 32.073,
+          "vega": -17.625,
+          "rho": -2.153
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.24600000000000002,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 850.6834784781717
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 35149.316521521825
+        },
+        "breakEvens": [
+          351.49316521521826
+        ],
+        "profitRegions": [
+          {
+            "min": 351.49316521521826,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.5838835054171583,
+        "expectedValue": 24.25660798436951,
+        "averageProfit": 648.6765432793977,
+        "averageLoss": 851.9126989735713,
+        "rewardToRiskRatio": 0.024201992034675854,
+        "kellyFraction": 0.03739399587618786
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 35149.316521521825,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 80.23,
+          "gamma": -2.09,
+          "theta": 27.076,
+          "vega": -13.398,
+          "rho": -1.2919999999999998
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.276,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 850.6834784781717
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 35149.316521521825
+        },
+        "breakEvens": [
+          351.49316521521826
+        ],
+        "profitRegions": [
+          {
+            "min": 351.49316521521826,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.4128534105447887,
+        "expectedValue": -424.3921588660016,
+        "averageProfit": 617.2100138419967,
+        "averageLoss": 1156.7970082791014,
+        "rewardToRiskRatio": 0.024201992034675854,
+        "kellyFraction": -0.687597656143415
+      }
+    },
+    {
+      "id": "CSP",
+      "name": "Cash-secured put",
+      "position": {
+        "id": "CSP",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 3.1220217390916076
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": -312.20217390916076,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 35.977,
+          "gamma": -2.992,
+          "theta": 32.107,
+          "vega": -18.336,
+          "rho": 2.5020000000000002
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.255,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 312.20217390916076
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 34687.797826090835
+        },
+        "breakEvens": [
+          346.8779782609084
+        ],
+        "profitRegions": [
+          {
+            "min": 346.8779782609084,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.7181712652145866,
+        "expectedValue": -0.23958944364073886,
+        "averageProfit": 292.7137975880052,
+        "averageLoss": 746.7592967886308,
+        "rewardToRiskRatio": 0.00900034575485026,
+        "kellyFraction": -0.0008185109332561336
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": -312.20217390916076,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 54.295,
+          "gamma": -2.887,
+          "theta": 36.975,
+          "vega": -19.113,
+          "rho": 3.7470000000000003
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28500000000000003,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 312.20217390916076
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 34687.797826090835
+        },
+        "breakEvens": [
+          346.8779782609084
+        ],
+        "profitRegions": [
+          {
+            "min": 346.8779782609084,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.5479162186648399,
+        "expectedValue": -299.89766137311676,
+        "averageProfit": 286.4235232250859,
+        "averageLoss": 1010.5068441209687,
+        "rewardToRiskRatio": 0.00900034575485026,
+        "kellyFraction": -1.0470427079323448
+      }
+    },
+    {
+      "id": "LC",
+      "name": "Long call",
+      "position": {
+        "id": "LC",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 452.5794897291519,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 48.233,
+          "gamma": 3.2520000000000002,
+          "theta": -36.522,
+          "vega": 19.537,
+          "rho": 3.1879999999999997
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.25,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "unlimited"
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 452.5794897291519
+        },
+        "breakEvens": [
+          359.5257948972915
+        ],
+        "profitRegions": [
+          {
+            "min": 359.5257948972915,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.3282489422346974,
+        "expectedValue": 0.3473174667255421,
+        "averageProfit": 832.2496528423042,
+        "averageLoss": 406.159019178321,
+        "rewardToRiskRatio": null,
+        "kellyFraction": 0.00041732365467428423
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 452.5794897291519,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 31.686999999999998,
+          "gamma": 2.6390000000000002,
+          "theta": -35.382000000000005,
+          "vega": 17.162,
+          "rho": 2.0629999999999997
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "unlimited"
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 452.5794897291519
+        },
+        "breakEvens": [
+          359.5257948972915
+        ],
+        "profitRegions": [
+          {
+            "min": 359.5257948972915,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.211756583045048,
+        "expectedValue": -162.9525639634989,
+        "averageProfit": 805.9065181327833,
+        "averageLoss": 423.2303972620361,
+        "rewardToRiskRatio": null,
+        "kellyFraction": -0.2021978483820259
+      }
+    },
+    {
+      "id": "LP",
+      "name": "Long put",
+      "position": {
+        "id": "LP",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 528.0725681136914,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": -51.76,
+          "gamma": 3.2520000000000002,
+          "theta": -33.022,
+          "vega": 19.537,
+          "rho": -3.615
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.25,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 34971.92743188631
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 528.0725681136914
+        },
+        "breakEvens": [
+          349.7192743188631
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 349.7192743188631
+          }
+        ],
+        "probabilityOfProfit": 0.361655031576356,
+        "expectedValue": 0.4052521839078622,
+        "averageProfit": 810.1718776143308,
+        "averageLoss": 458.36890438649675,
+        "rewardToRiskRatio": 66.22560902341176,
+        "kellyFraction": 0.0005002051973233002
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 528.0725681136914,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": -68.306,
+          "gamma": 2.6390000000000002,
+          "theta": -31.875999999999998,
+          "vega": 17.162,
+          "rho": -4.74
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 34971.92743188631
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 528.0725681136914
+        },
+        "breakEvens": [
+          349.7192743188631
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 349.7192743188631
+          }
+        ],
+        "probabilityOfProfit": 0.534717510743672,
+        "expectedValue": 381.37446000713805,
+        "averageProfit": 1098.4504041585435,
+        "averageLoss": 442.71213840248197,
+        "rewardToRiskRatio": 66.22560902341176,
+        "kellyFraction": 0.3471931537039089
+      }
+    },
+    {
+      "id": "CDS",
+      "name": "Call debit spread",
+      "position": {
+        "id": "CDS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 7.3632568096270745
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 2.5068347847817165
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 485.6422024845358,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 31.6,
+          "gamma": 0.01100000000000012,
+          "theta": -3.4780000000000015,
+          "vega": 0.7109999999999985,
+          "rho": 2.052
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.2505,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 514.3577975154642
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 485.6422024845358
+        },
+        "breakEvens": [
+          354.85642202484536
+        ],
+        "profitRegions": [
+          {
+            "min": 354.85642202484536,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.4732519414467185,
+        "expectedValue": -15.829188099452637,
+        "averageProfit": 426.48947316528836,
+        "averageLoss": 413.226315212885,
+        "rewardToRiskRatio": 1.0591291178650042,
+        "kellyFraction": -0.03711507339670711
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 485.6422024845358,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 25.926999999999996,
+          "gamma": 0.7970000000000002,
+          "theta": -13.350000000000001,
+          "vega": 5.715,
+          "rho": 1.6690000000000005
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.2805,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 514.3577975154642
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 485.6422024845358
+        },
+        "breakEvens": [
+          354.85642202484536
+        ],
+        "profitRegions": [
+          {
+            "min": 354.85642202484536,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.3218793494011438,
+        "expectedValue": -163.56244702352376,
+        "averageProfit": 414.90727965914306,
+        "averageLoss": 438.14110660046066,
+        "rewardToRiskRatio": 1.0591291178650042,
+        "kellyFraction": -0.39421445475214245
+      }
+    },
+    {
+      "id": "CCS",
+      "name": "Call credit spread",
+      "position": {
+        "id": "CCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 7.3632568096270745
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 2.5068347847817165
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": -485.6422024845358,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": -31.6,
+          "gamma": -0.01100000000000012,
+          "theta": 3.4780000000000015,
+          "vega": -0.7109999999999985,
+          "rho": -2.052
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.2505,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 485.6422024845358
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 514.3577975154642
+        },
+        "breakEvens": [
+          354.85642202484536
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 354.85642202484536
+          }
+        ],
+        "probabilityOfProfit": 0.5267480585532814,
+        "expectedValue": 15.829188099452637,
+        "averageProfit": 413.226315212885,
+        "averageLoss": 426.48947316528836,
+        "rewardToRiskRatio": 0.9441719457357598,
+        "kellyFraction": 0.0383063409001379
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": -485.6422024845358,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": -25.926999999999996,
+          "gamma": -0.7970000000000002,
+          "theta": 13.350000000000001,
+          "vega": -5.715,
+          "rho": -1.6690000000000005
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.2805,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 485.6422024845358
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 514.3577975154642
+        },
+        "breakEvens": [
+          354.85642202484536
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 354.85642202484536
+          }
+        ],
+        "probabilityOfProfit": 0.6781206505988562,
+        "expectedValue": 163.56244702352376,
+        "averageProfit": 438.14110660046066,
+        "averageLoss": 414.90727965914306,
+        "rewardToRiskRatio": 0.9441719457357598,
+        "kellyFraction": 0.3733099783597246
+      }
+    },
+    {
+      "id": "PDS",
+      "name": "Put debit spread",
+      "position": {
+        "id": "PDS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 8.25793142300796
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 3.1220217390916076
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 513.5909683916352,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": -31.6,
+          "gamma": -0.01100000000000012,
+          "theta": 3.588000000000001,
+          "vega": -0.7109999999999985,
+          "rho": -2.244
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.2505,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 486.4090316083675
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 513.5909683916352
+        },
+        "breakEvens": [
+          354.86409031608366
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 354.86409031608366
+          }
+        ],
+        "probabilityOfProfit": 0.5269960029285155,
+        "expectedValue": 16.596017223282388,
+        "averageProfit": 413.79854664628556,
+        "averageLoss": 425.9460049477984,
+        "rewardToRiskRatio": 0.9470747375710464,
+        "kellyFraction": 0.040106514045996966
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 513.5909683916352,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": -25.927000000000007,
+          "gamma": -0.7970000000000002,
+          "theta": 13.459,
+          "vega": -5.715,
+          "rho": -1.8599999999999999
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.2805,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 486.4090316083675
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 513.5909683916352
+        },
+        "breakEvens": [
+          354.86409031608366
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 354.86409031608366
+          }
+        ],
+        "probabilityOfProfit": 0.6783200486316486,
+        "expectedValue": 164.32927614735206,
+        "averageProfit": 438.779027661681,
+        "averageLoss": 414.39739923991425,
+        "rewardToRiskRatio": 0.9470747375710464,
+        "kellyFraction": 0.37451488286276424
+      }
+    },
+    {
+      "id": "PCS",
+      "name": "Put credit spread",
+      "position": {
+        "id": "PCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 8.25793142300796
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 3.1220217390916076
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": -513.5909683916352,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 31.6,
+          "gamma": 0.01100000000000012,
+          "theta": -3.588000000000001,
+          "vega": 0.7109999999999985,
+          "rho": 2.244
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.2505,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 513.5909683916352
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 486.4090316083675
+        },
+        "breakEvens": [
+          354.86409031608366
+        ],
+        "profitRegions": [
+          {
+            "min": 354.86409031608366,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.4730039970714845,
+        "expectedValue": -16.596017223282388,
+        "averageProfit": 425.9460049477984,
+        "averageLoss": 413.79854664628556,
+        "rewardToRiskRatio": 1.0558828784354342,
+        "kellyFraction": -0.03896272539360085
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": -513.5909683916352,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 25.927000000000007,
+          "gamma": 0.7970000000000002,
+          "theta": -13.459,
+          "vega": 5.715,
+          "rho": 1.8599999999999999
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.2805,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 513.5909683916352
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 486.4090316083675
+        },
+        "breakEvens": [
+          354.86409031608366
+        ],
+        "profitRegions": [
+          {
+            "min": 354.86409031608366,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.3216799513683514,
+        "expectedValue": -164.32927614735206,
+        "averageProfit": 414.39739923991425,
+        "averageLoss": 438.779027661681,
+        "rewardToRiskRatio": 1.0558828784354342,
+        "kellyFraction": -0.3965499697844726
+      }
+    },
+    {
+      "id": "LSTRAD",
+      "name": "Long straddle",
+      "position": {
+        "id": "LSTRAD",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 980.6520578428433,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": -3.527000000000001,
+          "gamma": 6.5040000000000004,
+          "theta": -69.544,
+          "vega": 39.074,
+          "rho": -0.4270000000000005
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.25,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "unlimited"
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 980.6520578428433
+        },
+        "breakEvens": [
+          345.19347942157157,
+          364.80652057842843
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 345.19347942157157
+          },
+          {
+            "min": 364.80652057842843,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.4258796106407045,
+        "expectedValue": 0.7525696506290842,
+        "averageProfit": 696.5591375622363,
+        "averageLoss": 515.393234810587,
+        "rewardToRiskRatio": null,
+        "kellyFraction": 0.0010804102768113832
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 980.6520578428433,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": -36.619,
+          "gamma": 5.2780000000000005,
+          "theta": -67.25800000000001,
+          "vega": 34.324,
+          "rho": -2.6770000000000005
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "unlimited"
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 980.6520578428433
+        },
+        "breakEvens": [
+          345.19347942157157,
+          364.80652057842843
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 345.19347942157157
+          },
+          {
+            "min": 364.80652057842843,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.5214834140890358,
+        "expectedValue": 218.42189604363193,
+        "averageProfit": 882.4878463420501,
+        "averageLoss": 505.2716793475744,
+        "rewardToRiskRatio": null,
+        "kellyFraction": 0.24750697355096735
+      }
+    },
+    {
+      "id": "LSTRANGLE",
+      "name": "Long strangle",
+      "position": {
+        "id": "LSTRANGLE",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 293.3905646427988,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": -3.4299999999999997,
+          "gamma": 4.648,
+          "theta": -50.422,
+          "vega": 28.106,
+          "rho": -0.28900000000000015
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.2515,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "unlimited"
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 293.3905646427988
+        },
+        "breakEvens": [
+          342.06609435357205,
+          367.933905646428
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 342.06609435357205
+          },
+          {
+            "min": 367.933905646428,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.29616966981664783,
+        "expectedValue": -0.6683388270386104,
+        "averageProfit": 636.0657824739834,
+        "averageLoss": 268.6041272969536,
+        "rewardToRiskRatio": null,
+        "kellyFraction": -0.001050738532796247
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 293.3905646427988,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": -28.976999999999997,
+          "gamma": 4.197,
+          "theta": -55.238,
+          "vega": 27.705000000000002,
+          "rho": -2.0250000000000004
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28150000000000003,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "unlimited"
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 293.3905646427988
+        },
+        "breakEvens": [
+          342.06609435357205,
+          367.933905646428
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 342.06609435357205
+          },
+          {
+            "min": 367.933905646428,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.3977316350822329,
+        "expectedValue": 161.06054794667148,
+        "averageProfit": 806.9184958377158,
+        "averageLoss": 265.4571850254636,
+        "rewardToRiskRatio": null,
+        "kellyFraction": 0.19959952433543346
+      }
+    },
+    {
+      "id": "LCCS",
+      "name": "Long call calendar",
+      "position": {
+        "id": "LCCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.949153657436682
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 642.3358760145163,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 3.365000000000002,
+          "gamma": -1.798,
+          "theta": 16.642,
+          "vega": 20.905,
+          "rho": 10.925
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.25,
+        "method": "numerical",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 356.78408631882803
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 642.3358760145929
+        },
+        "breakEvens": [
+          347.2867657026419,
+          363.8786755523985
+        ],
+        "profitRegions": [
+          {
+            "min": 347.2867657026419,
+            "max": 363.8786755523985
+          }
+        ],
+        "probabilityOfProfit": 0.4966982818944522,
+        "expectedValue": -17.84894222356563,
+        "averageProfit": 175.84963263774208,
+        "averageLoss": 209.00614649688632,
+        "rewardToRiskRatio": 0.5554478577975651,
+        "kellyFraction": -0.10150116298698919
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 642.3358760145163,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 12.173000000000002,
+          "gamma": -1.3220000000000003,
+          "theta": 14.319000000000003,
+          "vega": 22.156999999999996,
+          "rho": 9.718
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28,
+        "method": "numerical",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 463.16851172974793
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 642.3358760145929
+        },
+        "breakEvens": [
+          344.7026446861069,
+          366.9573170868531
+        ],
+        "profitRegions": [
+          {
+            "min": 344.7026446861069,
+            "max": 366.9573170868531
+          }
+        ],
+        "probabilityOfProfit": 0.5202715210802927,
+        "expectedValue": 4.963991963577783,
+        "averageProfit": 227.60222574419106,
+        "averageLoss": 236.4899504842636,
+        "rewardToRiskRatio": 0.7210690372823352,
+        "kellyFraction": 0.02180994472855885
+      }
+    },
+    {
+      "id": "LPCS",
+      "name": "Long put calendar",
+      "position": {
+        "id": "LPCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.900311259987092
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 561.9585578850179,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 3.3909999999999982,
+          "gamma": -1.798,
+          "theta": 16.631999999999998,
+          "vega": 20.905,
+          "rho": -11.354
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.25,
+        "method": "numerical",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 356.74144394544953
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 561.958557885021
+        },
+        "breakEvens": [
+          347.29270808139836,
+          363.8841177390158
+        ],
+        "profitRegions": [
+          {
+            "min": 347.29270808139836,
+            "max": 363.8841177390158
+          }
+        ],
+        "probabilityOfProfit": 0.4966551800994799,
+        "expectedValue": -17.846529208375117,
+        "averageProfit": 175.8300955424709,
+        "averageLoss": 208.94911960694455,
+        "rewardToRiskRatio": 0.6348180643214624,
+        "kellyFraction": -0.1014987175734337
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 561.9585578850179,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 12.198999999999998,
+          "gamma": -1.3220000000000003,
+          "theta": 14.308999999999997,
+          "vega": 22.156999999999996,
+          "rho": -12.560999999999998
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28,
+        "method": "numerical",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 463.12586935636944
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 561.958557885021
+        },
+        "breakEvens": [
+          344.7107340179027,
+          366.9657796807014
+        ],
+        "profitRegions": [
+          {
+            "min": 344.7107340179027,
+            "max": 366.9657796807014
+          }
+        ],
+        "probabilityOfProfit": 0.5201379013102302,
+        "expectedValue": 4.9529104558866806,
+        "averageProfit": 227.60038101955504,
+        "averageLoss": 236.38181547312868,
+        "rewardToRiskRatio": 0.8241281547510961,
+        "kellyFraction": 0.0217614330595568
+      }
+    },
+    {
+      "id": "SCCS",
+      "name": "Short call calendar",
+      "position": {
+        "id": "SCCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.949153657436682
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": -642.3358760145163,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": -3.365000000000002,
+          "gamma": 1.798,
+          "theta": -16.642,
+          "vega": -20.905,
+          "rho": -10.925
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.25,
+        "method": "numerical",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 642.3358760145929
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 356.78408631882803
+        },
+        "breakEvens": [
+          347.2867657026419,
+          363.8786755523985
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 347.2867657026419
+          },
+          {
+            "min": 363.8786755523985,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.5033017181055478,
+        "expectedValue": 17.84894222356563,
+        "averageProfit": 209.00614649688632,
+        "averageLoss": 175.84963263774208,
+        "rewardToRiskRatio": 1.8003490083932476,
+        "kellyFraction": 0.08539912592394278
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": -642.3358760145163,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": -12.173000000000002,
+          "gamma": 1.3220000000000003,
+          "theta": -14.319000000000003,
+          "vega": -22.156999999999996,
+          "rho": -9.718
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28,
+        "method": "numerical",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 642.3358760145929
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 463.16851172974793
+        },
+        "breakEvens": [
+          344.7026446861069,
+          366.9573170868531
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 344.7026446861069
+          },
+          {
+            "min": 366.9573170868531,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.47972847891970727,
+        "expectedValue": -4.963991963577783,
+        "averageProfit": 236.4899504842636,
+        "averageLoss": 227.60222574419106,
+        "rewardToRiskRatio": 1.3868297601141473,
+        "kellyFraction": -0.02099028712811246
+      }
+    },
+    {
+      "id": "SPCS",
+      "name": "Short put calendar",
+      "position": {
+        "id": "SPCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.900311259987092
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": -561.9585578850179,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": -3.3909999999999982,
+          "gamma": 1.798,
+          "theta": -16.631999999999998,
+          "vega": -20.905,
+          "rho": 11.354
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.25,
+        "method": "numerical",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 561.958557885021
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 356.74144394544953
+        },
+        "breakEvens": [
+          347.29270808139836,
+          363.8841177390158
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 347.29270808139836
+          },
+          {
+            "min": 363.8841177390158,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.5033448199005202,
+        "expectedValue": 17.846529208375117,
+        "averageProfit": 208.94911960694455,
+        "averageLoss": 175.8300955424709,
+        "rewardToRiskRatio": 1.5752544803035329,
+        "kellyFraction": 0.08541088491756427
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": -561.9585578850179,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": -12.198999999999998,
+          "gamma": 1.3220000000000003,
+          "theta": -14.308999999999997,
+          "vega": -22.156999999999996,
+          "rho": 12.560999999999998
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28,
+        "method": "numerical",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 561.958557885021
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 463.12586935636944
+        },
+        "breakEvens": [
+          344.7107340179027,
+          366.9657796807014
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 344.7107340179027
+          },
+          {
+            "min": 366.9657796807014,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.4798620986897698,
+        "expectedValue": -4.9529104558866806,
+        "averageProfit": 236.38181547312868,
+        "averageLoss": 227.60038101955504,
+        "rewardToRiskRatio": 1.213403515260343,
+        "kellyFraction": -0.020953009629667174
+      }
+    },
+    {
+      "id": "LEAPS",
+      "name": "Call LEAPS",
+      "position": {
+        "id": "LEAPS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1842728400000,
+            "impliedVolatility": 0.28800000000000003,
+            "entryPrice": 66.67662485598657
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 6667.662485598657,
+        "horizonTimestamp": 1842728400000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 68.2,
+          "gamma": 0.28400000000000003,
+          "theta": -5.7,
+          "vega": 151.839,
+          "rho": 258.536
+        },
+        "daysToExpiration": 540,
+        "volatility": 0.28800000000000003,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "unlimited"
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 6667.662485598657
+        },
+        "breakEvens": [
+          401.6766248559866
+        ],
+        "profitRegions": [
+          {
+            "min": 401.6766248559866,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.350563353121025,
+        "expectedValue": 406.48846087636366,
+        "averageProfit": 11661.496460279435,
+        "averageLoss": 5668.920684320792,
+        "rewardToRiskRatio": null,
+        "kellyFraction": 0.034857315462120675
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 6667.662485598657,
+        "horizonTimestamp": 1842728400000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 66.23,
+          "gamma": 0.269,
+          "theta": -6.0440000000000005,
+          "vega": 153.076,
+          "rho": 241.52999999999997
+        },
+        "daysToExpiration": 540,
+        "volatility": 0.31800000000000006,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "unlimited"
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 6667.662485598657
+        },
+        "breakEvens": [
+          401.6766248559866
+        ],
+        "profitRegions": [
+          {
+            "min": 401.6766248559866,
+            "max": null
+          }
+        ],
+        "probabilityOfProfit": 0.4580837830099933,
+        "expectedValue": 3974.669490350927,
+        "averageProfit": 15252.72464730486,
+        "averageLoss": 5558.71225634829,
+        "rewardToRiskRatio": null,
+        "kellyFraction": 0.2605875069706478
+      }
+    },
+    {
+      "id": "PLEAPS",
+      "name": "Put LEAPS",
+      "position": {
+        "id": "PLEAPS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1842728400000,
+            "impliedVolatility": 0.27399999999999997,
+            "entryPrice": 47.44975002598568
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 4744.975002598568,
+        "horizonTimestamp": 1842728400000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": -43.64,
+          "gamma": 0.332,
+          "theta": -2.238,
+          "vega": 168.762,
+          "rho": -298.754
+        },
+        "daysToExpiration": 540,
+        "volatility": 0.27399999999999997,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 32755.024997401433
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 4744.975002598568
+        },
+        "breakEvens": [
+          327.5502499740143
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 327.5502499740143
+          }
+        ],
+        "probabilityOfProfit": 0.4105304819363325,
+        "expectedValue": 289.2734282620163,
+        "averageProfit": 6569.024066366338,
+        "averageLoss": 4084.199629970845,
+        "rewardToRiskRatio": 6.903097483013771,
+        "kellyFraction": 0.044035982413751174
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 4744.975002598568,
+        "horizonTimestamp": 1842728400000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": -44.688,
+          "gamma": 0.306,
+          "theta": -2.549,
+          "vega": 166.524,
+          "rho": -311.642
+        },
+        "daysToExpiration": 540,
+        "volatility": 0.30399999999999994,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 32755.024997401433
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 4744.975002598568
+        },
+        "breakEvens": [
+          327.5502499740143
+        ],
+        "profitRegions": [
+          {
+            "min": 0,
+            "max": 327.5502499740143
+          }
+        ],
+        "probabilityOfProfit": 0.32310612593321764,
+        "expectedValue": -757.0977182181177,
+        "averageProfit": 6564.974087765626,
+        "averageLoss": 4252.189557094525,
+        "rewardToRiskRatio": 6.903097483013771,
+        "kellyFraction": -0.11532379383325092
+      }
+    },
+    {
+      "id": "IC",
+      "name": "Iron condor",
+      "position": {
+        "id": "IC",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.272,
+            "entryPrice": 0.3950296550761365
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.23800000000000002,
+            "entryPrice": 0.2051885416535626
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": -233.36874496982887,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 1.1249999999999982,
+          "gamma": -2.8880000000000003,
+          "theta": 30.514000000000003,
+          "vega": -17.249,
+          "rho": 0.12100000000000016
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.25325000000000003,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 233.36874496982887
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 766.6312550301712
+        },
+        "breakEvens": [
+          342.6663125503017,
+          367.3336874496983
+        ],
+        "profitRegions": [
+          {
+            "min": 342.6663125503017,
+            "max": 367.3336874496983
+          }
+        ],
+        "probabilityOfProfit": 0.6774281043699217,
+        "expectedValue": -7.637887697403244,
+        "averageProfit": 216.5865965457303,
+        "averageLoss": 478.5281585855463,
+        "rewardToRiskRatio": 0.3044080755103632,
+        "kellyFraction": -0.035264821642786215
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": -233.36874496982887,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 14.221,
+          "gamma": -2.0100000000000002,
+          "theta": 24.073,
+          "vega": -12.708000000000002,
+          "rho": 1.0110000000000001
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.28325,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 233.36874496982887
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 766.6312550301712
+        },
+        "breakEvens": [
+          342.6663125503017,
+          367.3336874496983
+        ],
+        "profitRegions": [
+          {
+            "min": 342.6663125503017,
+            "max": 367.3336874496983
+          }
+        ],
+        "probabilityOfProfit": 0.5771914521732607,
+        "expectedValue": -102.44193353941311,
+        "averageProfit": 214.62235384655764,
+        "averageLoss": 535.278018356653,
+        "rewardToRiskRatio": 0.3044080755103632,
+        "kellyFraction": -0.4773125059128419
+      }
+    },
+    {
+      "id": "BF",
+      "name": "Call butterfly",
+      "position": {
+        "id": "BF",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 10.931958569316123
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -2,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          }
+        ]
+      },
+      "baseline": {
+        "totalEntryCost": 311.9716776761223,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.036000000000000004,
+        "greeks": {
+          "delta": 0.09700000000000486,
+          "gamma": -1.8560000000000008,
+          "theta": 19.23199999999999,
+          "vega": -10.968,
+          "rho": -0.053999999999999604
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.251,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 688.0283223238778
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 311.9716776761223
+        },
+        "breakEvens": [
+          348.1197167767612,
+          361.8802832232388
+        ],
+        "profitRegions": [
+          {
+            "min": 348.1197167767612,
+            "max": 361.8802832232388
+          }
+        ],
+        "probabilityOfProfit": 0.4218906051124284,
+        "expectedValue": -5.974238552122472,
+        "averageProfit": 352.69523481642307,
+        "averageLoss": 267.72276312719816,
+        "rewardToRiskRatio": 2.205419182436695,
+        "kellyFraction": -0.016938812783314328
+      },
+      "scenarioOptions": {
+        "spot": 348,
+        "drift": 0.12,
+        "volatilityShift": 0.03
+      },
+      "scenario": {
+        "totalEntryCost": 311.9716776761223,
+        "horizonTimestamp": 1796677200000,
+        "drift": 0.12,
+        "greeks": {
+          "delta": 7.641000000000004,
+          "gamma": -1.0810000000000002,
+          "theta": 12.129000000000008,
+          "vega": -6.618999999999996,
+          "rho": 0.46000000000000063
+        },
+        "daysToExpiration": 7,
+        "volatility": 0.281,
+        "method": "analytic",
+        "maxProfit": {
+          "kind": "finite",
+          "amount": 688.0283223238778
+        },
+        "maxLoss": {
+          "kind": "finite",
+          "amount": 311.9716776761223
+        },
+        "breakEvens": [
+          348.1197167767612,
+          361.8802832232388
+        ],
+        "profitRegions": [
+          {
+            "min": 348.1197167767612,
+            "max": 361.8802832232388
+          }
+        ],
+        "probabilityOfProfit": 0.34512365740318407,
+        "expectedValue": -61.522731005222056,
+        "averageProfit": 349.13990247398635,
+        "averageLoss": 277.9443373548431,
+        "rewardToRiskRatio": 2.205419182436695,
+        "kellyFraction": -0.17621225923841782
+      }
+    }
+  ],
+  "marginFixtures": [
+    {
+      "id": "CC",
+      "name": "Covered call",
+      "position": {
+        "id": "CC",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "stock",
+            "quantity": 100,
+            "entryPrice": 354
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 2.5068347847817165
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 17700,
+        "shortProceeds": 250.68347847817165,
+        "proceedsApplied": 250.68347847817165,
+        "netRequirement": 17449.31652152183,
+        "components": [
+          {
+            "rule": "longStock",
+            "legs": [
+              0
+            ],
+            "amount": 17700
+          },
+          {
+            "rule": "coveredCall",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 35400,
+        "shortProceeds": 250.68347847817165,
+        "proceedsApplied": 250.68347847817165,
+        "netRequirement": 35149.316521521825,
+        "components": [
+          {
+            "rule": "longStock",
+            "legs": [
+              0
+            ],
+            "amount": 35400
+          },
+          {
+            "rule": "coveredCall",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "CSP",
+      "name": "Cash-secured put",
+      "position": {
+        "id": "CSP",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 3.1220217390916076
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 6992.202173909161,
+        "shortProceeds": 312.20217390916076,
+        "proceedsApplied": 312.20217390916076,
+        "netRequirement": 6680,
+        "components": [
+          {
+            "rule": "uncoveredPut",
+            "legs": [
+              0
+            ],
+            "amount": 6992.202173909161
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 35000,
+        "shortProceeds": 312.20217390916076,
+        "proceedsApplied": 0,
+        "netRequirement": 35000,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              0
+            ],
+            "amount": 35000
+          }
+        ]
+      }
+    },
+    {
+      "id": "LC",
+      "name": "Long call",
+      "position": {
+        "id": "LC",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 452.5794897291519,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 452.5794897291519,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.5794897291519
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 452.5794897291519,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 452.5794897291519,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.5794897291519
+          }
+        ]
+      }
+    },
+    {
+      "id": "LP",
+      "name": "Long put",
+      "position": {
+        "id": "LP",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 528.0725681136914,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 528.0725681136914,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 528.0725681136914
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 528.0725681136914,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 528.0725681136914,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 528.0725681136914
+          }
+        ]
+      }
+    },
+    {
+      "id": "CDS",
+      "name": "Call debit spread",
+      "position": {
+        "id": "CDS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 7.3632568096270745
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 2.5068347847817165
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 736.3256809627075,
+        "shortProceeds": 250.68347847817165,
+        "proceedsApplied": 250.68347847817165,
+        "netRequirement": 485.6422024845358,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 736.3256809627075
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 250.68347847817165,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "CCS",
+      "name": "Call credit spread",
+      "position": {
+        "id": "CCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 7.3632568096270745
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 2.5068347847817165
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 1250.6834784781718,
+        "shortProceeds": 736.3256809627075,
+        "proceedsApplied": 736.3256809627075,
+        "netRequirement": 514.3577975154643,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 1000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 250.68347847817165
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 736.3256809627075,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "PDS",
+      "name": "Put debit spread",
+      "position": {
+        "id": "PDS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 8.25793142300796
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 3.1220217390916076
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 825.793142300796,
+        "shortProceeds": 312.20217390916076,
+        "proceedsApplied": 312.20217390916076,
+        "netRequirement": 513.5909683916352,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 825.793142300796
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 35825.7931423008,
+        "shortProceeds": 312.20217390916076,
+        "proceedsApplied": 0,
+        "netRequirement": 35825.7931423008,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              1
+            ],
+            "amount": 35000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 825.793142300796
+          }
+        ]
+      }
+    },
+    {
+      "id": "PCS",
+      "name": "Put credit spread",
+      "position": {
+        "id": "PCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 360,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.24600000000000002,
+            "entryPrice": 8.25793142300796
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 350,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.255,
+            "entryPrice": 3.1220217390916076
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 1312.2021739091608,
+        "shortProceeds": 825.793142300796,
+        "proceedsApplied": 825.793142300796,
+        "netRequirement": 486.4090316083648,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 1000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 312.20217390916076
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 36312.20217390916,
+        "shortProceeds": 825.793142300796,
+        "proceedsApplied": 0,
+        "netRequirement": 36312.20217390916,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              0
+            ],
+            "amount": 36000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 312.20217390916076
+          }
+        ]
+      }
+    },
+    {
+      "id": "LSTRAD",
+      "name": "Long straddle",
+      "position": {
+        "id": "LSTRAD",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 980.6520578428433,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 980.6520578428433,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.5794897291519
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 528.0725681136914
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 980.6520578428433,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 980.6520578428433,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.5794897291519
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 528.0725681136914
+          }
+        ]
+      }
+    },
+    {
+      "id": "LSTRANGLE",
+      "name": "Long strangle",
+      "position": {
+        "id": "LSTRANGLE",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 293.3905646427988,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 293.3905646427988,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 169.45576443998505
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 123.93480020281373
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 293.3905646427988,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 293.3905646427988,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 169.45576443998505
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 123.93480020281373
+          }
+        ]
+      }
+    },
+    {
+      "id": "LCCS",
+      "name": "Long call calendar",
+      "position": {
+        "id": "LCCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.949153657436682
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 1094.9153657436682,
+        "shortProceeds": 452.5794897291519,
+        "proceedsApplied": 452.5794897291519,
+        "netRequirement": 642.3358760145163,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 1094.9153657436682
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 452.5794897291519,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "LPCS",
+      "name": "Long put calendar",
+      "position": {
+        "id": "LPCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.900311259987092
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 1090.0311259987093,
+        "shortProceeds": 528.0725681136914,
+        "proceedsApplied": 528.0725681136914,
+        "netRequirement": 561.9585578850179,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 1090.0311259987093
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 36590.03112599871,
+        "shortProceeds": 528.0725681136914,
+        "proceedsApplied": 0,
+        "netRequirement": 36590.03112599871,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              0
+            ],
+            "amount": 35500
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 1090.0311259987093
+          }
+        ]
+      }
+    },
+    {
+      "id": "SCCS",
+      "name": "Short call calendar",
+      "position": {
+        "id": "SCCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.949153657436682
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 8527.49485547282,
+        "shortProceeds": 1094.9153657436682,
+        "proceedsApplied": 1094.9153657436682,
+        "netRequirement": 7432.579489729152,
+        "components": [
+          {
+            "rule": "uncoveredCall",
+            "legs": [
+              1
+            ],
+            "amount": 8074.915365743668
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.5794897291519
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 1094.9153657436682,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "SPCS",
+      "name": "Short put calendar",
+      "position": {
+        "id": "SPCS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 5.280725681136914
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "impliedVolatility": 0.27,
+            "entryPrice": 10.900311259987092
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 8698.1036941124,
+        "shortProceeds": 1090.0311259987093,
+        "proceedsApplied": 1090.0311259987093,
+        "netRequirement": 7608.072568113691,
+        "components": [
+          {
+            "rule": "uncoveredPut",
+            "legs": [
+              1
+            ],
+            "amount": 8170.031125998709
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 528.0725681136914
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 36028.07256811369,
+        "shortProceeds": 1090.0311259987093,
+        "proceedsApplied": 0,
+        "netRequirement": 36028.07256811369,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              1
+            ],
+            "amount": 35500
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 528.0725681136914
+          }
+        ]
+      }
+    },
+    {
+      "id": "LEAPS",
+      "name": "Call LEAPS",
+      "position": {
+        "id": "LEAPS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1842728400000,
+            "impliedVolatility": 0.28800000000000003,
+            "entryPrice": 66.67662485598657
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 5000.746864198993,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 5000.746864198993,
+        "components": [
+          {
+            "rule": "longOptionMarginable",
+            "legs": [
+              0
+            ],
+            "amount": 5000.746864198993
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 6667.662485598657,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 6667.662485598657,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 6667.662485598657
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLEAPS",
+      "name": "Put LEAPS",
+      "position": {
+        "id": "PLEAPS",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1842728400000,
+            "impliedVolatility": 0.27399999999999997,
+            "entryPrice": 47.44975002598568
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 3558.731251948926,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 3558.731251948926,
+        "components": [
+          {
+            "rule": "longOptionMarginable",
+            "legs": [
+              0
+            ],
+            "amount": 3558.731251948926
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "initialRequirement": 4744.975002598568,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 4744.975002598568,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 4744.975002598568
+          }
+        ]
+      }
+    },
+    {
+      "id": "IC",
+      "name": "Iron condor",
+      "position": {
+        "id": "IC",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": 1,
+            "strike": 335,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.272,
+            "entryPrice": 0.3950296550761365
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "quantity": -1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 1.6945576443998505
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 375,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.23800000000000002,
+            "entryPrice": 0.2051885416535626
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 1060.02181967297,
+        "shortProceeds": 293.3905646427988,
+        "proceedsApplied": 293.3905646427988,
+        "netRequirement": 766.6312550301711,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "amount": 1000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 39.50296550761365
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              3
+            ],
+            "amount": 20.51885416535626
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 293.3905646427988,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "BF",
+      "name": "Call butterfly",
+      "position": {
+        "id": "BF",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 345,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.26,
+            "entryPrice": 10.931958569316123
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": -2,
+            "strike": 355,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.25,
+            "entryPrice": 4.525794897291519
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "quantity": 1,
+            "strike": 365,
+            "expirationTimestamp": 1796677200000,
+            "impliedVolatility": 0.243,
+            "entryPrice": 1.2393480020281373
+          }
+        ]
+      },
+      "margin": {
+        "permitted": true,
+        "initialRequirement": 1217.130657134426,
+        "shortProceeds": 905.1589794583037,
+        "proceedsApplied": 905.1589794583037,
+        "netRequirement": 311.9716776761222,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1,
+              2
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 1093.1958569316123
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              2
+            ],
+            "amount": 123.93480020281373
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 905.1589794583037,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    }
+  ],
+  "specialMarginCases": [
+    {
+      "name": "short_straddle_margin",
+      "position": {
+        "id": "STRAD_SHORT",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "quantity": -1,
+            "entryPrice": 7.5
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "strike": 355,
+            "expirationTimestamp": 1798664400000,
+            "quantity": -1,
+            "entryPrice": 7.8
+          }
+        ]
+      },
+      "options": {
+        "account": "margin"
+      },
+      "expected": {
+        "permitted": true,
+        "initialRequirement": 8610,
+        "shortProceeds": 1530,
+        "proceedsApplied": 1530,
+        "netRequirement": 7080,
+        "components": [
+          {
+            "rule": "uncoveredStraddle",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 8610
+          }
+        ]
+      }
+    },
+    {
+      "name": "long_box_spread_margin",
+      "position": {
+        "id": "BOX",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "strike": 340,
+            "expirationTimestamp": 1798664400000,
+            "quantity": 1,
+            "entryPrice": 18
+          },
+          {
+            "type": "option",
+            "optionType": "call",
+            "strike": 360,
+            "expirationTimestamp": 1798664400000,
+            "quantity": -1,
+            "entryPrice": 6
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "strike": 360,
+            "expirationTimestamp": 1798664400000,
+            "quantity": 1,
+            "entryPrice": 10
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "strike": 340,
+            "expirationTimestamp": 1798664400000,
+            "quantity": -1,
+            "entryPrice": 2.5
+          }
+        ]
+      },
+      "options": {
+        "account": "margin"
+      },
+      "expected": {
+        "permitted": true,
+        "initialRequirement": 2800,
+        "shortProceeds": 850,
+        "proceedsApplied": 850,
+        "netRequirement": 1950,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              2
+            ],
+            "amount": 1000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 1800
+          }
+        ]
+      }
+    },
+    {
+      "name": "european_index_spread_cash",
+      "position": {
+        "id": "EUR_PCS",
+        "symbol": "SPX",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "strike": 350,
+            "expirationTimestamp": 1798664400000,
+            "quantity": -1,
+            "entryPrice": 4.5
+          },
+          {
+            "type": "option",
+            "optionType": "put",
+            "strike": 340,
+            "expirationTimestamp": 1798664400000,
+            "quantity": 1,
+            "entryPrice": 2.1
+          }
+        ]
+      },
+      "options": {
+        "account": "cash",
+        "broadBasedIndex": true,
+        "exerciseStyle": "european"
+      },
+      "expected": {
+        "permitted": true,
+        "initialRequirement": 1210,
+        "shortProceeds": 450,
+        "proceedsApplied": 450,
+        "netRequirement": 760,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 1000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 210
+          }
+        ]
+      }
+    },
+    {
+      "name": "uncovered_put_broad_based_index",
+      "position": {
+        "id": "BB_PUT",
+        "symbol": "SPX",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "put",
+            "strike": 340,
+            "expirationTimestamp": 1798664400000,
+            "quantity": -1,
+            "entryPrice": 2.5
+          }
+        ]
+      },
+      "options": {
+        "account": "margin",
+        "broadBasedIndex": true
+      },
+      "expected": {
+        "permitted": true,
+        "initialRequirement": 4160,
+        "shortProceeds": 250,
+        "proceedsApplied": 250,
+        "netRequirement": 3910,
+        "components": [
+          {
+            "rule": "uncoveredPut",
+            "legs": [
+              0
+            ],
+            "amount": 4160
+          }
+        ]
+      }
+    },
+    {
+      "name": "leveraged_etf_uncovered_call",
+      "position": {
+        "id": "LEV_CALL",
+        "symbol": "SSO",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "strike": 365,
+            "expirationTimestamp": 1798664400000,
+            "quantity": -1,
+            "entryPrice": 3.2
+          }
+        ]
+      },
+      "options": {
+        "account": "margin",
+        "leverageFactor": 2
+      },
+      "expected": {
+        "permitted": true,
+        "initialRequirement": 13379.999999999998,
+        "shortProceeds": 320,
+        "proceedsApplied": 320,
+        "netRequirement": 13059.999999999998,
+        "components": [
+          {
+            "rule": "uncoveredCall",
+            "legs": [
+              0
+            ],
+            "amount": 13379.999999999998
+          }
+        ]
+      }
+    },
+    {
+      "name": "marginable_long_option_over_9_months",
+      "position": {
+        "id": "LONG_MARGINABLE",
+        "symbol": "AAPL",
+        "legs": [
+          {
+            "type": "option",
+            "optionType": "call",
+            "strike": 350,
+            "expirationTimestamp": 1821992400000,
+            "quantity": 1,
+            "entryPrice": 35
+          }
+        ]
+      },
+      "options": {
+        "account": "margin"
+      },
+      "expected": {
+        "permitted": true,
+        "initialRequirement": 2625,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 2625,
+        "components": [
+          {
+            "rule": "longOptionMarginable",
+            "legs": [
+              0
+            ],
+            "amount": 2625
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -178,3 +178,47 @@ matrix = np.frombuffer(batch.pnl, dtype=np.float64).reshape(len(batch.rows), bat
 spots = np.frombuffer(batch.grids[0], dtype=np.float64)
 expected_pnl = matrix.mean(axis=1)
 ```
+
+## Recalculate Trade Metrics and Margin for a Scenario
+
+Combine `calculate_position_metrics`, `calculate_margin_requirement`, and `annualized_return` to evaluate a stressed scenario and compute annualized return on margin (ROM):
+
+```python
+import datetime as dt
+from floe import (
+    MarginOptions,
+    PnLMarketContext,
+    PnLOptionLeg,
+    PnLPosition,
+    PositionMetricsOptions,
+    annualized_return,
+    calculate_margin_requirement,
+    calculate_position_metrics,
+)
+
+as_of = int(dt.datetime(2026, 11, 30, 21, 0, tzinfo=dt.timezone.utc).timestamp() * 1000)
+exp = as_of + 7 * 86_400_000
+
+market = PnLMarketContext(spot=354.0, as_of_timestamp=as_of, risk_free_rate=0.04, dividend_yield=0.004)
+iron_condor = PnLPosition(
+    id="IC",
+    symbol="AAPL",
+    legs=[
+        PnLOptionLeg(option_type="put", strike=335.0, expiration_timestamp=exp, quantity=1, entry_price=0.90, implied_volatility=0.272),
+        PnLOptionLeg(option_type="put", strike=345.0, expiration_timestamp=exp, quantity=-1, entry_price=2.13, implied_volatility=0.260),
+        PnLOptionLeg(option_type="call", strike=365.0, expiration_timestamp=exp, quantity=-1, entry_price=1.54, implied_volatility=0.243),
+        PnLOptionLeg(option_type="call", strike=375.0, expiration_timestamp=exp, quantity=1, entry_price=0.44, implied_volatility=0.238),
+    ],
+)
+
+m = calculate_position_metrics(
+    iron_condor,
+    market,
+    PositionMetricsOptions(spot=348.0, volatility_shift=0.03, drift=0.12),
+)
+req = calculate_margin_requirement(iron_condor, market, MarginOptions(account="margin"))
+
+if req.permitted and req.net_requirement and m.max_profit.kind == "finite" and m.days_to_expiration:
+    rom = annualized_return(m.max_profit.amount / req.net_requirement, m.days_to_expiration)
+    print(f"POP: {m.probability_of_profit * 100:.1f}% | EV: ${m.expected_value:.2f} | Net Margin: ${req.net_requirement:.2f} | Max ROM: {rom * 100:.1f}%")
+```

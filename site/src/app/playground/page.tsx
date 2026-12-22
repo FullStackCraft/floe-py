@@ -335,6 +335,115 @@ elapsed_ms = (time.perf_counter() - t0) * 1000.0
 view = memoryview(batch.pnl)[0 : batch.points_per_curve]
 print(f"{len(batch.rows)} curves ({len(batch.pnl)} doubles) in {elapsed_ms:.2f} ms | row 0 len={len(view)}")`,
   },
+  "trade-metrics": {
+    title: "Trade Metrics",
+    description: "Compute lognormal finishing probabilities, POP, EV, reward-to-risk, Kelly fraction, and annualized returns.",
+    code: `import datetime as dt
+from floe import (
+    AnnualizedReturnOptions,
+    LognormalPriceParams,
+    PnLMarketContext,
+    PnLOptionLeg,
+    PnLPosition,
+    annualized_return,
+    calculate_position_metrics,
+    kelly_fraction,
+    probability_of_finishing_above,
+    probability_of_finishing_below,
+    probability_of_finishing_between,
+    reward_to_risk_ratio,
+)
+
+as_of = int(dt.datetime(2026, 11, 30, 21, 0, tzinfo=dt.timezone.utc).timestamp() * 1000)
+exp = as_of + 7 * 86_400_000
+
+dist = LognormalPriceParams(
+    spot=354.0,
+    volatility=0.25,
+    time_to_expiry=7.0 / 365.0,
+    risk_free_rate=0.04,
+    dividend_yield=0.004,
+)
+p_below = probability_of_finishing_below(343.0, dist)
+p_between = probability_of_finishing_between(343.0, 365.0, dist)
+p_above = probability_of_finishing_above(365.0, dist)
+print(f"7d bands: <$343 {p_below*100:.1f}% | $343-$365 {p_between*100:.1f}% | >$365 {p_above*100:.1f}%")
+
+market = PnLMarketContext(spot=354.0, as_of_timestamp=as_of, risk_free_rate=0.04, dividend_yield=0.004)
+iron_condor = PnLPosition(
+    id="IC",
+    symbol="AAPL",
+    legs=[
+        PnLOptionLeg(option_type="put", strike=335.0, expiration_timestamp=exp, quantity=1, entry_price=0.90, implied_volatility=0.272),
+        PnLOptionLeg(option_type="put", strike=345.0, expiration_timestamp=exp, quantity=-1, entry_price=2.13, implied_volatility=0.260),
+        PnLOptionLeg(option_type="call", strike=365.0, expiration_timestamp=exp, quantity=-1, entry_price=1.54, implied_volatility=0.243),
+        PnLOptionLeg(option_type="call", strike=375.0, expiration_timestamp=exp, quantity=1, entry_price=0.44, implied_volatility=0.238),
+    ],
+)
+
+m = calculate_position_metrics(iron_condor, market)
+rr = reward_to_risk_ratio(m.max_profit.amount, m.max_loss.amount)
+kf = kelly_fraction(m.probability_of_profit, m.average_profit / m.average_loss)
+simple_ann = annualized_return(m.max_profit.amount / m.max_loss.amount, m.days_to_expiration)
+compound_ann = annualized_return(
+    m.max_profit.amount / m.max_loss.amount,
+    m.days_to_expiration,
+    AnnualizedReturnOptions(compounding="compound"),
+)
+
+print(f"IC POP: {m.probability_of_profit*100:.1f}% | EV: \${m.expected_value:.2f} | R:R: {rr:.2f}x | Kelly: {kf*100:.2f}%")
+print(f"Max ROM simple: {simple_ann*100:.1f}% | compound: {compound_ann*100:.0f}%")`,
+  },
+  "margin-requirements": {
+    title: "Margin Requirements",
+    description: "Calculate Cboe Rule 10.3 / Regulation T initial margin across margin and cash accounts.",
+    code: `import datetime as dt
+from floe import (
+    MarginOptions,
+    PnLMarketContext,
+    PnLOptionLeg,
+    PnLPosition,
+    calculate_margin_requirement,
+)
+
+as_of = int(dt.datetime(2026, 11, 30, 21, 0, tzinfo=dt.timezone.utc).timestamp() * 1000)
+exp = as_of + 7 * 86_400_000
+market = PnLMarketContext(spot=354.0, as_of_timestamp=as_of, risk_free_rate=0.04, dividend_yield=0.004)
+
+csp = PnLPosition(
+    id="CSP",
+    symbol="AAPL",
+    legs=[
+        PnLOptionLeg(option_type="put", strike=350.0, expiration_timestamp=exp, quantity=-1, entry_price=3.122),
+    ],
+)
+
+for acct in ("margin", "cash"):
+    req = calculate_margin_requirement(csp, market, MarginOptions(account=acct))
+    if req.permitted:
+        print(
+            f"CSP ({acct}): initial=\${req.initial_requirement:.2f} "
+            f"short_proceeds=\${req.short_proceeds:.2f} applied=\${req.proceeds_applied:.2f} "
+            f"net=\${req.net_requirement:.2f}"
+        )
+    else:
+        print(f"CSP ({acct}): not permitted ({req.reason})")
+
+eur_spread = PnLPosition(
+    id="EUR_PCS",
+    symbol="SPX",
+    legs=[
+        PnLOptionLeg(option_type="put", strike=350.0, expiration_timestamp=exp, quantity=-1, entry_price=4.50),
+        PnLOptionLeg(option_type="put", strike=340.0, expiration_timestamp=exp, quantity=1, entry_price=2.10),
+    ],
+)
+eur_cash = calculate_margin_requirement(
+    eur_spread,
+    market,
+    MarginOptions(account="cash", broad_based_index=True, exercise_style="european"),
+)
+print(f"European cash-settled spread (cash): permitted={eur_cash.permitted} net=\${eur_cash.net_requirement:.2f}")`,
+  },
 } as const;
 
 type ExampleKey = keyof typeof EXAMPLES;

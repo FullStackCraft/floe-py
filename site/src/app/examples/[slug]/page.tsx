@@ -1,4 +1,5 @@
 import { PnLExamples } from "@/components/PnLExamples";
+import { MetricsExamples } from "@/components/MetricsExamples";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getExampleBySlug, getAllExampleSlugs } from "@/lib/markdown";
@@ -47,6 +48,7 @@ export default async function ExamplePage({ params }: PageProps) {
               dangerouslySetInnerHTML={{ __html: highlightedHtml }} 
             />
             {slug === "profit-and-loss" && <PnLExamples />}
+            {slug === "trade-metrics-and-margin" && <MetricsExamples />}
           </article>
 
           {/* Sidebar TOC - hidden on mobile, sticky on desktop */}

@@ -386,3 +386,66 @@ Run `PYTHONPATH=src python benchmarks/pnl.py` for standard-library `perf_counter
 | 100 four-leg curves × 500 points, coupled IV | 244 ms | 509 KB |
 | 1 spot/time surface, 200 × 100 | 18.0 ms | 164 KB |
 | 10,000 prices: `black_scholes` / `calculate_greeks` | 16.6 ms / 28.7 ms | — |
+
+## Trade Metrics and Margin (`metrics`)
+
+`floe.metrics` adds textbook return and sizing primitives, lognormal finishing probabilities, position-level POP/EV/Kelly analytics, and strategy-based initial margin under Cboe Rule 10.3 and Regulation T. All functions are pure Python with zero external dependencies and are re-exported from the top-level `floe` package.
+
+| Entry point | Result |
+|---|---|
+| `reward_to_risk_ratio(profit, loss)` | Potential profit per unit of potential loss (`profit / loss`) |
+| `kelly_fraction(probability, payoff_ratio)` | Kelly criterion `p - (1 - p) / b` (`math.inf` payoff ratio returns `p`) |
+| `annualized_return(period_return, days, options=None)` | Simple (default) or compound annualization over `days` |
+| `probability_of_finishing_above(price, params)` | Lognormal `P(S_T > price)`, equal to `N(d2)` under risk-neutral drift |
+| `probability_of_finishing_below(price, params)` | Lognormal `P(S_T < price)`, equal to `N(-d2)` under risk-neutral drift |
+| `probability_of_finishing_between(lower, upper, params)` | Lognormal `P(lower < S_T < upper)` (`upper` may be `math.inf`) |
+| `calculate_position_metrics(position, market, options=None)` | POP, EV, conditional win/loss, Kelly, reward-to-risk, break-evens, profit regions, bounds, and Greeks |
+| `calculate_margin_requirement(position, market, options=None)` | Strategy-based initial requirement, short proceeds, applied proceeds, net cash/margin call, and rule components |
+
+### Position Metrics
+
+`calculate_position_metrics` evaluates a position at its earliest expiration (or returns `None` horizon fields and `method="analytic"` for stock-only positions). Same-expiration positions integrate analytically across piecewise-linear `expiration_payoff` pieces; multi-expiration positions value later legs with an American intrinsic floor and integrate `E[P&L+]` / `E[P&L-]` via composite Simpson's rule over standard normal `z ∈ [-8, 8]`.
+
+```python
+from floe import PositionMetricsOptions, calculate_position_metrics
+
+m = calculate_position_metrics(
+    position,
+    market,
+    PositionMetricsOptions(
+        spot=348.0,
+        volatility_shift=0.03,
+        drift=0.12,  # defaults to risk_free_rate - dividend_yield
+    ),
+)
+```
+
+### Strategy-Based Initial Margin (`Cboe Rule 10.3 / Reg T`)
+
+`calculate_margin_requirement` compares spread-paired treatment against leg-by-leg treatment and picks whichever yields the lower initial requirement:
+
+| Rule (`MarginRule`) | Formula |
+|---|---|
+| `longOption` | 100% of premium paid (`expiration <= 9 months`) |
+| `longOptionMarginable` | 75% of premium paid (`expiration > 9 UTC calendar months`, margin accounts only) |
+| `longStock` / `shortStock` | 50% of market value in margin accounts (100% long / not permitted short in cash accounts) |
+| `coveredCall` / `coveredPut` | Covered stock leg only (short call covered by long stock; short put covered by short stock) |
+| `uncoveredCall` / `uncoveredPut` | `max(20% * S - OTM, 10% * S or K) + premium` (15% base for broad-based index; scaled by `leverage_factor`) |
+| `uncoveredStraddle` | Greater uncovered side plus the other side's premium |
+| `cashSecuredPut` | `strike * units` in cash accounts; short proceeds are withheld from `proceeds_applied` |
+| `spread` | `min(uncovered_shorts, maximum_potential_loss)` in margin accounts; permitted in cash accounts only for single-expiry European options |
+
+```python
+from floe import MarginOptions, calculate_margin_requirement
+
+margin = calculate_margin_requirement(
+    position,
+    market,
+    MarginOptions(
+        account="margin",          # or "cash"
+        broad_based_index=False,
+        leverage_factor=1.0,
+        exercise_style="american", # or "european"
+    ),
+)
+```

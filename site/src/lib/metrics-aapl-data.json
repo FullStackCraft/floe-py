@@ -1,0 +1,1799 @@
+{
+  "symbol": "AAPL",
+  "spot": 354,
+  "asOfISO": "2026-11-30 21:00 UTC",
+  "riskFreeRate": 0.04,
+  "dividendYield": 0.004,
+  "riskNeutralDrift": 0.036,
+  "scenario": {
+    "spot": 348,
+    "drift": 0.12,
+    "volatilityShift": 0.03
+  },
+  "band7d": {
+    "lower": 343,
+    "upper": 365,
+    "volatility": 0.25,
+    "below": 0.1803,
+    "between": 0.6306,
+    "above": 0.1891
+  },
+  "strategies": [
+    {
+      "id": "CC",
+      "name": "Covered call",
+      "legs": [
+        {
+          "type": "stock",
+          "quantity": 100,
+          "entryPrice": 354
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": -1,
+          "strike": 360,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.246,
+          "entryPrice": 2.5068
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 35149.32,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": 850.6834784781717,
+        "maxLoss": 35149.316521521825,
+        "breakEvens": [
+          351.49
+        ],
+        "volatility": 0.246,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.5839,
+        "expectedValue": 24.26,
+        "averageProfit": 648.68,
+        "averageLoss": 851.91,
+        "rewardToRiskRatio": 0.0242,
+        "kellyFraction": 0.0374,
+        "simpleRomMargin": 2.5421,
+        "compoundRomMargin": 10.9655,
+        "simpleRomCash": 1.262,
+        "greeks": {
+          "delta": 67.585,
+          "gamma": -2.981,
+          "theta": 32.07,
+          "vega": -17.63,
+          "rho": -2.15
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.4129,
+        "expectedValue": -424.39,
+        "kellyFraction": -0.6876
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 17700,
+        "shortProceeds": 250.68,
+        "proceedsApplied": 250.68,
+        "netRequirement": 17449.32,
+        "components": [
+          {
+            "rule": "longStock",
+            "legs": [
+              0
+            ],
+            "amount": 17700
+          },
+          {
+            "rule": "coveredCall",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 35400,
+        "shortProceeds": 250.68,
+        "proceedsApplied": 250.68,
+        "netRequirement": 35149.32,
+        "components": [
+          {
+            "rule": "longStock",
+            "legs": [
+              0
+            ],
+            "amount": 35400
+          },
+          {
+            "rule": "coveredCall",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "CSP",
+      "name": "Cash-secured put",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": -1,
+          "strike": 350,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.255,
+          "entryPrice": 3.122
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": -312.2,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": 312.20217390916076,
+        "maxLoss": 34687.797826090835,
+        "breakEvens": [
+          346.88
+        ],
+        "volatility": 0.255,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.7182,
+        "expectedValue": -0.24,
+        "averageProfit": 292.71,
+        "averageLoss": 746.76,
+        "rewardToRiskRatio": 0.009,
+        "kellyFraction": -0.0008,
+        "simpleRomMargin": 2.437,
+        "compoundRomMargin": 9.8239,
+        "simpleRomCash": 0.4651,
+        "greeks": {
+          "delta": 35.977,
+          "gamma": -2.992,
+          "theta": 32.11,
+          "vega": -18.34,
+          "rho": 2.5
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.5479,
+        "expectedValue": -299.9,
+        "kellyFraction": -1.047
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 6992.2,
+        "shortProceeds": 312.2,
+        "proceedsApplied": 312.2,
+        "netRequirement": 6680,
+        "components": [
+          {
+            "rule": "uncoveredPut",
+            "legs": [
+              0
+            ],
+            "amount": 6992.2
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 35000,
+        "shortProceeds": 312.2,
+        "proceedsApplied": 0,
+        "netRequirement": 35000,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              0
+            ],
+            "amount": 35000
+          }
+        ]
+      }
+    },
+    {
+      "id": "LC",
+      "name": "Long call",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 355,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.25,
+          "entryPrice": 4.5258
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 452.58,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": "unlimited",
+        "maxLoss": 452.5794897291519,
+        "breakEvens": [
+          359.53
+        ],
+        "volatility": 0.25,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.3282,
+        "expectedValue": 0.35,
+        "averageProfit": 832.25,
+        "averageLoss": 406.16,
+        "rewardToRiskRatio": null,
+        "kellyFraction": 0.0004,
+        "simpleRomMargin": null,
+        "compoundRomMargin": null,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": 48.233,
+          "gamma": 3.252,
+          "theta": -36.52,
+          "vega": 19.54,
+          "rho": 3.19
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.2118,
+        "expectedValue": -162.95,
+        "kellyFraction": -0.2022
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 452.58,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 452.58,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.58
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 452.58,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 452.58,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.58
+          }
+        ]
+      }
+    },
+    {
+      "id": "LP",
+      "name": "Long put",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": 1,
+          "strike": 355,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.25,
+          "entryPrice": 5.2807
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 528.07,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": 34971.92743188631,
+        "maxLoss": 528.0725681136914,
+        "breakEvens": [
+          349.72
+        ],
+        "volatility": 0.25,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.3617,
+        "expectedValue": 0.41,
+        "averageProfit": 810.17,
+        "averageLoss": 458.37,
+        "rewardToRiskRatio": 66.2256,
+        "kellyFraction": 0.0005,
+        "simpleRomMargin": 3453.1925,
+        "compoundRomMargin": 1.962832095794808e+95,
+        "simpleRomCash": 3453.1925,
+        "greeks": {
+          "delta": -51.76,
+          "gamma": 3.252,
+          "theta": -33.02,
+          "vega": 19.54,
+          "rho": -3.62
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.5347,
+        "expectedValue": 381.37,
+        "kellyFraction": 0.3472
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 528.07,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 528.07,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 528.07
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 528.07,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 528.07,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 528.07
+          }
+        ]
+      }
+    },
+    {
+      "id": "CDS",
+      "name": "Call debit spread",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 350,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.255,
+          "entryPrice": 7.3633
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": -1,
+          "strike": 360,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.246,
+          "entryPrice": 2.5068
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 485.64,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": 514.3577975154642,
+        "maxLoss": 485.6422024845358,
+        "breakEvens": [
+          354.86
+        ],
+        "volatility": 0.2505,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.4733,
+        "expectedValue": -15.83,
+        "averageProfit": 426.49,
+        "averageLoss": 413.23,
+        "rewardToRiskRatio": 1.0591,
+        "kellyFraction": -0.0371,
+        "simpleRomMargin": 55.226,
+        "compoundRomMargin": 22717372385022816,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": 31.6,
+          "gamma": 0.011,
+          "theta": -3.48,
+          "vega": 0.71,
+          "rho": 2.05
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.3219,
+        "expectedValue": -163.56,
+        "kellyFraction": -0.3942
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 736.33,
+        "shortProceeds": 250.68,
+        "proceedsApplied": 250.68,
+        "netRequirement": 485.64,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 736.33
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 250.68,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "CCS",
+      "name": "Call credit spread",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": -1,
+          "strike": 350,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.255,
+          "entryPrice": 7.3633
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 360,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.246,
+          "entryPrice": 2.5068
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": -485.64,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": 485.6422024845358,
+        "maxLoss": 514.3577975154642,
+        "breakEvens": [
+          354.86
+        ],
+        "volatility": 0.2505,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.5267,
+        "expectedValue": 15.83,
+        "averageProfit": 413.23,
+        "averageLoss": 426.49,
+        "rewardToRiskRatio": 0.9442,
+        "kellyFraction": 0.0383,
+        "simpleRomMargin": 49.2318,
+        "compoundRomMargin": 1136189455157122,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": -31.6,
+          "gamma": -0.011,
+          "theta": 3.48,
+          "vega": -0.71,
+          "rho": -2.05
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.6781,
+        "expectedValue": 163.56,
+        "kellyFraction": 0.3733
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 1250.68,
+        "shortProceeds": 736.33,
+        "proceedsApplied": 736.33,
+        "netRequirement": 514.36,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 1000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 250.68
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 736.33,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "PDS",
+      "name": "Put debit spread",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": 1,
+          "strike": 360,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.246,
+          "entryPrice": 8.2579
+        },
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": -1,
+          "strike": 350,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.255,
+          "entryPrice": 3.122
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 513.59,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": 486.4090316083675,
+        "maxLoss": 513.5909683916352,
+        "breakEvens": [
+          354.86
+        ],
+        "volatility": 0.2505,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.527,
+        "expectedValue": 16.6,
+        "averageProfit": 413.8,
+        "averageLoss": 425.95,
+        "rewardToRiskRatio": 0.9471,
+        "kellyFraction": 0.0401,
+        "simpleRomMargin": 49.3832,
+        "compoundRomMargin": 1228108452357088.8,
+        "simpleRomCash": 0.7079,
+        "greeks": {
+          "delta": -31.6,
+          "gamma": -0.011,
+          "theta": 3.59,
+          "vega": -0.71,
+          "rho": -2.24
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.6783,
+        "expectedValue": 164.33,
+        "kellyFraction": 0.3745
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 825.79,
+        "shortProceeds": 312.2,
+        "proceedsApplied": 312.2,
+        "netRequirement": 513.59,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 825.79
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 35825.79,
+        "shortProceeds": 312.2,
+        "proceedsApplied": 0,
+        "netRequirement": 35825.79,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              1
+            ],
+            "amount": 35000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 825.79
+          }
+        ]
+      }
+    },
+    {
+      "id": "PCS",
+      "name": "Put credit spread",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": -1,
+          "strike": 360,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.246,
+          "entryPrice": 8.2579
+        },
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": 1,
+          "strike": 350,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.255,
+          "entryPrice": 3.122
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": -513.59,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": 513.5909683916352,
+        "maxLoss": 486.4090316083675,
+        "breakEvens": [
+          354.86
+        ],
+        "volatility": 0.2505,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.473,
+        "expectedValue": -16.6,
+        "averageProfit": 425.95,
+        "averageLoss": 413.8,
+        "rewardToRiskRatio": 1.0559,
+        "kellyFraction": -0.039,
+        "simpleRomMargin": 55.0568,
+        "compoundRomMargin": 20923256435755828,
+        "simpleRomCash": 0.7375,
+        "greeks": {
+          "delta": 31.6,
+          "gamma": 0.011,
+          "theta": -3.59,
+          "vega": 0.71,
+          "rho": 2.24
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.3217,
+        "expectedValue": -164.33,
+        "kellyFraction": -0.3965
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 1312.2,
+        "shortProceeds": 825.79,
+        "proceedsApplied": 825.79,
+        "netRequirement": 486.41,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 1000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 312.2
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 36312.2,
+        "shortProceeds": 825.79,
+        "proceedsApplied": 0,
+        "netRequirement": 36312.2,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              0
+            ],
+            "amount": 36000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 312.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "LSTRAD",
+      "name": "Long straddle",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 355,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.25,
+          "entryPrice": 4.5258
+        },
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": 1,
+          "strike": 355,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.25,
+          "entryPrice": 5.2807
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 980.65,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": "unlimited",
+        "maxLoss": 980.6520578428433,
+        "breakEvens": [
+          345.19,
+          364.81
+        ],
+        "volatility": 0.25,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.4259,
+        "expectedValue": 0.75,
+        "averageProfit": 696.56,
+        "averageLoss": 515.39,
+        "rewardToRiskRatio": null,
+        "kellyFraction": 0.0011,
+        "simpleRomMargin": null,
+        "compoundRomMargin": null,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": -3.527,
+          "gamma": 6.504,
+          "theta": -69.54,
+          "vega": 39.07,
+          "rho": -0.43
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.5215,
+        "expectedValue": 218.42,
+        "kellyFraction": 0.2475
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 980.65,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 980.65,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.58
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 528.07
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 980.65,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 980.65,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.58
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 528.07
+          }
+        ]
+      }
+    },
+    {
+      "id": "LSTRANGLE",
+      "name": "Long strangle",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": 1,
+          "strike": 345,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.26,
+          "entryPrice": 1.6946
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 365,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.243,
+          "entryPrice": 1.2393
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 293.39,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": "unlimited",
+        "maxLoss": 293.3905646427988,
+        "breakEvens": [
+          342.07,
+          367.93
+        ],
+        "volatility": 0.2515,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.2962,
+        "expectedValue": -0.67,
+        "averageProfit": 636.07,
+        "averageLoss": 268.6,
+        "rewardToRiskRatio": null,
+        "kellyFraction": -0.0011,
+        "simpleRomMargin": null,
+        "compoundRomMargin": null,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": -3.43,
+          "gamma": 4.648,
+          "theta": -50.42,
+          "vega": 28.11,
+          "rho": -0.29
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.3977,
+        "expectedValue": 161.06,
+        "kellyFraction": 0.1996
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 293.39,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 293.39,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 169.46
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 123.93
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 293.39,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 293.39,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 169.46
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 123.93
+          }
+        ]
+      }
+    },
+    {
+      "id": "LCCS",
+      "name": "Long call calendar",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": -1,
+          "strike": 355,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.25,
+          "entryPrice": 4.5258
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 355,
+          "days": 30,
+          "expirationDate": "2026-12-30",
+          "impliedVolatility": 0.27,
+          "entryPrice": 10.9492
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 642.34,
+        "daysToExpiration": 7,
+        "method": "numerical",
+        "maxProfit": 356.78408631882803,
+        "maxLoss": 642.3358760145929,
+        "breakEvens": [
+          347.29,
+          363.88
+        ],
+        "volatility": 0.25,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.4967,
+        "expectedValue": -17.85,
+        "averageProfit": 175.85,
+        "averageLoss": 209.01,
+        "rewardToRiskRatio": 0.5554,
+        "kellyFraction": -0.1015,
+        "simpleRomMargin": 28.9626,
+        "compoundRomMargin": 10090012248.5637,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": 3.365,
+          "gamma": -1.798,
+          "theta": 16.64,
+          "vega": 20.91,
+          "rho": 10.93
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.5203,
+        "expectedValue": 4.96,
+        "kellyFraction": 0.0218
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 1094.92,
+        "shortProceeds": 452.58,
+        "proceedsApplied": 452.58,
+        "netRequirement": 642.34,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 1094.92
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 452.58,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "LPCS",
+      "name": "Long put calendar",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": -1,
+          "strike": 355,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.25,
+          "entryPrice": 5.2807
+        },
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": 1,
+          "strike": 355,
+          "days": 30,
+          "expirationDate": "2026-12-30",
+          "impliedVolatility": 0.27,
+          "entryPrice": 10.9003
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 561.96,
+        "daysToExpiration": 7,
+        "method": "numerical",
+        "maxProfit": 356.74144394544953,
+        "maxLoss": 561.958557885021,
+        "breakEvens": [
+          347.29,
+          363.88
+        ],
+        "volatility": 0.25,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.4967,
+        "expectedValue": -17.85,
+        "averageProfit": 175.83,
+        "averageLoss": 208.95,
+        "rewardToRiskRatio": 0.6348,
+        "kellyFraction": -0.1015,
+        "simpleRomMargin": 33.1012,
+        "compoundRomMargin": 135177958661.4153,
+        "simpleRomCash": 0.5084,
+        "greeks": {
+          "delta": 3.391,
+          "gamma": -1.798,
+          "theta": 16.63,
+          "vega": 20.91,
+          "rho": -11.35
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.5201,
+        "expectedValue": 4.95,
+        "kellyFraction": 0.0218
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 1090.03,
+        "shortProceeds": 528.07,
+        "proceedsApplied": 528.07,
+        "netRequirement": 561.96,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 1090.03
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 36590.03,
+        "shortProceeds": 528.07,
+        "proceedsApplied": 0,
+        "netRequirement": 36590.03,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              0
+            ],
+            "amount": 35500
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              1
+            ],
+            "amount": 1090.03
+          }
+        ]
+      }
+    },
+    {
+      "id": "SCCS",
+      "name": "Short call calendar",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 355,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.25,
+          "entryPrice": 4.5258
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": -1,
+          "strike": 355,
+          "days": 30,
+          "expirationDate": "2026-12-30",
+          "impliedVolatility": 0.27,
+          "entryPrice": 10.9492
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": -642.34,
+        "daysToExpiration": 7,
+        "method": "numerical",
+        "maxProfit": 642.3358760145929,
+        "maxLoss": 356.78408631882803,
+        "breakEvens": [
+          347.29,
+          363.88
+        ],
+        "volatility": 0.25,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.5033,
+        "expectedValue": 17.85,
+        "averageProfit": 209.01,
+        "averageLoss": 175.85,
+        "rewardToRiskRatio": 1.8003,
+        "kellyFraction": 0.0854,
+        "simpleRomMargin": 4.5063,
+        "compoundRomMargin": 74.346,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": -3.365,
+          "gamma": 1.798,
+          "theta": -16.64,
+          "vega": -20.91,
+          "rho": -10.93
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.4797,
+        "expectedValue": -4.96,
+        "kellyFraction": -0.021
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 8527.49,
+        "shortProceeds": 1094.92,
+        "proceedsApplied": 1094.92,
+        "netRequirement": 7432.58,
+        "components": [
+          {
+            "rule": "uncoveredCall",
+            "legs": [
+              1
+            ],
+            "amount": 8074.92
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 452.58
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 1094.92,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "SPCS",
+      "name": "Short put calendar",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": 1,
+          "strike": 355,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.25,
+          "entryPrice": 5.2807
+        },
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": -1,
+          "strike": 355,
+          "days": 30,
+          "expirationDate": "2026-12-30",
+          "impliedVolatility": 0.27,
+          "entryPrice": 10.9003
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": -561.96,
+        "daysToExpiration": 7,
+        "method": "numerical",
+        "maxProfit": 561.958557885021,
+        "maxLoss": 356.74144394544953,
+        "breakEvens": [
+          347.29,
+          363.88
+        ],
+        "volatility": 0.25,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.5033,
+        "expectedValue": 17.85,
+        "averageProfit": 208.95,
+        "averageLoss": 175.83,
+        "rewardToRiskRatio": 1.5753,
+        "kellyFraction": 0.0854,
+        "simpleRomMargin": 3.8515,
+        "compoundRomMargin": 40.0935,
+        "simpleRomCash": 0.8133,
+        "greeks": {
+          "delta": -3.391,
+          "gamma": 1.798,
+          "theta": -16.63,
+          "vega": -20.91,
+          "rho": 11.35
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.4799,
+        "expectedValue": -4.95,
+        "kellyFraction": -0.021
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 8698.1,
+        "shortProceeds": 1090.03,
+        "proceedsApplied": 1090.03,
+        "netRequirement": 7608.07,
+        "components": [
+          {
+            "rule": "uncoveredPut",
+            "legs": [
+              1
+            ],
+            "amount": 8170.03
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 528.07
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 36028.07,
+        "shortProceeds": 1090.03,
+        "proceedsApplied": 0,
+        "netRequirement": 36028.07,
+        "components": [
+          {
+            "rule": "cashSecuredPut",
+            "legs": [
+              1
+            ],
+            "amount": 35500
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 528.07
+          }
+        ]
+      }
+    },
+    {
+      "id": "LEAPS",
+      "name": "Call LEAPS",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 335,
+          "days": 540,
+          "expirationDate": "2028-05-23",
+          "impliedVolatility": 0.288,
+          "entryPrice": 66.6766
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 6667.66,
+        "daysToExpiration": 540,
+        "method": "analytic",
+        "maxProfit": "unlimited",
+        "maxLoss": 6667.662485598657,
+        "breakEvens": [
+          401.68
+        ],
+        "volatility": 0.288,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.3506,
+        "expectedValue": 406.49,
+        "averageProfit": 11661.5,
+        "averageLoss": 5668.92,
+        "rewardToRiskRatio": null,
+        "kellyFraction": 0.0349,
+        "simpleRomMargin": null,
+        "compoundRomMargin": null,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": 68.2,
+          "gamma": 0.284,
+          "theta": -5.7,
+          "vega": 151.84,
+          "rho": 258.54
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.4581,
+        "expectedValue": 3974.67,
+        "kellyFraction": 0.2606
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 5000.75,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 5000.75,
+        "components": [
+          {
+            "rule": "longOptionMarginable",
+            "legs": [
+              0
+            ],
+            "amount": 5000.75
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 6667.66,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 6667.66,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 6667.66
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLEAPS",
+      "name": "Put LEAPS",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": 1,
+          "strike": 375,
+          "days": 540,
+          "expirationDate": "2028-05-23",
+          "impliedVolatility": 0.274,
+          "entryPrice": 47.4498
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 4744.98,
+        "daysToExpiration": 540,
+        "method": "analytic",
+        "maxProfit": 32755.024997401433,
+        "maxLoss": 4744.975002598568,
+        "breakEvens": [
+          327.55
+        ],
+        "volatility": 0.274,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.4105,
+        "expectedValue": 289.27,
+        "averageProfit": 6569.02,
+        "averageLoss": 4084.2,
+        "rewardToRiskRatio": 6.9031,
+        "kellyFraction": 0.044,
+        "simpleRomMargin": 6.2213,
+        "compoundRomMargin": 3.8068,
+        "simpleRomCash": 4.666,
+        "greeks": {
+          "delta": -43.64,
+          "gamma": 0.332,
+          "theta": -2.24,
+          "vega": 168.76,
+          "rho": -298.75
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.3231,
+        "expectedValue": -757.1,
+        "kellyFraction": -0.1153
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 3558.73,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 3558.73,
+        "components": [
+          {
+            "rule": "longOptionMarginable",
+            "legs": [
+              0
+            ],
+            "amount": 3558.73
+          }
+        ]
+      },
+      "cash": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 4744.98,
+        "shortProceeds": 0,
+        "proceedsApplied": 0,
+        "netRequirement": 4744.98,
+        "components": [
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 4744.98
+          }
+        ]
+      }
+    },
+    {
+      "id": "IC",
+      "name": "Iron condor",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": 1,
+          "strike": 335,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.272,
+          "entryPrice": 0.395
+        },
+        {
+          "type": "option",
+          "optionType": "put",
+          "quantity": -1,
+          "strike": 345,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.26,
+          "entryPrice": 1.6946
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": -1,
+          "strike": 365,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.243,
+          "entryPrice": 1.2393
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 375,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.238,
+          "entryPrice": 0.2052
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": -233.37,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": 233.36874496982887,
+        "maxLoss": 766.6312550301712,
+        "breakEvens": [
+          342.67,
+          367.33
+        ],
+        "volatility": 0.2533,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.6774,
+        "expectedValue": -7.64,
+        "averageProfit": 216.59,
+        "averageLoss": 478.53,
+        "rewardToRiskRatio": 0.3044,
+        "kellyFraction": -0.0353,
+        "simpleRomMargin": 15.8727,
+        "compoundRomMargin": 1042288.9234,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": 1.125,
+          "gamma": -2.888,
+          "theta": 30.51,
+          "vega": -17.25,
+          "rho": 0.12
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.5772,
+        "expectedValue": -102.44,
+        "kellyFraction": -0.4773
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 1060.02,
+        "shortProceeds": 293.39,
+        "proceedsApplied": 293.39,
+        "netRequirement": 766.63,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "amount": 1000
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 39.5
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              3
+            ],
+            "amount": 20.52
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 293.39,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    },
+    {
+      "id": "BF",
+      "name": "Call butterfly",
+      "legs": [
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 345,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.26,
+          "entryPrice": 10.932
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": -2,
+          "strike": 355,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.25,
+          "entryPrice": 4.5258
+        },
+        {
+          "type": "option",
+          "optionType": "call",
+          "quantity": 1,
+          "strike": 365,
+          "days": 7,
+          "expirationDate": "2026-12-07",
+          "impliedVolatility": 0.243,
+          "entryPrice": 1.2393
+        }
+      ],
+      "metrics": {
+        "totalEntryCost": 311.97,
+        "daysToExpiration": 7,
+        "method": "analytic",
+        "maxProfit": 688.0283223238778,
+        "maxLoss": 311.9716776761223,
+        "breakEvens": [
+          348.12,
+          361.88
+        ],
+        "volatility": 0.251,
+        "drift": 0.036,
+        "probabilityOfProfit": 0.4219,
+        "expectedValue": -5.97,
+        "averageProfit": 352.7,
+        "averageLoss": 267.72,
+        "rewardToRiskRatio": 2.2054,
+        "kellyFraction": -0.0169,
+        "simpleRomMargin": 114.9969,
+        "compoundRomMargin": 2.3893540304788512e+26,
+        "simpleRomCash": null,
+        "greeks": {
+          "delta": 0.097,
+          "gamma": -1.856,
+          "theta": 19.23,
+          "vega": -10.97,
+          "rho": -0.05
+        }
+      },
+      "stressed": {
+        "probabilityOfProfit": 0.3451,
+        "expectedValue": -61.52,
+        "kellyFraction": -0.1762
+      },
+      "margin": {
+        "permitted": true,
+        "reason": null,
+        "initialRequirement": 1217.13,
+        "shortProceeds": 905.16,
+        "proceedsApplied": 905.16,
+        "netRequirement": 311.97,
+        "components": [
+          {
+            "rule": "spread",
+            "legs": [
+              0,
+              1,
+              2
+            ],
+            "amount": 0
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              0
+            ],
+            "amount": 1093.2
+          },
+          {
+            "rule": "longOption",
+            "legs": [
+              2
+            ],
+            "amount": 123.93
+          }
+        ]
+      },
+      "cash": {
+        "permitted": false,
+        "reason": "Uncovered calls are not permitted in a cash account",
+        "initialRequirement": null,
+        "shortProceeds": 905.16,
+        "proceedsApplied": 0,
+        "netRequirement": null,
+        "components": []
+      }
+    }
+  ]
+}

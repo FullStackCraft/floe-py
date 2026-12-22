@@ -232,6 +232,29 @@ from floe.pnl import (
     prepare_pnl_position,
 )
 
+# Trade metrics and strategy-based margin
+from floe.metrics import (
+    AnnualizedReturnOptions,
+    CompoundingMode,
+    ExerciseStyle,
+    LognormalPriceParams,
+    MarginAccount,
+    MarginComponent,
+    MarginOptions,
+    MarginRequirement,
+    MarginRule,
+    PositionMetrics,
+    PositionMetricsOptions,
+    annualized_return,
+    calculate_margin_requirement,
+    calculate_position_metrics,
+    kelly_fraction,
+    probability_of_finishing_above,
+    probability_of_finishing_below,
+    probability_of_finishing_between,
+    reward_to_risk_ratio,
+)
+
 __all__ = [
     # Types & constants
     "DAYS_PER_YEAR",
@@ -426,4 +449,24 @@ __all__ = [
     "calculate_pnl_curves",
     "calculate_pnl_surface",
     "prepare_pnl_position",
+    # Trade metrics and margin
+    "AnnualizedReturnOptions",
+    "CompoundingMode",
+    "ExerciseStyle",
+    "LognormalPriceParams",
+    "MarginAccount",
+    "MarginComponent",
+    "MarginOptions",
+    "MarginRequirement",
+    "MarginRule",
+    "PositionMetrics",
+    "PositionMetricsOptions",
+    "annualized_return",
+    "calculate_margin_requirement",
+    "calculate_position_metrics",
+    "kelly_fraction",
+    "probability_of_finishing_above",
+    "probability_of_finishing_below",
+    "probability_of_finishing_between",
+    "reward_to_risk_ratio",
 ]

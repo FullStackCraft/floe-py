@@ -22,8 +22,8 @@ export default function Home() {
           </h1>
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
             Zero-dependency Python package for options flow: Black-Scholes pricing, Greeks, IV surfaces, dealer
-            exposures, implied PDFs, hedge-flow analysis, IV vs RV monitoring, and multi-leg P&amp;L scenarios. Built for
-            analytics pipelines, APIs, and production quant infrastructure.
+            exposures, implied PDFs, hedge-flow analysis, IV vs RV monitoring, multi-leg P&amp;L scenarios, trade metrics,
+            and Reg T margin. Built for analytics pipelines, APIs, and production quant infrastructure.
           </p>
           <div className="mt-6">
             <a
@@ -54,8 +54,8 @@ export default function Home() {
           >
             <h2 className="font-mono text-2xl font-semibold mb-3 group-hover:underline">Examples</h2>
             <p className="text-gray-600">
-              Practical Python examples for pricing, Greeks, IV analytics, dealer exposure mapping, implied
-              distributions, and options strategy P&amp;L.
+              Practical Python examples for pricing, Greeks, IV analytics, dealer exposure mapping, strategy P&amp;L,
+              trade metrics, and margin requirements.
             </p>
           </Link>
 

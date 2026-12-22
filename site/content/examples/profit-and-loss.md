@@ -120,3 +120,5 @@ print(
     f"{len(batch.grids)} shared grid"
 )
 ```
+
+To score those same 18 AAPL strategies by probability of profit, expected value, Kelly fraction, annualized return on margin, and Cboe Rule 10.3 / Regulation T margin requirements, see [Trade Metrics & Margin](/examples/trade-metrics-and-margin).

@@ -25,6 +25,7 @@ The same library that is used in [Full Stack Craft's](https://fullstackcraft.com
 
 - **Black-Scholes Pricing** - Fast, full-precision options pricing
 - **Profit and Loss** - Price stock and multi-leg option strategies across spot, time, and volatility. Calculate exact expiration bounds, break-evens, zero-copy `array('d')` screener batches, and 2D scenario surfaces. [Examples and strategy diagrams](https://fullstackcraft.github.io/floe-py/examples/profit-and-loss) · [API reference](https://fullstackcraft.github.io/floe-py/documentation/api-reference#profit-and-loss-pnl)
+- **Trade Metrics and Margin** - Lognormal finishing probabilities, probability of profit, expected value, Kelly criterion, annualized return, and strategy-based Regulation T / Cboe Rule 10.3 initial margin requirements. [Examples and 18-strategy AAPL table](https://fullstackcraft.github.io/floe-py/examples/trade-metrics-and-margin) · [API reference](https://fullstackcraft.github.io/floe-py/documentation/api-reference#trade-metrics-and-margin-metrics)
 - **Greeks Calculations** - Delta, gamma, theta, vega, rho, charm, vanna, volga, speed, zomma, color, ultima
 - **Dealer Exposure Metrics** - GEX, VEX, and CEX exposures in three modes
 - **Implied Volatility & Surfaces** - Calculate IV from market prices and build volatility surfaces
