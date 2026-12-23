@@ -449,3 +449,47 @@ margin = calculate_margin_requirement(
     ),
 )
 ```
+
+## Price Curves (`price`)
+
+`calculate_price_curve(market, options)` models the terminal underlying price distribution at one future instant (`evaluation_timestamp > as_of_timestamp`, epoch milliseconds on a 365-day year). The CDF gives the probability of finishing at or below a price (not the probability of touching).
+
+```python
+from floe import PriceCurveOptions, PriceModel, PriceRange, calculate_price_curve
+
+eval_ts = market.as_of_timestamp + 30 * 86_400_000
+grid = PriceRange(min=150.0, max=250.0, points=500)
+
+lognormal_curve = calculate_price_curve(
+    market,
+    PriceCurveOptions(evaluation_timestamp=eval_ts, volatility=0.25, price_range=grid),
+)
+gaussian_curve = calculate_price_curve(
+    market,
+    PriceCurveOptions(
+        evaluation_timestamp=eval_ts,
+        volatility=0.25,
+        model=PriceModel(kind="gaussian", drift=0.02),
+        price_range=grid,
+    ),
+)
+# call_options contains normalized European calls expiring at eval_ts.
+implied_curve = calculate_price_curve(
+    market,
+    PriceCurveOptions(
+        evaluation_timestamp=eval_ts,
+        model=PriceModel(kind="implied", call_options=call_options),
+        price_range=grid,
+    ),
+)
+```
+
+### Model Inputs
+
+- **Lognormal** (`kind="lognormal"`, default): Geometric Brownian motion with default `drift=0.0` (set `drift=market.risk_free_rate - market.dividend_yield` for risk-neutral carry).
+- **Gaussian** (`kind="gaussian"`): Arithmetic Brownian motion with annual absolute standard deviation `spot * volatility`. Negative outcomes remain in the distribution even when sampled grids start at zero.
+- **Implied** (`kind="implied"`): Continuous piecewise-linear Breeden-Litzenberger estimator using midpoints of at least three distinct-strike European calls for one underlying and expiration (`bid >= 0`, `ask >= max(bid, MIN_POSITIVE_FLOAT)`). Clips negative curvature, normalizes total mass, and reports `diagnostics` (`raw_mass`, `clipped_strikes`, `min_strike`, `max_strike`). No `volatility` input is required.
+
+### Grid and Results
+
+Provide `price_range` or strictly increasing nonnegative `spots` (or omit both for 500 points spanning the central `3σ` interval clipped at zero, or `[min_strike, max_strike]` for implied curves). Each `PricePoint` contains `spot`, `density` per price unit, and `cdf`. Results include `mean`, `median`, `standard_deviation`, `covered_probability`, and equal-tail `expected_moves` (`one_sigma` ≈ 68.27%, `two_sigma` ≈ 95.45%, `three_sigma` ≈ 99.73%).

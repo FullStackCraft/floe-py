@@ -48,6 +48,7 @@ print(greeks.delta, greeks.gamma, greeks.theta)
 8. `occ`, `adapters`, and `apiclient` for symbol utilities, broker normalization, and dataset APIs.
 9. `pnl` for stock and multi-leg option profit and loss curves, exact expiration bounds, break-evens, zero-copy batches, and 2D surfaces.
 10. `metrics` for lognormal finishing probabilities, POP, EV, Kelly sizing, annualized returns, and Reg T / Cboe Rule 10.3 margin requirements.
+11. `price` for lognormal, Gaussian, and Breeden-Litzenberger option-implied terminal price curves and expected-move intervals.
 
 ## Notes
 
@@ -100,3 +101,23 @@ print(curve.expiration_statistics.max_loss)  # PnLBound(kind='finite', amount=30
 ```
 
 Explore all 18 AAPL strategies, volatility models, and static diagrams in [Profit & Loss Analysis](/examples/profit-and-loss), or inspect probabilities, Kelly sizing, and Reg T / cash margin across those same strategies in [Trade Metrics & Margin](/examples/trade-metrics-and-margin).
+
+## Overlay a Terminal Price Curve
+
+Reuse the payoff's `spots` coordinates so every density point aligns with strikes and curve samples:
+
+```python
+from floe import PriceCurveOptions, PriceMarketContext, calculate_price_curve
+
+pc = calculate_price_curve(
+    PriceMarketContext(spot=354.0, as_of_timestamp=now, risk_free_rate=0.04),
+    PriceCurveOptions(
+        evaluation_timestamp=expiration_timestamp,
+        volatility=0.25,
+        spots=[p.spot for p in curve.points],
+    ),
+)
+print(pc.expected_moves.one_sigma, pc.covered_probability)
+```
+
+Compare lognormal, Gaussian, and option-implied curves overlaid on expiration P&L in [Price Curves](/examples/price-curves).

@@ -444,6 +444,71 @@ eur_cash = calculate_margin_requirement(
 )
 print(f"European cash-settled spread (cash): permitted={eur_cash.permitted} net=\${eur_cash.net_requirement:.2f}")`,
   },
+  "price-curves": {
+    title: "Price Curves",
+    description: "Compare lognormal, Gaussian, and Breeden-Litzenberger option-implied terminal densities overlaid on P&L coordinates.",
+    code: `import datetime as dt
+from floe import (
+    BlackScholesParams,
+    NormalizedOption,
+    PnLCurveOptions,
+    PnLOptionLeg,
+    PnLPosition,
+    PriceCurveOptions,
+    PriceMarketContext,
+    PriceModel,
+    PriceRange,
+    black_scholes,
+    calculate_pnl_curve,
+    calculate_price_curve,
+)
+
+now = int(dt.datetime(2026, 1, 5, 0, 0, tzinfo=dt.timezone.utc).timestamp() * 1000)
+eval_ts = now + 30 * 86_400_000
+market = PriceMarketContext(spot=200.0, as_of_timestamp=now, risk_free_rate=0.04, dividend_yield=0.004)
+
+# Reuse exact P&L coordinates for an aligned overlay.
+pnl_curve = calculate_pnl_curve(
+    PnLPosition(
+        id="LC",
+        legs=[PnLOptionLeg(option_type="call", strike=200.0, expiration_timestamp=eval_ts, quantity=1, entry_price=6.0)],
+    ),
+    market,
+    PnLCurveOptions(evaluation_timestamp=eval_ts, price_range=PriceRange(min=150.0, max=250.0, points=50)),
+)
+spots = [p.spot for p in pnl_curve.points]
+
+vol = 0.25
+ln = calculate_price_curve(market, PriceCurveOptions(evaluation_timestamp=eval_ts, volatility=vol, spots=spots))
+gs = calculate_price_curve(
+    market,
+    PriceCurveOptions(evaluation_timestamp=eval_ts, volatility=vol, model=PriceModel(kind="gaussian"), spots=spots),
+)
+
+calls = []
+for k in range(150, 255, 5):
+    mid = black_scholes(
+        BlackScholesParams(
+            spot=200.0, strike=float(k), time_to_expiry=30.0 / 365.0,
+            volatility=vol, risk_free_rate=0.04, dividend_yield=0.004, option_type="call",
+        )
+    )
+    calls.append(
+        NormalizedOption(
+            strike=float(k), option_type="call", underlying="AAPL",
+            expiration_timestamp=eval_ts, bid=mid, ask=mid, mark=mid,
+        )
+    )
+
+imp = calculate_price_curve(
+    market,
+    PriceCurveOptions(evaluation_timestamp=eval_ts, model=PriceModel(kind="implied", call_options=calls), spots=spots),
+)
+
+print(f"Lognormal 1s: [{ln.expected_moves.one_sigma.lower:.2f}, {ln.expected_moves.one_sigma.upper:.2f}] covered={ln.covered_probability*100:.2f}%")
+print(f"Gaussian  1s: [{gs.expected_moves.one_sigma.lower:.2f}, {gs.expected_moves.one_sigma.upper:.2f}] SD={gs.standard_deviation:.2f}")
+print(f"Implied   1s: [{imp.expected_moves.one_sigma.lower:.2f}, {imp.expected_moves.one_sigma.upper:.2f}] raw_mass={imp.diagnostics.raw_mass:.4f} clipped={imp.diagnostics.clipped_strikes}")`,
+  },
 } as const;
 
 type ExampleKey = keyof typeof EXAMPLES;

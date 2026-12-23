@@ -1,0 +1,1001 @@
+{
+  "version": 1,
+  "generator": "@fullstackcraftllc/floe@0.0.24",
+  "tolerances": {
+    "density": 1e-8,
+    "cdf": 1e-7,
+    "moment": 0.000001,
+    "quantile": 0.000001
+  },
+  "cases": [
+    {
+      "name": "lognormal_1y_default_drift",
+      "market": {
+        "spot": 100,
+        "asOfTimestamp": 0,
+        "riskFreeRate": 0.04,
+        "dividendYield": 0
+      },
+      "options": {
+        "evaluationTimestamp": 31536000000,
+        "volatility": 0.2,
+        "spots": [
+          0,
+          75,
+          98,
+          100,
+          125,
+          160
+        ]
+      },
+      "expected": {
+        "model": "lognormal",
+        "volatility": 0.2,
+        "drift": 0,
+        "currentSpot": 100,
+        "asOfTimestamp": 0,
+        "evaluationTimestamp": 31536000000,
+        "mean": 100,
+        "median": 98.01986733067552,
+        "standardDeviation": 20.201676710706028,
+        "expectedMoves": {
+          "oneSigma": {
+            "lower": 80.25187979624785,
+            "upper": 119.72173631218101,
+            "probability": 0.682689492137086
+          },
+          "twoSigma": {
+            "lower": 65.70468198150567,
+            "upper": 146.22845894342245,
+            "probability": 0.9544997361036416
+          },
+          "threeSigma": {
+            "lower": 53.79444375946745,
+            "upper": 178.60384307500735,
+            "probability": 0.9973002039367398
+          }
+        },
+        "points": [
+          {
+            "spot": 0,
+            "density": 0,
+            "cdf": 0
+          },
+          {
+            "spot": 75,
+            "density": 0.010860098623023277,
+            "cdf": 0.09038135141645035
+          },
+          {
+            "spot": 98,
+            "density": 0.0203541875251774,
+            "cdf": 0.4995956574717008
+          },
+          {
+            "spot": 100,
+            "density": 0.01984762737385059,
+            "cdf": 0.539827837277029
+          },
+          {
+            "spot": 125,
+            "density": 0.007621369584815819,
+            "cdf": 0.8879537711836148
+          },
+          {
+            "spot": 160,
+            "density": 0.0006198897648084159,
+            "cdf": 0.992857549229896
+          }
+        ],
+        "priceRange": {
+          "min": 0,
+          "max": 160,
+          "points": 6
+        },
+        "coveredProbability": 0.992857549229896
+      }
+    },
+    {
+      "name": "lognormal_30d_with_drift",
+      "market": {
+        "spot": 354,
+        "asOfTimestamp": 0,
+        "riskFreeRate": 0.04,
+        "dividendYield": 0.004
+      },
+      "options": {
+        "evaluationTimestamp": 2592000000,
+        "volatility": 0.25,
+        "model": {
+          "kind": "lognormal",
+          "drift": 0.036
+        },
+        "priceRange": {
+          "min": 280,
+          "max": 430,
+          "points": 11
+        }
+      },
+      "expected": {
+        "model": "lognormal",
+        "volatility": 0.25,
+        "drift": 0.036,
+        "currentSpot": 354,
+        "asOfTimestamp": 0,
+        "evaluationTimestamp": 2592000000,
+        "mean": 355.0490032394475,
+        "median": 354.1382324614301,
+        "standardDeviation": 25.480062064199767,
+        "expectedMoves": {
+          "oneSigma": {
+            "lower": 329.64441780303326,
+            "upper": 380.45202927064986,
+            "probability": 0.682689492137086
+          },
+          "twoSigma": {
+            "lower": 306.8447070326859,
+            "upper": 408.7210397197645,
+            "probability": 0.9544997361036416
+          },
+          "threeSigma": {
+            "lower": 285.62192820214193,
+            "upper": 439.09054350388436,
+            "probability": 0.9973002039367398
+          }
+        },
+        "points": [
+          {
+            "spot": 280,
+            "density": 0.00009246880495923816,
+            "cdf": 0.0005239070861612911
+          },
+          {
+            "spot": 295,
+            "density": 0.0007320858593288627,
+            "cdf": 0.005397711061664383
+          },
+          {
+            "spot": 310,
+            "density": 0.003200093597216956,
+            "cdf": 0.03163703322164634
+          },
+          {
+            "spot": 325,
+            "density": 0.008356708739096776,
+            "cdf": 0.11546350451678974
+          },
+          {
+            "spot": 340,
+            "density": 0.013928723891280168,
+            "cdf": 0.284867948744838
+          },
+          {
+            "spot": 355,
+            "density": 0.01567031784172659,
+            "cdf": 0.5135257723508361
+          },
+          {
+            "spot": 370,
+            "density": 0.012479611044550943,
+            "cdf": 0.7295092741402527
+          },
+          {
+            "spot": 385,
+            "density": 0.007327795298584542,
+            "cdf": 0.8781520371144487
+          },
+          {
+            "spot": 400,
+            "density": 0.003285678536673599,
+            "cdf": 0.9553472201289896
+          },
+          {
+            "spot": 415,
+            "density": 0.0011596701408665717,
+            "cdf": 0.9865412426684378
+          },
+          {
+            "spot": 430,
+            "density": 0.0003307941414927285,
+            "cdf": 0.9966166393988135
+          }
+        ],
+        "priceRange": {
+          "min": 280,
+          "max": 430,
+          "points": 11
+        },
+        "coveredProbability": 0.9960927323126522
+      }
+    },
+    {
+      "name": "gaussian_1y_with_drift",
+      "market": {
+        "spot": 100,
+        "asOfTimestamp": 0,
+        "riskFreeRate": 0.04,
+        "dividendYield": 0
+      },
+      "options": {
+        "evaluationTimestamp": 31536000000,
+        "volatility": 0.2,
+        "model": {
+          "kind": "gaussian",
+          "drift": 0.05
+        },
+        "spots": [
+          65,
+          85,
+          105,
+          125,
+          145
+        ]
+      },
+      "expected": {
+        "model": "gaussian",
+        "volatility": 0.2,
+        "drift": 0.05,
+        "currentSpot": 100,
+        "asOfTimestamp": 0,
+        "evaluationTimestamp": 31536000000,
+        "mean": 105,
+        "median": 105,
+        "standardDeviation": 20,
+        "expectedMoves": {
+          "oneSigma": {
+            "lower": 85,
+            "upper": 125,
+            "probability": 0.682689492137086
+          },
+          "twoSigma": {
+            "lower": 65,
+            "upper": 145,
+            "probability": 0.9544997361036416
+          },
+          "threeSigma": {
+            "lower": 45,
+            "upper": 165,
+            "probability": 0.9973002039367398
+          }
+        },
+        "points": [
+          {
+            "spot": 65,
+            "density": 0.002699548325659403,
+            "cdf": 0.02275013194817923
+          },
+          {
+            "spot": 85,
+            "density": 0.012098536225957168,
+            "cdf": 0.15865525393145702
+          },
+          {
+            "spot": 105,
+            "density": 0.019947114020071634,
+            "cdf": 0.5
+          },
+          {
+            "spot": 125,
+            "density": 0.012098536225957168,
+            "cdf": 0.841344746068543
+          },
+          {
+            "spot": 145,
+            "density": 0.002699548325659403,
+            "cdf": 0.9772498680518208
+          }
+        ],
+        "priceRange": {
+          "min": 65,
+          "max": 145,
+          "points": 5
+        },
+        "coveredProbability": 0.9544997361036416
+      }
+    },
+    {
+      "name": "gaussian_30d_zero_drift",
+      "market": {
+        "spot": 200,
+        "asOfTimestamp": 0,
+        "riskFreeRate": 0.04
+      },
+      "options": {
+        "evaluationTimestamp": 2592000000,
+        "volatility": 0.3,
+        "model": {
+          "kind": "gaussian"
+        },
+        "priceRange": {
+          "min": 140,
+          "max": 260,
+          "points": 9
+        }
+      },
+      "expected": {
+        "model": "gaussian",
+        "volatility": 0.3,
+        "drift": 0,
+        "currentSpot": 200,
+        "asOfTimestamp": 0,
+        "evaluationTimestamp": 2592000000,
+        "mean": 200,
+        "median": 200,
+        "standardDeviation": 17.201465372429876,
+        "expectedMoves": {
+          "oneSigma": {
+            "lower": 182.79853462757012,
+            "upper": 217.20146537242988,
+            "probability": 0.682689492137086
+          },
+          "twoSigma": {
+            "lower": 165.59706925514024,
+            "upper": 234.40293074485976,
+            "probability": 0.9544997361036416
+          },
+          "threeSigma": {
+            "lower": 148.39560388271036,
+            "upper": 251.60439611728964,
+            "probability": 0.9973002039367398
+          }
+        },
+        "points": [
+          {
+            "spot": 140,
+            "density": 0.00005289157773680405,
+            "cdf": 0.00024325586489597643
+          },
+          {
+            "spot": 155,
+            "density": 0.0007572568142131799,
+            "cdf": 0.004447595871931267
+          },
+          {
+            "spot": 170,
+            "density": 0.005068215768222709,
+            "cdf": 0.04057627890219372
+          },
+          {
+            "spot": 185,
+            "density": 0.015857044288262744,
+            "cdf": 0.19159907966954093
+          },
+          {
+            "spot": 200,
+            "density": 0.023192342731500566,
+            "cdf": 0.5
+          },
+          {
+            "spot": 215,
+            "density": 0.015857044288262744,
+            "cdf": 0.8084009203304591
+          },
+          {
+            "spot": 230,
+            "density": 0.005068215768222709,
+            "cdf": 0.9594237210978063
+          },
+          {
+            "spot": 245,
+            "density": 0.0007572568142131799,
+            "cdf": 0.9955524041280688
+          },
+          {
+            "spot": 260,
+            "density": 0.00005289157773680405,
+            "cdf": 0.9997567441351041
+          }
+        ],
+        "priceRange": {
+          "min": 140,
+          "max": 260,
+          "points": 9
+        },
+        "coveredProbability": 0.9995134882702081
+      }
+    },
+    {
+      "name": "implied_1y_bs_calls",
+      "market": {
+        "spot": 100,
+        "asOfTimestamp": 0,
+        "riskFreeRate": 0.04,
+        "dividendYield": 0
+      },
+      "options": {
+        "evaluationTimestamp": 31536000000,
+        "model": {
+          "kind": "implied",
+          "callOptions": [
+            {
+              "strike": 60,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 42.36604560180884,
+              "ask": 42.36604560180884,
+              "mark": 42.36604560180884
+            },
+            {
+              "strike": 62,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 40.454270753097866,
+              "ask": 40.454270753097866,
+              "mark": 40.454270753097866
+            },
+            {
+              "strike": 64,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 38.54810890186601,
+              "ask": 38.54810890186601,
+              "mark": 38.54810890186601
+            },
+            {
+              "strike": 66,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 36.64990507765344,
+              "ask": 36.64990507765344,
+              "mark": 36.64990507765344
+            },
+            {
+              "strike": 68,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 34.762601271660905,
+              "ask": 34.762601271660905,
+              "mark": 34.762601271660905
+            },
+            {
+              "strike": 70,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 32.88976005210753,
+              "ask": 32.88976005210753,
+              "mark": 32.88976005210753
+            },
+            {
+              "strike": 72,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 31.035553818221516,
+              "ask": 31.035553818221516,
+              "mark": 31.035553818221516
+            },
+            {
+              "strike": 74,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 29.204716581492434,
+              "ask": 29.204716581492434,
+              "mark": 29.204716581492434
+            },
+            {
+              "strike": 76,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 27.40245860947087,
+              "ask": 27.40245860947087,
+              "mark": 27.40245860947087
+            },
+            {
+              "strike": 78,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 25.63434768244531,
+              "ask": 25.63434768244531,
+              "mark": 25.63434768244531
+            },
+            {
+              "strike": 80,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 23.906163665204076,
+              "ask": 23.906163665204076,
+              "mark": 23.906163665204076
+            },
+            {
+              "strike": 82,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 22.223735259116424,
+              "ask": 22.223735259116424,
+              "mark": 22.223735259116424
+            },
+            {
+              "strike": 84,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 20.59276898966303,
+              "ask": 20.59276898966303,
+              "mark": 20.59276898966303
+            },
+            {
+              "strike": 86,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 19.018680664195827,
+              "ask": 19.018680664195827,
+              "mark": 19.018680664195827
+            },
+            {
+              "strike": 88,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 17.506438795533228,
+              "ask": 17.506438795533228,
+              "mark": 17.506438795533228
+            },
+            {
+              "strike": 90,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 16.060428014488096,
+              "ask": 16.060428014488096,
+              "mark": 16.060428014488096
+            },
+            {
+              "strike": 92,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 14.684338527152747,
+              "ask": 14.684338527152747,
+              "mark": 14.684338527152747
+            },
+            {
+              "strike": 94,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 13.381085462811228,
+              "ask": 13.381085462811228,
+              "mark": 13.381085462811228
+            },
+            {
+              "strike": 96,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 12.152759738761873,
+              "ask": 12.152759738761873,
+              "mark": 12.152759738761873
+            },
+            {
+              "strike": 98,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 11.000610030501676,
+              "ask": 11.000610030501676,
+              "mark": 11.000610030501676
+            },
+            {
+              "strike": 100,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 9.925053717274444,
+              "ask": 9.925053717274444,
+              "mark": 9.925053717274444
+            },
+            {
+              "strike": 102,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 8.925713355003687,
+              "ask": 8.925713355003687,
+              "mark": 8.925713355003687
+            },
+            {
+              "strike": 104,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 8.001474340122371,
+              "ask": 8.001474340122371,
+              "mark": 8.001474340122371
+            },
+            {
+              "strike": 106,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 7.150558954786128,
+              "ask": 7.150558954786128,
+              "mark": 7.150558954786128
+            },
+            {
+              "strike": 108,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 6.370611880864985,
+              "ask": 6.370611880864985,
+              "mark": 6.370611880864985
+            },
+            {
+              "strike": 110,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 5.658792471546342,
+              "ask": 5.658792471546342,
+              "mark": 5.658792471546342
+            },
+            {
+              "strike": 112,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 5.011869500737859,
+              "ask": 5.011869500737859,
+              "mark": 5.011869500737859
+            },
+            {
+              "strike": 114,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 4.426314696620565,
+              "ask": 4.426314696620565,
+              "mark": 4.426314696620565
+            },
+            {
+              "strike": 116,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 3.89839203744668,
+              "ask": 3.89839203744668,
+              "mark": 3.89839203744668
+            },
+            {
+              "strike": 118,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 3.4242404858154387,
+              "ask": 3.4242404858154387,
+              "mark": 3.4242404858154387
+            },
+            {
+              "strike": 120,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 2.9999485151236165,
+              "ask": 2.9999485151236165,
+              "mark": 2.9999485151236165
+            },
+            {
+              "strike": 122,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 2.6216194042088894,
+              "ask": 2.6216194042088894,
+              "mark": 2.6216194042088894
+            },
+            {
+              "strike": 124,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 2.2854268208029964,
+              "ask": 2.2854268208029964,
+              "mark": 2.2854268208029964
+            },
+            {
+              "strike": 126,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 1.987660669108287,
+              "ask": 1.987660669108287,
+              "mark": 1.987660669108287
+            },
+            {
+              "strike": 128,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 1.7247635379428843,
+              "ask": 1.7247635379428843,
+              "mark": 1.7247635379428843
+            },
+            {
+              "strike": 130,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 1.4933583563037995,
+              "ask": 1.4933583563037995,
+              "mark": 1.4933583563037995
+            },
+            {
+              "strike": 132,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 1.2902680502904644,
+              "ask": 1.2902680502904644,
+              "mark": 1.2902680502904644
+            },
+            {
+              "strike": 134,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 1.1125281093961021,
+              "ask": 1.1125281093961021,
+              "mark": 1.1125281093961021
+            },
+            {
+              "strike": 136,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 0.9573930229360759,
+              "ask": 0.9573930229360759,
+              "mark": 0.9573930229360759
+            },
+            {
+              "strike": 138,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 0.8223375508968847,
+              "ask": 0.8223375508968847,
+              "mark": 0.8223375508968847
+            },
+            {
+              "strike": 140,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 0.7050537593253967,
+              "ask": 0.7050537593253967,
+              "mark": 0.7050537593253967
+            }
+          ]
+        },
+        "spots": [
+          50,
+          60,
+          80,
+          100,
+          115,
+          140,
+          160
+        ]
+      },
+      "expected": {
+        "model": "implied",
+        "diagnostics": {
+          "rawMass": 0.9338628132313339,
+          "clippedStrikes": 0,
+          "minStrike": 60,
+          "maxStrike": 140
+        },
+        "currentSpot": 100,
+        "asOfTimestamp": 0,
+        "evaluationTimestamp": 31536000000,
+        "mean": 101.20348221579376,
+        "median": 100.60275140686257,
+        "standardDeviation": 17.157596815319565,
+        "expectedMoves": {
+          "oneSigma": {
+            "lower": 83.11852928992427,
+            "upper": 119.97048656922429,
+            "probability": 0.682689492137086
+          },
+          "twoSigma": {
+            "lower": 69.16384621251302,
+            "upper": 134.75272895033117,
+            "probability": 0.9544997361036416
+          },
+          "threeSigma": {
+            "lower": 61.85809836478281,
+            "upper": 138.9557562690868,
+            "probability": 0.9973002039367398
+          }
+        },
+        "points": [
+          {
+            "spot": 50,
+            "density": 0,
+            "cdf": 0
+          },
+          {
+            "spot": 60,
+            "density": 0,
+            "cdf": 0
+          },
+          {
+            "spot": 80,
+            "density": 0.012748910330742373,
+            "cdf": 0.11505693284181397
+          },
+          {
+            "spot": 100,
+            "density": 0.021236091050229618,
+            "cdf": 0.48722812380893316
+          },
+          {
+            "spot": 115,
+            "density": 0.015520173817922952,
+            "cdf": 0.770897996040815
+          },
+          {
+            "spot": 140,
+            "density": 0,
+            "cdf": 1
+          },
+          {
+            "spot": 160,
+            "density": 0,
+            "cdf": 1
+          }
+        ],
+        "priceRange": {
+          "min": 50,
+          "max": 160,
+          "points": 7
+        },
+        "coveredProbability": 1
+      }
+    },
+    {
+      "name": "implied_noisy_clipped",
+      "market": {
+        "spot": 100,
+        "asOfTimestamp": 0,
+        "riskFreeRate": 0.04,
+        "dividendYield": 0
+      },
+      "options": {
+        "evaluationTimestamp": 31536000000,
+        "model": {
+          "kind": "implied",
+          "callOptions": [
+            {
+              "strike": 90,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 12,
+              "ask": 12
+            },
+            {
+              "strike": 100,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 8,
+              "ask": 8
+            },
+            {
+              "strike": 110,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 1,
+              "ask": 1
+            },
+            {
+              "strike": 120,
+              "optionType": "call",
+              "underlying": "TEST",
+              "expirationTimestamp": 31536000000,
+              "bid": 0.1,
+              "ask": 0.1
+            }
+          ]
+        },
+        "spots": [
+          90,
+          95,
+          100,
+          105,
+          110,
+          115,
+          120
+        ]
+      },
+      "expected": {
+        "model": "implied",
+        "diagnostics": {
+          "rawMass": 0.6348945722573568,
+          "clippedStrikes": 1,
+          "minStrike": 90,
+          "maxStrike": 120
+        },
+        "currentSpot": 100,
+        "asOfTimestamp": 0,
+        "evaluationTimestamp": 31536000000,
+        "mean": 110,
+        "median": 110,
+        "standardDeviation": 4.08248290463863,
+        "expectedMoves": {
+          "oneSigma": {
+            "lower": 105.63303211301795,
+            "upper": 114.36696788698207,
+            "probability": 0.682689492137086
+          },
+          "twoSigma": {
+            "lower": 102.13307908658724,
+            "upper": 117.86692091341277,
+            "probability": 0.9544997361036416
+          },
+          "threeSigma": {
+            "lower": 100.51959561807817,
+            "upper": 119.48040438192184,
+            "probability": 0.9973002039367398
+          }
+        },
+        "points": [
+          {
+            "spot": 90,
+            "density": 0,
+            "cdf": 0
+          },
+          {
+            "spot": 95,
+            "density": 0,
+            "cdf": 0
+          },
+          {
+            "spot": 100,
+            "density": 0,
+            "cdf": 0
+          },
+          {
+            "spot": 105,
+            "density": 0.05,
+            "cdf": 0.125
+          },
+          {
+            "spot": 110,
+            "density": 0.1,
+            "cdf": 0.5
+          },
+          {
+            "spot": 115,
+            "density": 0.05,
+            "cdf": 0.875
+          },
+          {
+            "spot": 120,
+            "density": 0,
+            "cdf": 1
+          }
+        ],
+        "priceRange": {
+          "min": 90,
+          "max": 120,
+          "points": 7
+        },
+        "coveredProbability": 1
+      }
+    }
+  ]
+}

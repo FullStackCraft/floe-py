@@ -255,6 +255,21 @@ from floe.metrics import (
     reward_to_risk_ratio,
 )
 
+# Price curves
+from floe.price import (
+    ExpectedMoves,
+    PriceCurveOptions,
+    PriceCurveResult,
+    PriceDiagnostics,
+    PriceInterval,
+    PriceMarketContext,
+    PriceModel,
+    PriceModelKind,
+    PricePoint,
+    PriceRange,
+    calculate_price_curve,
+)
+
 __all__ = [
     # Types & constants
     "DAYS_PER_YEAR",
@@ -469,4 +484,16 @@ __all__ = [
     "probability_of_finishing_below",
     "probability_of_finishing_between",
     "reward_to_risk_ratio",
+    # Price curves
+    "ExpectedMoves",
+    "PriceCurveOptions",
+    "PriceCurveResult",
+    "PriceDiagnostics",
+    "PriceInterval",
+    "PriceMarketContext",
+    "PriceModel",
+    "PriceModelKind",
+    "PricePoint",
+    "PriceRange",
+    "calculate_price_curve",
 ]
